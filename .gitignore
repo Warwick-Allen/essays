@@ -342,3 +342,6 @@ TSWLatexianTemp*
 docs/_site/
 docs/.jekyll-cache/
 docs/vendor/bundle/
+
+# VS Code workspace
+*.code-workspace
