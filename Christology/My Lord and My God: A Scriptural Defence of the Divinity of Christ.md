@@ -310,7 +310,7 @@ In Matthew's account, "those who were in the boat worshiped Him, saying, 'Truly 
 
 In the Old Testament, God is the husband of His people: "For your husband is your Maker—the LORD of Hosts is His name" (Isaiah 54:5; compare Isaiah 62:5 and Hosea 2:16–20).
 Jesus spoke of Himself as the bridegroom, whose presence makes fasting out of place: "How can the guests of the bridegroom fast while He is with them?" (Mark 2:19).
-The rest of the New Testament develops the picture: Christ is the husband of the church and the Lamb whose bride she is (2 Corinthians 11:2; Ephesians 5:25–32; Revelation 19:7; 21:9).
+The rest of the New Testament develops the picture: Christ is the husband of the church (2 Corinthians 11:2; Ephesians 5:25–32), and in Revelation the church is "the bride, the wife of the Lamb" (Revelation 21:9; compare 19:7).
 
 #### Words that will never pass away
 
