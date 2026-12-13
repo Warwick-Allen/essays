@@ -1701,7 +1701,7 @@ Around AD 180, Theophilus of Antioch used the word "triad" (*trias*) for God, Hi
 **The text was already fixed.**
 Long before Nicaea, the New Testament was being copied and read throughout the church.
 Papyrus manuscripts from about AD 200 preserve most of Paul's letters, together with Hebrews (P46), and much of John's Gospel (P66 and P75).
-They already contain many of the passages discussed in this essay, including the verses in John 1 and Hebrews 1 that call Jesus "God" (John 1:1, 18; Hebrews 1:8).
+Between them, these copies contain many of the passages discussed in this essay, among them the verses in John 1 and Hebrews 1 that call Jesus "God" (John 1:1, 18; Hebrews 1:8).
 No council could have rewritten them.
 
 **Testimony rather than myth.**
