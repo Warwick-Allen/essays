@@ -1182,14 +1182,11 @@ Yet the one person who is God died in the human nature that He had taken.
 Scripture speaks in exactly this way.
 Paul says that the rulers of this age "crucified the Lord of glory" (1 Corinthians 2:8).
 Peter told the crowd in Jerusalem, "You killed the Author of life" (Acts 3:15).
-And Paul told the elders of Ephesus to shepherd "the church of God, which He purchased with His own blood" (Acts 20:28).[^acts2028]
 Theologians, including John Calvin, call this way of speaking the "communication of properties": because Christ is one person, what is true of either of His natures can be said of Him.[^calvin]
 It is not that God's nature changed into a mortal nature.
 It is that the immortal Son took a mortal nature, and died in it.
 
-[^acts2028]: On the wording of Acts 20:28, see section 3.8.
-
-[^calvin]: John Calvin, *Institutes of the Christian Religion* 2.14.1–2, where Calvin discusses Acts 20:28 and 1 Corinthians 2:8.
+[^calvin]: John Calvin, *Institutes of the Christian Religion* 2.14.1–2, where Calvin discusses 1 Corinthians 2:8.
 
 **"God is not a man."**
 These verses must be read in context.
@@ -1547,7 +1544,7 @@ Three further considerations support this reading.
 In Paul's letters to Timothy and Titus, the "appearing" (*epiphaneia*) to which Christians look forward is always the appearing of Jesus Christ (1 Timothy 6:14; 2 Timothy 4:1, 8; compare 2 Thessalonians 2:8).
 Even the New World Translation's study note admits that "Usually, the term 'manifestation' is used only in connection with Jesus."
 The next verse in Titus speaks of only one person, the one who "gave Himself for us" (Titus 2:14).
-And in 2 Peter, the writer uses exactly the same construction with "Lord and Savior" three more times (2 Peter 1:11; 2:20; 3:18), where everyone agrees that one person is meant.
+And in 2 Peter, the writer uses exactly the same construction with "Lord and Savior" four more times (2 Peter 1:11; 2:20; 3:2; 3:18), where everyone agrees that one person is meant.
 It is fair to add that 2 Peter 1:2 distinguishes "God" from "Jesus our Lord".
 But there the grammar is different, since "Jesus" is a proper name, and in any case Christians agree that the Father and the Son are distinct persons.
 
@@ -1703,7 +1700,8 @@ Around AD 180, Theophilus of Antioch used the word "triad" (*trias*) for God, Hi
 
 **The text was already fixed.**
 Long before Nicaea, the New Testament was being copied and read throughout the church.
-Papyrus manuscripts from about AD 200 preserve most of Paul's letters (P46) and much of John's Gospel (P66 and P75), including the passages discussed in this essay.
+Papyrus manuscripts from about AD 200 preserve most of Paul's letters, together with Hebrews (P46), and much of John's Gospel (P66 and P75).
+They already contain many of the passages discussed in this essay, including the verses in John 1 and Hebrews 1 that call Jesus "God" (John 1:1, 18; Hebrews 1:8).
 No council could have rewritten them.
 
 **Testimony rather than myth.**
@@ -1743,7 +1741,7 @@ The Council of Chalcedon, in AD 451, said that the two natures are united in Him
 So, as God, He knows all things; as man, He grew in wisdom and had a human mind with human limits.
 As God, He cannot die; as man, He died.
 These statements are not contradictory, because they are made about the one person in respect of His two different natures.
-As section 3.3 showed, Scripture itself speaks in this way (Acts 3:15; 20:28; 1 Corinthians 2:8).
+As section 3.3 showed, Scripture itself speaks in this way (Acts 3:15; 1 Corinthians 2:8).
 Ignatius already put it this way around AD 110: "There is one only physician, of flesh and of spirit, generate and ingenerate, God in man, true Life in death, Son of Mary and Son of God, first passible and then impassible, Jesus Christ our Lord."[^ignatius-eph7]
 The philosopher Thomas Morris has pointed out that the objection confuses being fully human with being merely human.[^morris]
 To be fully human is to have everything that belongs to human nature: a human body, a human mind and a human will.
