@@ -153,9 +153,15 @@ def check(path, pronouns):
     for number, message in sorted(findings):
         print(f"{path}:{number}: {message}")
     rate = 1000 * dashes / words if words else 0
-    print(f"{path}: {problems} problems; {dashes} em-dashes outside "
-          f"quotations in {words} words ({rate:.1f} per 1,000 words).")
+    print(f"{path}: {plural(problems, 'problem')}; "
+          f"{plural(dashes, 'em-dash', 'em-dashes')} outside quotations "
+          f"in {plural(words, 'word')} ({rate:.1f} per 1,000 words).")
     return problems
+
+
+def plural(number, singular, many=None):
+    """Return the number with the noun in the right form, as "1 problem"."""
+    return f"{number} {singular if number == 1 else many or singular + 's'}"
 
 
 def main():

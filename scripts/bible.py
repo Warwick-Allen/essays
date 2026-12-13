@@ -482,7 +482,9 @@ def check_quotes(paths, show_all):
                               f"    {segment.strip()}")
     summary = ", ".join(f"{counts[s]} {s}" for s in
                         ("OK", "UNCITED", "NOTFOUND", "MISCITED"))
-    print(f"Checked {sum(counts.values())} quoted segments: {summary}.")
+    total = sum(counts.values())
+    print(f"Checked {total} quoted segment{'' if total == 1 else 's'}: "
+          f"{summary}.")
     return counts
 
 
