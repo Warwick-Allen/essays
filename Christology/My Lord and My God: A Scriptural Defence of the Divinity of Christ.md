@@ -55,7 +55,7 @@ The answer also bears on salvation, since God insists that "there is no Savior b
 
 #### The commission
 
-This essay was commissioned with the following brief, quoted here with three slips of spelling corrected:
+This essay was commissioned with the following brief:
 
 > Please create a new essay that is a defence of the divinity of Christ.
 > The defence should be solidly grounded in Scripture.
