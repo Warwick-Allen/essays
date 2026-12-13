@@ -345,3 +345,6 @@ docs/vendor/bundle/
 
 # VS Code workspace
 *.code-workspace
+
+# Python bytecode
+__pycache__/
