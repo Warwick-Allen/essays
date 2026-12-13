@@ -17,6 +17,12 @@
 
 - When necessary, ask clarifying questions before giving a detailed response.
 
+- Before finishing an essay, run `scripts/check-style.py` on it and, if it
+  quotes the Berean Standard Bible, `scripts/bible.py check-quotes` as well.
+  `scripts/bible.py text` prints passages from the BSB, the Greek New
+  Testament, the Septuagint and the Hebrew Bible.  The README describes both
+  scripts.
+
 # Coding
 
 - When writing code, maximise code reuse.  This includes using reliable

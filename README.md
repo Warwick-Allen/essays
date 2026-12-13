@@ -16,6 +16,8 @@ web-ready copies from `docs/`, using a manifest-driven publishing script.
   the site, how they are grouped, and where each published page lives.
 - `scripts/publish-essays.py` copies manifest entries into `docs/` for
   publishing.
+- `scripts/check-style.py` and `scripts/bible.py` check an essay before it is
+  published (see "Checking Essays" below).
 - `.github/workflows/update-github-pages.yml` runs the publishing script on
   pushes to `main` and commits any updated `docs/` output.
 
@@ -57,6 +59,38 @@ PyYAML automatically; for local use, install it with:
 ```sh
 python3 -m pip install PyYAML
 ```
+
+## Checking Essays
+
+Two scripts check an essay before it is published. They need only Python 3,
+and each describes itself in full when it is run with `--help`.
+
+`scripts/check-style.py` checks an essay against the house style in
+`CLAUDE.md`. It reports footnotes that are undefined, unused or defined twice,
+dashes with spaces around them, list items without a full stop, and American
+spellings outside quotations. It also lists each em-dash outside a quotation,
+so that over-use is easy to see. With `--pronouns`, it flags lower-case
+pronouns in sentences that mention God or Christ.
+
+```sh
+python3 scripts/check-style.py path/to/essay.md
+```
+
+`scripts/bible.py` prints passages from the Berean Standard Bible (BSB), the
+SBL Greek New Testament (with the MorphGNT parsing of each word), Rahlfs's
+Septuagint and the Westminster Leningrad Codex. Its `check-quotes` command
+checks each quotation in an essay against the BSB and against the verses cited
+after it, so it suits essays that quote the BSB, whose text is in the public
+domain.
+
+```sh
+python3 scripts/bible.py text "John 1:1-5" "Romans 9:5"
+python3 scripts/bible.py text --source sblgnt --parse "John 1:1"
+python3 scripts/bible.py check-quotes path/to/essay.md
+```
+
+The Bible texts are downloaded when they are first needed, and are cached in
+`~/.cache/essays-bible`, or in the folder that `ESSAYS_BIBLE_CACHE` names.
 
 ## Site Files
 
