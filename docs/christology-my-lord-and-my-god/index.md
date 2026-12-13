@@ -20,7 +20,8 @@ abstract: |
   runs through every part of the New Testament, including its earliest
   writings, and it begins with Jesus' own words and deeds.  Part Two states
   and answers the strongest objections: that God is one and is the Father;
-  that Jesus is subordinate to the Father; that He had human limitations;
+  that Jesus is subordinate to the Father, who is even called His God; that
+  He had human limitations;
   that He never claimed to be God; that He was created; that He was a man
   whom God exalted; that He was only God's agent; that the key texts are
   mistranslated; that the worship He received was mere homage; that the
@@ -1072,7 +1073,12 @@ Jesus said, "the Father is greater than I" (John 14:28).
 Paul wrote that "the head of Christ is God" (1 Corinthians 11:3), and that at the end "the Son Himself will be made subject to Him who put all things under Him, so that God may be all in all" (1 Corinthians 15:28).
 Jesus said that "the Son can do nothing by Himself" (John 5:19), that He came down from heaven "not to do My own will, but to do the will of Him who sent Me" (John 6:38), and that "My teaching is not My own" (John 7:16).
 After His resurrection He called the Father "My God" (John 20:17), and He still does so in Revelation (Revelation 3:12).
-How can someone who obeys God, who is subject to God and who calls the Father "My God" be equal with God?
+The apostles speak of Him in the same way.
+Three of their letters open with the same blessing: "Blessed be the God and Father of our Lord Jesus Christ" (2 Corinthians 1:3; Ephesians 1:3; 1 Peter 1:3).
+Paul even prays to "the God of our Lord Jesus Christ, the glorious Father" (Ephesians 1:17).
+These words were written years after the ascension, they speak of the exalted Jesus, and they belong to the solemn language of worship.
+So, it is said, Jesus has a God, and anyone who has a God cannot be God, for the one true God has no God above Him.
+How can someone who obeys God, who is subject to God and who has a God be equal with God?
 
 **The answer.**
 These texts are real, and they must be taken seriously.
@@ -1117,14 +1123,65 @@ The Son, as the representative man, perfectly subject to God, completes the task
 This cannot mean that the Son stops reigning or becomes a mere creature, for Scripture says that "His kingdom will never end" (Luke 1:33; compare 2 Peter 1:11; Hebrews 1:8).
 In the new creation, the throne is still "the throne of God and of the Lamb" (Revelation 22:3).
 
-**"My God."**
-As man, the Son worships and obeys the Father, as every human being should.
-That is part of what it meant for Him to be "made like His brothers in every way" (Hebrews 2:17), and it is why He prayed to the Father "with loud cries and tears" (Hebrews 5:7).
-So it is entirely natural that the risen Jesus, who remains man, should speak of the Father as "My God".
-But notice what John records.
-Eleven verses after Jesus speaks of "My God" (John 20:17), Thomas addresses Jesus Himself as "my God", and Jesus accepts the confession (John 20:28–29).
-Hebrews likewise addresses the Son as "God" in the same quotation in which it says that "God, Your God, has anointed You" (Hebrews 1:8–9).
-The New Testament writers saw no contradiction between these statements, because they knew that the Son is both God and man.
+**"My God" and "the God of our Lord Jesus Christ."**
+This is the sharpest form of the objection, and it deserves a careful answer.
+It cannot be met by saying that Jesus spoke of "My God" only during His earthly life, for He still does so in Revelation, and the apostles' blessings speak of the exalted Jesus.
+Nor can it be met by an appeal to grammar.
+The blessing has sometimes been read as "Blessed be God, who is the Father of our Lord Jesus Christ", as though the words "of our Lord Jesus Christ" went only with "Father".[^god-and-father]
+But in Ephesians 1:17 Paul calls the Father "the God of our Lord Jesus Christ" in so many words.
+The question must therefore be faced directly: in what sense is the Father the God of the risen and exalted Jesus?
+
+[^god-and-father]: The King James Version renders 2 Corinthians 1:3 in this way: "Blessed be God, even the Father of our Lord Jesus Christ". In the Greek of all three verses a single article governs both nouns (*ho theos kai patēr tou kyriou hēmōn Iēsou Christou*), so "God" and "Father" certainly name the same person. Most commentators take "of our Lord Jesus Christ" with both nouns as well, and Ephesians 1:17 shows that Paul could speak in this way, so the essay does not rest anything on the narrower reading.
+
+The answer is that the Son did not stop being man when He ascended.
+He took our nature for ever, not for a season.
+Paul, writing long after the ascension, still calls Him "the man Christ Jesus", the "one mediator between God and men" (1 Timothy 2:5), and he told the Athenians that God "will judge the world with justice by the Man He has appointed" (Acts 17:31).
+Hebrews says that because Jesus "lives forever, He has a permanent priesthood", and that He "always lives to intercede" for those who draw near to God through Him (Hebrews 7:24–25).
+A high priest is "appointed from among men to represent them in matters relating to God" (Hebrews 5:1), and the Son "had to be made like His brothers in every way, so that He might become a merciful and faithful high priest in service to God" (Hebrews 2:17).
+Hebrews even puts on His lips the words of the psalm, "I will sing Your praises in the assembly" (Hebrews 2:12).
+As man, the Son worships and serves the Father, as every human being should, and as our high priest He still stands on our side before God.
+That is why the risen Jesus still says "My God", and why the apostles can speak of "the God of our Lord Jesus Christ".
+The very title that the blessing gives Him points the same way.
+"Christ" means "Anointed One", and to be anointed is to have someone who anoints: "God anointed Jesus of Nazareth with the Holy Spirit and with power" (Acts 10:38).
+The writer to the Hebrews says the same in the words of Psalm 45: "God, Your God, has anointed You" (Hebrews 1:9).
+
+This is not a new answer, invented to escape a difficulty.
+Gregory of Nazianzus, preaching in Constantinople about AD 380, said that when Christ calls the Father "My God", the words are used "in respect, not of the Word, but of the Visible Word", that is, of the Word made visible in human flesh.
+He asked, "For how could there be a God of Him Who is properly God?"
+And he added that the Father, conversely, is "Father, not of the Visible, but of the Word".[^gregory-god]
+Augustine noticed that the risen Jesus did not tell Mary Magdalene that He was ascending to "our Father" and "our God", but "to My Father and your Father, to My God and your God" (John 20:17).
+Jesus did not stand in the same relation to God as His disciples did.
+Augustine explained that the Father is His "by nature" and theirs "by grace", and he paraphrased Jesus' words in this way: "my God; under whom I also am as man; your God, between whom and you I am mediator".[^augustine-god]
+The apostles' blessing joins both relations in a single phrase.
+The Father is the Father of the eternal Son, who shared His glory "before the world existed" (John 17:5), and He is the God of that same Son as the man Christ Jesus.
+This is the way of speaking that section 3.3 calls the "communication of properties".
+Scripture can say that the rulers of this age "crucified the Lord of glory" (1 Corinthians 2:8), although the divine nature cannot die, because the Lord of glory died in the human nature that He had taken.
+In the same way it can say that the Son has a God, although God as God has no God, because the Son has a God in the human nature that He has taken and will never lay aside.
+
+[^gregory-god]: Gregory of Nazianzus, *Oration* 30.8 (the fourth of his five *Theological Orations*), translated by Charles Gordon Browne and James Edward Swallow, in *Nicene and Post-Nicene Fathers*, Second Series, vol. 7 (Buffalo: Christian Literature Publishing Co., 1894). Gregory explains the distinction by adding that "our Lord was of two Natures".
+
+[^augustine-god]: Augustine, *Tractates on the Gospel of John* 121.3, translated by John Gibb, in *Nicene and Post-Nicene Fathers*, First Series, vol. 7 (Buffalo: Christian Literature Publishing Co., 1888).
+
+The letters in which the blessing appears confirm this reading, for their writers plainly did not think that "the God of our Lord Jesus Christ" made Jesus a creature.
+In 2 Corinthians and Ephesians, the verse just before the blessing names "God our Father and the Lord Jesus Christ" together as the source of grace and peace (2 Corinthians 1:2; Ephesians 1:2), and no apostle would set a creature beside God in that way.
+Later in 2 Corinthians, Paul prays to the Lord Jesus (2 Corinthians 12:8–9), speaks of the riches that Christ had before He "became poor" (2 Corinthians 8:9), and closes with a blessing in the name of the Lord Jesus Christ, God and the Holy Spirit (2 Corinthians 13:14).
+In Ephesians, the very prayer that Paul addresses to "the God of our Lord Jesus Christ" goes on to say that God seated Christ "far above all rule and authority, power and dominion, and every name that is named" (Ephesians 1:20–21), and Paul later says that Christ "ascended above all the heavens, in order to fill all things" (Ephesians 4:10).
+In 1 Peter, the writer who blesses "the God and Father of our Lord Jesus Christ" says that the Old Testament prophets spoke by "the Spirit of Christ in them" (1 Peter 1:11), and, as section 2.5 showed, he applies to Christ two passages about the LORD (1 Peter 2:3; 3:15).
+Most striking of all, Paul says that "The God and Father of the Lord Jesus" is the one "who is forever worthy of praise" (2 Corinthians 11:31).
+On the reading of Romans 9:5 that section 3.8 defends, he uses the same Greek expression (*ho ōn ... eulogētos eis tous aiōnas*) of Christ, "who is God over all, forever worthy of praise" (Romans 9:5).
+
+Revelation shows the same pattern.
+In the letter in which the risen Jesus speaks four times of "My God" (Revelation 3:12), He introduces Himself as "the One who is holy and true" (Revelation 3:7).
+Those are the words with which the souls of the martyrs address God: "How long, O Lord, holy and true" (Revelation 6:10).
+In the next letter, He says that He "sat down with My Father on His throne" (Revelation 3:21).
+In the letters to two other churches, He calls Himself "the First and the Last" (Revelation 2:8), which is God's own title in Isaiah 44:6, and "the One who searches minds and hearts" (Revelation 2:23), which is what the LORD says of Himself in Jeremiah 17:10.
+
+The New Testament writers therefore held both truths together.
+The one who has a God is the one whom Thomas addresses as "my God", eleven verses after Jesus has spoken of "My God", and Jesus accepts the confession (John 20:17, 28–29).
+He is the one whom the Father addresses as "God" in the same quotation which says that "God, Your God, has anointed You" (Hebrews 1:8–9).
+If Jesus were God and not man, He could not have a God.
+If He were man and not God, the apostles would have been guilty of idolatry when they worshipped Him.
+Only the confession that He is both God and man does justice to everything that the New Testament says about Him, including the words "the God and Father of our Lord Jesus Christ".
 
 ### 3.3 The objection from Jesus' human limitations
 
@@ -1771,7 +1828,7 @@ Table 3 summarises the objections and the answers given to them.
 | Objection | Answer |
 |---|---|
 | God is one, and the one God is the Father (section 3.1). | The "only God" texts exclude idols, not the Son. The same exclusive language is used of the Son, and Paul includes the Son in the Shema. |
-| The Son is subordinate to the Father (section 3.2). | An order in the relationship of the Father and the Son is not an inequality of nature, and many of these texts, read to the end, teach the Son's equality with the Father. |
+| The Son is subordinate to the Father (section 3.2). | An order in the relationship of the Father and the Son is not an inequality of nature, and many of these texts, read to the end, teach the Son's equality with the Father. The Father is called the God of the risen Jesus because the Son became man and remains man for ever, and the same writers call Jesus God. |
 | Jesus had human limitations (section 3.3). | These texts show that the Son became truly human, which Christians affirm. Scripture places His limitations side by side with His divine claims. |
 | Jesus never claimed to be God (section 3.4). | He claimed by His words and deeds what only God may claim, and He avoided saying "I am God" because that would have meant "I am the Father". |
 | The Son was created (section 3.5). | "Firstborn" means heir and ruler, "beginning" means source, Proverbs 8 personifies God's wisdom, and "begotten" is not "made". The Son made all things that were made. |
@@ -1827,7 +1884,7 @@ That is the Bible's own verdict on who Jesus is, and its invitation to every rea
 
 ## A Note on Authorship
 
-This essay was commissioned by Warwick Allen in December 2026 and written by an AI agent, Anthropic's Claude Opus 5.5 (model identifier claude-opus-5-5), operating within Claude Code in a local session in the Visual Studio Code editor. A single instance of the model planned, researched, drafted and revised the essay; it used helper agents only to fetch and read web pages. The commission, quoted in section 1.1, asked for a defence of the divinity of Christ that is grounded in Scripture, has two main sections and prefers plain English to clever rhetoric; the commissioner's standing instructions asked for formal British English and an educated, orthodox Protestant perspective. The quotations of Scripture are from the Berean Standard Bible and were checked mechanically, word for word, against a machine-readable copy of its public-domain text. The original languages were consulted in machine-readable editions: the SBL Greek New Testament with MorphGNT parsing, Rahlfs's Septuagint, and the Westminster Leningrad Codex with the morphology of the Open Scriptures Hebrew Bible project. The renderings and study notes of the New World Translation were checked against the Watch Tower Society's online library; the quotations from Ignatius, 2 Clement and the Didache against Lightfoot's translation; the quotations from Augustine against the translation in the *Nicene and Post-Nicene Fathers*; the quotations from the Mishnah and from the Jewish Publication Society's translation against the texts published by Sefaria; and the quotations from C. S. Lewis against published excerpts of *Mere Christianity*. The secondary literature was cited from the model's training knowledge, with bibliographic details checked by web search where possible. The argument, the exegesis and the citations are the agent's own, and readers should verify its quotations and references before relying on them.
+This essay was commissioned by Warwick Allen in December 2026 and written by an AI agent, Anthropic's Claude Opus 5.5 (model identifier claude-opus-5-5), operating within Claude Code in a local session in the Visual Studio Code editor. A single instance of the model planned, researched, drafted and revised the essay; it used helper agents only to fetch and read web pages. The commission, quoted in section 1.1, asked for a defence of the divinity of Christ that is grounded in Scripture, has two main sections and prefers plain English to clever rhetoric; the commissioner's standing instructions asked for formal British English and an educated, orthodox Protestant perspective. The quotations of Scripture are from the Berean Standard Bible and were checked mechanically, word for word, against a machine-readable copy of its public-domain text. The original languages were consulted in machine-readable editions: the SBL Greek New Testament with MorphGNT parsing, Rahlfs's Septuagint, and the Westminster Leningrad Codex with the morphology of the Open Scriptures Hebrew Bible project. The renderings and study notes of the New World Translation were checked against the Watch Tower Society's online library; the quotations from Ignatius, 2 Clement and the Didache against Lightfoot's translation; the quotations from Augustine and Gregory of Nazianzus against the translations in the *Nicene and Post-Nicene Fathers*; the quotations from the Mishnah and from the Jewish Publication Society's translation against the texts published by Sefaria; and the quotations from C. S. Lewis against published excerpts of *Mere Christianity*. The secondary literature was cited from the model's training knowledge, with bibliographic details checked by web search where possible. The argument, the exegesis and the citations are the agent's own, and readers should verify its quotations and references before relying on them.
 
 ## Bibliography
 
@@ -1836,6 +1893,8 @@ Allen, Warwick. "Tempted in Every Respect: Christ, the Spirit, and the Proclivit
 Athanasius. *Four Discourses against the Arians*. Translated by John Henry Newman and revised by Archibald Robertson. In *Nicene and Post-Nicene Fathers*, 2nd ser., vol. 4. New York: Christian Literature Co., 1892.
 
 Augustine. *On the Holy Trinity*. Translated by Arthur West Haddan. In *Nicene and Post-Nicene Fathers*, 1st ser., vol. 3, edited by Philip Schaff. Buffalo: Christian Literature Publishing Co., 1887.
+
+Augustine. *Tractates on the Gospel of John*. Translated by John Gibb. In *Nicene and Post-Nicene Fathers*, 1st ser., vol. 7, edited by Philip Schaff. Buffalo: Christian Literature Publishing Co., 1888.
 
 Bauckham, Richard. *Jesus and the God of Israel: God Crucified and Other Studies on the New Testament's Christology of Divine Identity*. Grand Rapids: Eerdmans, 2008.
 
@@ -1854,6 +1913,8 @@ Casey, Maurice. *From Jewish Prophet to Gentile God: The Origins and Development
 Ehrman, Bart D. *How Jesus Became God: The Exaltation of a Jewish Preacher from Galilee*. New York: HarperOne, 2014.
 
 Gathercole, Simon J. *The Preexistent Son: Recovering the Christologies of Matthew, Mark, and Luke*. Grand Rapids: Eerdmans, 2006.
+
+Gregory of Nazianzus. *The Fourth Theological Oration* (*Oration* 30). Translated by Charles Gordon Browne and James Edward Swallow. In *Nicene and Post-Nicene Fathers*, 2nd ser., vol. 7, edited by Philip Schaff and Henry Wace. Buffalo: Christian Literature Publishing Co., 1894.
 
 Harner, Philip B. "Qualitative Anarthrous Predicate Nouns: Mark 15:39 and John 1:1." *Journal of Biblical Literature* 92 (1973): 75–87.
 
