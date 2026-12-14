@@ -43,8 +43,11 @@ script will refresh the corresponding page in `docs/`.
 To add a new essay:
 
 1. Add the source file to the appropriate top-level folder.
-2. Add an entry to `docs/_data/essays.yml` with its `title`, `collection`,
-   `description`, `slug`, `source`, and `type`.
+2. Add an entry to the `essays` list in `docs/_data/essays.yml` with its
+   `title`, `collections`, `description`, `slug`, `source`, and `type`.
+   `collections` is a list, so an essay can appear in more than one
+   collection; a new collection must also be added to the manifest's
+   `collections` list, whose order is the order of the index.
 3. Run the publisher:
 
    ```sh

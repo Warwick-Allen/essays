@@ -1,15 +1,39 @@
 # Essay manifest — the single source of truth for which essays appear on the site.
 #
-# Fields:
+# The manifest has two keys:
+#
+#   collections — the collections, in the order in which the index lists them.
+#                 Every collection named by an essay must appear here.
+#   essays      — the essays.  Within a collection, the index lists them in the
+#                 order in which they appear here.
+#
+# Fields of each essay:
 #   title       — display title on the index page
-#   collection  — source folder name; essays with the same value are grouped on the index
+#   collections — the collections in which the index lists the essay; an essay
+#                 may belong to more than one, and is listed in each
 #   description — short blurb shown beneath the title
-#   slug        — URL path segment (markdown → /slug/, html → /slug.html)
+#   slug        — URL path segment (markdown → /slug/, html → /slug.html); it
+#                 must be unique
 #   source      — path to the source file, relative to the repo root
 #   type        — "markdown" (Jekyll-rendered) or "html" (pre-built, copied verbatim)
 
+collections:
+  - "Theological Profile"
+  - "Theology Proper"
+  - "Christology"
+  - "Anthropology"
+  - "Holiness"
+  - "Dishonouring Christ"
+  - "Hebrews"
+  - "The Sunday Obligation and Eternal Consequences"
+  - "The Mission of God"
+  - "Language"
+  - "Whakapāpā"
+
+essays:
+
 - title: "Theological Profile"
-  collection: "Theological Profile"
+  collections: ["Theological Profile"]
   description: >-
     A comprehensive theological profile presenting a Molinist Arminian Baptist
     Charismatic perspective with high sacramental convictions. This document
@@ -20,7 +44,7 @@
   type: "markdown"
 
 - title: "On the Emotional Life and Unchangeableness of God"
-  collection: "Theological Profile"
+  collections: ["Theological Profile"]
   description: >-
     This statement addresses three interrelated questions: whether God can
     genuinely be moved by his creatures, whether such responsiveness is
@@ -31,7 +55,7 @@
   type: "markdown"
 
 - title: "The Dominant Themes and Intersecting Motifs in the Book of Hebrews"
-  collection: "Hebrews"
+  collections: ["Hebrews"]
   description: >-
     An exploration of the six dominant themes in Hebrews—Christ's supremacy, the
     new covenant, Christ's priesthood, faith and perseverance, the call to
@@ -43,7 +67,7 @@
   type: "html"
 
 - title: "The Irony of Insisting on Sabbath-Keeping"
-  collection: "Hebrews"
+  collections: ["Hebrews"]
   description: >-
     A warning against teaching mandatory Sabbath observance.
   slug: "the-irony-of-insisting-on-sabbath-keeping"
@@ -51,7 +75,7 @@
   type: "markdown"
 
 - title: "Tempted in Every Respect: Christ, the Spirit, and the Proclivity to Sin"
-  collection: "Hebrews"
+  collections: ["Hebrews", "Christology"]
   description: >-
     An exploration of the tension between Hebrews 2:17 and Hebrews 4:15.
   slug: "tempted-in-every-respect-christ-the-spirit-and-the-proclivity-to-sin"
@@ -59,7 +83,7 @@
   type: "markdown"
 
 - title: "On the Wretchedness of Man"
-  collection: "Anthropology"
+  collections: ["Anthropology"]
   description: >-
     A brief biblical defence of fallen state of humanity.
   slug: "on-the-wretchedness-of-man"
@@ -67,7 +91,7 @@
   type: "markdown"
 
 - title: "The Sunday Obligation and Eternal Consequences"
-  collection: "The Sunday Obligation and Eternal Consequences"
+  collections: ["The Sunday Obligation and Eternal Consequences"]
   description: >-
     A Catholic–Protestant exchange on the spiritual weight of the Sunday
     obligation and the doctrine of eternal consequences, featuring a Catholic
@@ -77,7 +101,7 @@
   type: "markdown"
 
 - title: "The Sunday Obligation and Eternal Consequences: A Further Protestant Response to the Catholic Reply"
-  collection: "The Sunday Obligation and Eternal Consequences"
+  collections: ["The Sunday Obligation and Eternal Consequences"]
   description: >-
     An investigation of the claim that "the Church does not teach that
     salvation depends on 'meticulous attendance' or human performance."
@@ -86,7 +110,7 @@
   type: "markdown"
 
 - title: "Dishonouring Christ: A Facebook Conversation"
-  collection: "Dishonouring Christ"
+  collections: ["Dishonouring Christ"]
   description: >-
     A reproduced Facebook discussion prompted by an online debate over authority
     and conscience, unfolding into an exchange on what it means to dishonour
@@ -97,7 +121,7 @@
   type: "markdown"
 
 - title: "Mission as it Relates to Stewardship of Creation"
-  collection: "The Mission of God"
+  collections: ["The Mission of God"]
   description: >-
     From Carey’s MM581 course *The Mission of God*: an essay on Wright’s case
     that Christians are mandated to care for creation, with critique and personal
@@ -107,7 +131,7 @@
   type: "markdown"
 
 - title: "The Bible’s Story of God’s Mission as Revealed in Deuteronomy, and the Practice of Mission Today"
-  collection: "The Mission of God"
+  collections: ["The Mission of God"]
   description: >-
     MM581 coursework tracing the mission of God through Deuteronomy within the
     wider biblical narrative, then considering how those insights inform mission
@@ -117,7 +141,7 @@
   type: "markdown"
 
 - title: "Theology and Practice of Mission Participation"
-  collection: "The Mission of God"
+  collections: ["The Mission of God"]
   description: >-
     MM581 integrative assessment defining the mission of God and faithful
     participation—including identity, Word, deed, creation care, justice, and a
@@ -127,7 +151,7 @@
   type: "markdown"
 
 - title: "Divine Aseity and the Impossibility of Divine Loneliness"
-  collection: "Theology Proper"
+  collections: ["Theology Proper"]
   description: >-
     A scriptural and philosophical-theological analysis that makes a case
     against the claim that God is able to experience loneliness.
@@ -138,7 +162,7 @@
 - title: >-
     Grieved but Not Bereft:
     Creaturely Apostasy and the Impossibility of Post-Creational Divine Loneliness
-  collection: "Theology Proper"
+  collections: ["Theology Proper"]
   description: >-
     This essay explores whether, given creation, God can suffer loneliness when
     His creatures turn away from Him.
@@ -149,7 +173,7 @@
 - title: >-
     George Frederic Allen (1837–1929) and His Whānau:
     A Family Dossier
-  collection: Whakapāpā
+  collections: ["Whakapāpā"]
   description: >-
     George Frederic Allen (1837–1929) was an architect, surveyor, teacher,
     musician and mountain guide who sailed from England to Aotearoa New Zealand
@@ -160,7 +184,7 @@
   type: "markdown"
 
 - title: "Not All Summaries Are the Same"
-  collection: "Language"
+  collections: ["Language"]
   description: >-
     An exploration of near‑synonyms of "summary" through their etymology,
     showing how the origins shape how we use the words today. 
@@ -169,7 +193,7 @@
   type: "markdown"
 
 - title: "Be Holy, for I Am Holy: Gift and Summons in Leviticus 11:44–45, 19:2 and 1 Peter 1:15–16"
-  collection: "Holiness"
+  collections: ["Holiness"]
   description: >-
     An exegetical and theological study of the refrain "be holy, for I am
     holy", weighing the reading on which God declares that He has made, or is
@@ -181,7 +205,7 @@
   type: "markdown"
 
 - title: "My Lord and My God: A Scriptural Defence of the Divinity of Christ"
-  collection: "Christology"
+  collections: ["Christology"]
   description: >-
     A defence from Scripture of the confession that Jesus Christ is God. It
     first builds the positive case, showing that the New Testament calls Jesus

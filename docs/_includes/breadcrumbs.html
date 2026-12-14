@@ -13,7 +13,7 @@
 {% unless is_site_home %}
   {% assign crumb_current = '' %}
 
-  {% for essay in site.data.essays %}
+  {% for essay in site.data.essays.essays %}
     {% assign md_path = '/' | append: essay.slug | append: '/' %}
     {% assign html_path = '/' | append: essay.slug | append: '.html' %}
     {% if essay.type == 'markdown' and normalized == md_path %}

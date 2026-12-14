@@ -4,6 +4,10 @@
 For 'markdown' essays: copy source → docs/<slug>/index.md, join wrapped link
                        definitions for kramdown, append a GitHub footer.
 For 'html' essays:     copy source → docs/<slug>.html verbatim.
+
+The manifest is checked first: slugs must be unique, every collection an essay
+names must be in the manifest's ordered list of collections, and every
+collection in that list must contain at least one essay.
 """
 
 import os
@@ -89,9 +93,46 @@ def publish_html(essay):
     return True
 
 
+def manifest_errors(manifest):
+    """Return a list of the problems with the manifest's structure."""
+    collections = manifest.get("collections") or []
+    essays = manifest.get("essays") or []
+    errors = [f"collection '{name}' is listed more than once"
+              for name in sorted({c for c in collections
+                                  if collections.count(c) > 1})]
+    used = set()
+    seen_slugs = set()
+    for essay in essays:
+        slug = essay.get("slug")
+        if slug in seen_slugs:
+            errors.append(f"slug '{slug}' is used by more than one essay")
+        seen_slugs.add(slug)
+        names = essay.get("collections")
+        if not isinstance(names, list) or not names:
+            errors.append(f"essay '{slug}' must list at least one collection "
+                          "in 'collections'")
+            continue
+        for name in names:
+            if name not in collections:
+                errors.append(f"essay '{slug}' names collection '{name}', "
+                              "which is not in the 'collections' list")
+            used.add(name)
+    errors += [f"collection '{name}' contains no essays"
+               for name in collections if name not in used]
+    return errors
+
+
 def main():
     with open(MANIFEST, encoding="utf-8") as f:
-        essays = yaml.safe_load(f)
+        manifest = yaml.safe_load(f)
+
+    errors = manifest_errors(manifest)
+    if errors:
+        for error in errors:
+            print(f"{os.path.relpath(MANIFEST, REPO_ROOT)}: {error}",
+                  file=sys.stderr)
+        return 1
+    essays = manifest["essays"]
 
     changed = False
     for essay in essays:
