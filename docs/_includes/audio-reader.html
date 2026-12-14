@@ -1,0 +1,513 @@
+{% comment %}
+An audio reader that speaks the essay with the browser's own speech
+synthesiser (the Web Speech API), so it needs no server and no recorded audio.
+
+It is opt-in: the "Audio" group in the Reading preferences panel (in the
+layout) holds a "Show player" checkbox, off by default, and the voice and
+speed, which appear only while the checkbox is ticked.  The player bar's Close
+button unticks the checkbox.  Every preference is shared across essays, and
+each essay remembers, in the same browser, the sentence at which the listener
+stopped.
+
+The text is spoken one sentence at a time.  This avoids Chrome's habit of
+stopping long utterances part-way, and it gives the saved position and the
+Back and Forward buttons a natural unit.  Pausing cancels the speech and later
+replays the interrupted sentence, because speechSynthesis.pause() is
+unreliable on Android and with Chrome's network voices.
+{% endcomment %}
+<div class="audio-reader" id="audio-reader" role="region"
+     aria-label="Audio player" hidden>
+  <button type="button" class="audio-reader-button" id="audio-reader-back"
+          aria-label="Back to the start of the paragraph"
+          title="Back to the start of the paragraph, or to the previous one">
+    <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16">
+      <path d="M2.5 2h2v12h-2zM14 2.5v11L5.5 8z"></path>
+    </svg>
+  </button>
+  <button type="button" class="audio-reader-button audio-reader-play"
+          id="audio-reader-play" aria-label="Play" title="Play">
+    <svg class="audio-reader-icon-play" aria-hidden="true" viewBox="0 0 16 16"
+         width="16" height="16">
+      <path d="M4 2v12l10-6z"></path>
+    </svg>
+    <svg class="audio-reader-icon-pause" aria-hidden="true" viewBox="0 0 16 16"
+         width="16" height="16">
+      <path d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z"></path>
+    </svg>
+  </button>
+  <button type="button" class="audio-reader-button" id="audio-reader-forward"
+          aria-label="Forward to the next paragraph"
+          title="Forward to the next paragraph">
+    <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16">
+      <path d="M11.5 2h2v12h-2zM2 2.5v11L10.5 8z"></path>
+    </svg>
+  </button>
+  <span class="audio-reader-status" id="audio-reader-status"></span>
+  <button type="button" class="audio-reader-restart" id="audio-reader-restart"
+          hidden>Start over</button>
+  <button type="button" class="audio-reader-button audio-reader-close"
+          id="audio-reader-close" aria-label="Close the audio player"
+          title="Close the audio player">
+    <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16">
+      <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
+    </svg>
+  </button>
+</div>
+<script>
+(function () {
+  var STORAGE_ENABLED = 'essayAudioEnabled';
+  var STORAGE_RATE = 'essayAudioRate';
+  var STORAGE_VOICE = 'essayAudioVoice';
+  var STORAGE_POSITION = 'essayAudioPos:' + location.pathname;
+  var RATES = [0.75, 0.9, 1, 1.1, 1.25, 1.5, 1.75, 2];
+  // Pressing Back within this long of a paragraph's start goes to the
+  // previous paragraph rather than restarting this one.
+  var BACK_GRACE_MS = 2000;
+  // Chrome's network voices stop part-way through long utterances, so a long
+  // sentence is spoken in clauses of at most this many characters.
+  var MAX_CHUNK = 200;
+
+  var synth = window.speechSynthesis;
+  var essay = document.getElementById('essay-body');
+  var bar = document.getElementById('audio-reader');
+  var backEl = document.getElementById('audio-reader-back');
+  var playEl = document.getElementById('audio-reader-play');
+  var forwardEl = document.getElementById('audio-reader-forward');
+  var statusEl = document.getElementById('audio-reader-status');
+  var restartEl = document.getElementById('audio-reader-restart');
+  var closeEl = document.getElementById('audio-reader-close');
+  var prefsGroup = document.getElementById('reader-audio-group');
+  var enabledEl = document.getElementById('reader-audio-enabled');
+  var voiceGroup = document.getElementById('reader-audio-voice-group');
+  var voiceEl = document.getElementById('reader-audio-voice');
+  var rateGroup = document.getElementById('reader-audio-rate-group');
+  var rateEl = document.getElementById('reader-audio-rate');
+  var resetEl = document.getElementById('reader-reset');
+  if (!synth || !window.SpeechSynthesisUtterance || !essay || !bar ||
+      !enabledEl) return;
+
+  function load(key) {
+    try { return localStorage.getItem(key); }
+    catch (e) { return null; } /* private mode etc. */
+  }
+
+  function store(key, value) {
+    try {
+      if (value === null) localStorage.removeItem(key);
+      else localStorage.setItem(key, value);
+    } catch (e) { /* ignore */ }
+  }
+
+  // ---- The text -----------------------------------------------------------
+
+  // Footnotes, code, tables and diagrams are not read aloud.
+  var SKIP = '.footnotes, pre, table, .mermaid, script, style';
+  var STRIP = 'sup[role="doc-noteref"], .footnote, ul, ol, ' + SKIP;
+  var rootLang = (document.documentElement.getAttribute('lang') || '')
+    .toLowerCase();
+
+  function blockText(el) {
+    var copy = el.cloneNode(true);
+    copy.querySelectorAll(STRIP).forEach(function (n) { n.remove(); });
+    return copy.textContent.replace(/\s+/g, ' ').trim();
+  }
+
+  // FNV-1a, to recognise a block again after the essay has been edited.
+  function hash(text) {
+    var h = 0x811c9dc5;
+    for (var i = 0; i < text.length; i++) {
+      h ^= text.charCodeAt(i);
+      h = Math.imul(h, 0x01000193);
+    }
+    return (h >>> 0).toString(36);
+  }
+
+  var blocks = [];
+  essay.querySelectorAll('h1, h2, h3, h4, h5, h6, p, li')
+    .forEach(function (el) {
+      if (el.closest(SKIP) || el.querySelector('.github-link')) return;
+      // A loose list item's paragraphs are read as blocks of their own.
+      if (el.tagName === 'LI' &&
+          el.querySelector('p, h1, h2, h3, h4, h5, h6')) return;
+      var text = blockText(el);
+      if (!/[A-Za-z0-9À-￿]/.test(text)) return;
+      var langEl = el.closest('[lang]');
+      var lang = langEl && langEl !== document.documentElement ?
+        langEl.getAttribute('lang') : '';
+      blocks.push({ el: el, text: text, hash: hash(text), lang: lang,
+                    chunks: null });
+    });
+  if (!blocks.length) return;
+
+  // Join pieces, in order, into chunks no longer than MAX_CHUNK.
+  function pack(pieces) {
+    var out = [];
+    pieces.forEach(function (p) {
+      var last = out.length - 1;
+      if (last >= 0 && (out[last] + p).length <= MAX_CHUNK) out[last] += p;
+      else out.push(p);
+    });
+    return out;
+  }
+
+  function splitLong(sentence) {
+    if (sentence.length <= MAX_CHUNK) return [sentence];
+    var clauses = sentence.match(/[^,;:—]+(?:[,;:—]+\s*|$)/g) ||
+      [sentence];
+    var pieces = [];
+    clauses.forEach(function (c) {
+      if (c.length <= MAX_CHUNK) pieces.push(c);
+      else pieces.push.apply(pieces, pack(c.match(/\S+\s*/g) || [c]));
+    });
+    return pack(pieces);
+  }
+
+  var segmenter = window.Intl && Intl.Segmenter ?
+    new Intl.Segmenter('en', { granularity: 'sentence' }) : null;
+
+  function sentences(text) {
+    if (segmenter) {
+      return Array.from(segmenter.segment(text), function (s) {
+        return s.segment;
+      });
+    }
+    return text.match(/[^.!?]+(?:[.!?]+["'’”)\]]*\s*|$)/g) ||
+      [text];
+  }
+
+  function chunksOf(block) {
+    if (!block.chunks) {
+      var chunks = [];
+      sentences(block.text).forEach(function (s) {
+        splitLong(s).forEach(function (c) {
+          c = c.trim();
+          if (c) chunks.push(c);
+        });
+      });
+      block.chunks = chunks.length ? chunks : [block.text];
+    }
+    return block.chunks;
+  }
+
+  // ---- Voices and speed ---------------------------------------------------
+
+  var LANG_ORDER = ['en-gb', 'en-nz', 'en-au', 'en-ie', 'en-us'];
+  var QUALITY = /natural|neural|online|premium|enhanced|google/i;
+
+  function langRank(voice) {
+    var i = LANG_ORDER.indexOf(voice.lang.replace('_', '-').toLowerCase());
+    return i < 0 ? LANG_ORDER.length : i;
+  }
+
+  function englishVoices() {
+    return synth.getVoices().filter(function (v) {
+      return /^en([-_]|$)/i.test(v.lang);
+    }).sort(function (a, b) {
+      return langRank(a) - langRank(b) ||
+        (QUALITY.test(b.name) ? 1 : 0) - (QUALITY.test(a.name) ? 1 : 0) ||
+        a.name.localeCompare(b.name);
+    });
+  }
+
+  var voices = [];
+  var voice = null;
+  var rate = 1;
+
+  function populateVoices() {
+    voices = englishVoices();
+    var wanted = load(STORAGE_VOICE);
+    voice = voices.filter(function (v) { return v.voiceURI === wanted; })[0] ||
+      voices[0] || null;
+    voiceEl.textContent = '';
+    if (!voices.length) {
+      voiceEl.appendChild(new Option('Browser default', ''));
+      voiceEl.disabled = true;
+      return;
+    }
+    voiceEl.disabled = false;
+    voices.forEach(function (v) {
+      var label = v.name + ' (' + v.lang.replace('_', '-') + ')';
+      voiceEl.appendChild(new Option(label, v.voiceURI, false, v === voice));
+    });
+  }
+
+  function safeRate(r) {
+    return RATES.indexOf(r) >= 0 ? r : 1;
+  }
+
+  function applyRate(r) {
+    rate = safeRate(r);
+    rateEl.value = String(rate);
+  }
+
+  RATES.forEach(function (r) {
+    rateEl.appendChild(new Option(r + '×', String(r)));
+  });
+
+  // ---- Playback -----------------------------------------------------------
+
+  var cur = { block: 0, chunk: 0 };
+  var playing = false;
+  var finished = false;
+  // Each utterance carries the generation in which it was spoken, so that
+  // the events of one that was cancelled are ignored.
+  var generation = 0;
+  var startedAt = 0;
+  var utterance = null; // Held so that Chrome does not drop its events.
+  var marked = null;
+
+  function inView(el) {
+    var r = el.getBoundingClientRect();
+    return r.bottom > 0 && r.top < window.innerHeight - bar.offsetHeight;
+  }
+
+  // Mark the block being read.  The page follows the reading only while the
+  // previously marked block was in view, so a listener who scrolls away to
+  // look at something else is left there.
+  function mark(follow) {
+    var el = blocks[cur.block].el;
+    if (marked === el) return;
+    var following = follow && (!marked || inView(marked));
+    if (marked) marked.classList.remove('audio-reader-current');
+    marked = el;
+    el.classList.add('audio-reader-current');
+    if (following && !inView(el)) {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+      el.scrollIntoView({ block: 'center',
+                          behavior: reduce.matches ? 'auto' : 'smooth' });
+    }
+  }
+
+  function unmark() {
+    if (marked) marked.classList.remove('audio-reader-current');
+    marked = null;
+  }
+
+  function atBeginning() {
+    return cur.block === 0 && cur.chunk === 0;
+  }
+
+  function update() {
+    var n = cur.block + 1;
+    var of = ' ' + n + ' of ' + blocks.length;
+    playEl.classList.toggle('audio-reader-playing', playing);
+    playEl.setAttribute('aria-label', playing ? 'Pause' : 'Play');
+    playEl.title = playing ? 'Pause' : 'Play';
+    backEl.disabled = atBeginning();
+    forwardEl.disabled = cur.block + 1 >= blocks.length;
+    restartEl.hidden = atBeginning() && !finished;
+    if (finished) statusEl.textContent = 'Finished';
+    else if (playing) statusEl.textContent = 'Reading paragraph' + of;
+    else if (atBeginning()) statusEl.textContent = 'Ready';
+    else statusEl.textContent = 'Paused at paragraph' + of;
+  }
+
+  function savePosition() {
+    if (finished) return;
+    var b = blocks[cur.block];
+    store(STORAGE_POSITION, JSON.stringify({
+      block: cur.block, sentence: cur.chunk, hash: b.hash, savedAt: Date.now()
+    }));
+  }
+
+  function restorePosition() {
+    var saved;
+    try { saved = JSON.parse(load(STORAGE_POSITION)); }
+    catch (e) { saved = null; }
+    if (!saved || typeof saved.block !== 'number') return;
+    var i = saved.block;
+    var chunk = saved.sentence | 0;
+    if (!blocks[i] || blocks[i].hash !== saved.hash) {
+      // The essay has changed since: find the same text, or stay close.
+      var found = -1;
+      for (var j = 0; j < blocks.length && found < 0; j++) {
+        if (blocks[j].hash === saved.hash) found = j;
+      }
+      if (found < 0) chunk = 0;
+      i = found >= 0 ? found : Math.min(Math.max(i, 0), blocks.length - 1);
+    }
+    var last = chunksOf(blocks[i]).length - 1;
+    cur = { block: i, chunk: Math.min(Math.max(chunk, 0), last) };
+  }
+
+  function speak() {
+    var block = blocks[cur.block];
+    var u = new SpeechSynthesisUtterance(chunksOf(block)[cur.chunk]);
+    var g = ++generation;
+    if (block.lang && (!voice || voice.lang.toLowerCase().split(/[-_]/)[0] !==
+                       block.lang.toLowerCase().split('-')[0])) {
+      u.lang = block.lang;
+    } else if (voice) {
+      u.voice = voice;
+      u.lang = voice.lang;
+    } else {
+      u.lang = rootLang || 'en';
+    }
+    u.rate = rate;
+    u.onstart = function () { if (g === generation) startedAt = Date.now(); };
+    u.onend = function () { if (g === generation && playing) advance(); };
+    u.onerror = function (e) {
+      if (g !== generation || e.error === 'interrupted' ||
+          e.error === 'canceled') return;
+      playing = false;
+      update();
+      statusEl.textContent = 'Speech failed (' + e.error + ')';
+    };
+    utterance = u;
+    startedAt = Date.now();
+    synth.speak(u);
+    mark(true);
+    savePosition();
+    update();
+  }
+
+  function advance() {
+    if (cur.chunk + 1 < chunksOf(blocks[cur.block]).length) {
+      cur.chunk++;
+    } else if (cur.block + 1 < blocks.length) {
+      cur = { block: cur.block + 1, chunk: 0 };
+    } else {
+      playing = false;
+      finished = true;
+      cur = { block: 0, chunk: 0 };
+      store(STORAGE_POSITION, null);
+      unmark();
+      update();
+      return;
+    }
+    speak();
+  }
+
+  function play() {
+    finished = false;
+    playing = true;
+    generation++;
+    synth.cancel();
+    speak();
+  }
+
+  function pause() {
+    playing = false;
+    generation++;
+    synth.cancel();
+    savePosition();
+    update();
+  }
+
+  function goTo(block, chunk) {
+    finished = false;
+    cur = { block: block, chunk: chunk };
+    if (playing) {
+      play();
+    } else {
+      mark(true);
+      savePosition();
+      update();
+    }
+  }
+
+  playEl.addEventListener('click', function () {
+    if (playing) pause(); else play();
+  });
+
+  backEl.addEventListener('click', function () {
+    var atStart = cur.chunk === 0 &&
+      (!playing || Date.now() - startedAt < BACK_GRACE_MS);
+    if (atStart && cur.block > 0) goTo(cur.block - 1, 0);
+    else goTo(cur.block, 0);
+  });
+
+  forwardEl.addEventListener('click', function () {
+    if (cur.block + 1 < blocks.length) goTo(cur.block + 1, 0);
+  });
+
+  restartEl.addEventListener('click', function () {
+    goTo(0, 0);
+    if (!playing) {
+      unmark();
+      store(STORAGE_POSITION, null);
+    }
+    update();
+  });
+
+  // ---- Showing and hiding the player --------------------------------------
+
+  function setEnabled(on, remember) {
+    enabledEl.checked = on;
+    voiceGroup.hidden = !on;
+    rateGroup.hidden = !on;
+    bar.hidden = !on;
+    document.body.classList.toggle('audio-reader-on', on);
+    if (on) {
+      if (!atBeginning()) mark(false);
+    } else {
+      if (playing) pause();
+      unmark();
+    }
+    if (remember) store(STORAGE_ENABLED, on ? '1' : null);
+  }
+
+  enabledEl.addEventListener('change', function () {
+    setEnabled(enabledEl.checked, true);
+  });
+
+  closeEl.addEventListener('click', function () {
+    setEnabled(false, true);
+    enabledEl.focus();
+  });
+
+  voiceEl.addEventListener('change', function () {
+    voice = voices.filter(function (v) {
+      return v.voiceURI === voiceEl.value;
+    })[0] || null;
+    store(STORAGE_VOICE, voice ? voice.voiceURI : null);
+    if (playing) play();
+  });
+
+  rateEl.addEventListener('change', function () {
+    applyRate(parseFloat(rateEl.value));
+    store(STORAGE_RATE, String(rate));
+    if (playing) play();
+  });
+
+  if (resetEl) {
+    resetEl.addEventListener('click', function () {
+      store(STORAGE_VOICE, null);
+      store(STORAGE_RATE, null);
+      populateVoices();
+      applyRate(1);
+      setEnabled(false, true);
+    });
+  }
+
+  window.addEventListener('pagehide', function () {
+    if (playing) savePosition();
+    synth.cancel();
+  });
+
+  // A page restored from the back-forward cache is silent, since pagehide
+  // cancelled its speech.
+  window.addEventListener('pageshow', function (e) {
+    if (e.persisted && playing) {
+      playing = false;
+      update();
+    }
+  });
+
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'hidden' && playing) savePosition();
+  });
+
+  populateVoices();
+  if (typeof synth.addEventListener === 'function') {
+    synth.addEventListener('voiceschanged', populateVoices);
+  } else {
+    synth.onvoiceschanged = populateVoices;
+  }
+  applyRate(parseFloat(load(STORAGE_RATE)));
+  restorePosition();
+  prefsGroup.hidden = false;
+  setEnabled(load(STORAGE_ENABLED) === '1', false);
+  update();
+})();
+</script>
