@@ -11,7 +11,9 @@ stopped.
 
 The text is spoken one sentence at a time.  This avoids Chrome's habit of
 stopping long utterances part-way, and it gives the saved position and the
-Back and Forward buttons a natural unit.  "Read from here" starts at the
+Back and Forward buttons a natural unit.  A table is read a row at a
+time: its header row is announced once, and each cell is prefixed with its
+column's heading when that heading is short.  "Read from here" starts at the
 caret or the selection if it is on screen, and otherwise at the text at the
 top of the window, so a reader who has read part of an essay, here or on
 another device, can listen to the rest.  Pausing cancels the speech and later
@@ -112,20 +114,88 @@ unreliable on Android and with Chrome's network voices.
 
   // ---- The text -----------------------------------------------------------
 
-  // Footnotes, code, tables and diagrams are not read aloud.
-  var SKIP = '.footnotes, pre, table, .mermaid, script, style';
-  var STRIP = 'sup[role="doc-noteref"], .footnote, ul, ol, ' + SKIP;
+  // Footnotes, code, diagrams and tables of contents are not read aloud.
+  var SKIP = '.footnotes, pre, .mermaid, script, style, ' +
+    'table.table-of-contents';
+  // A table's rows are blocks of their own, so other blocks leave it out;
+  // so do list items their nested lists, which are read separately.
+  var CELL_STRIP = 'sup[role="doc-noteref"], .footnote, table, ' + SKIP;
+  var STRIP = 'ul, ol, ' + CELL_STRIP;
   var rootLang = (document.documentElement.getAttribute('lang') || '')
     .toLowerCase();
 
-  // The spoken text of a copied element or document fragment.
-  function cleanText(copy) {
-    copy.querySelectorAll(STRIP).forEach(function (n) { n.remove(); });
+  // The spoken text of an element or document fragment, which is unchanged.
+  function cleanText(node, strip) {
+    var copy = node.cloneNode(true);
+    copy.querySelectorAll(strip || STRIP)
+      .forEach(function (n) { n.remove(); });
     return copy.textContent.replace(/\s+/g, ' ').trim();
   }
 
-  function blockText(el) {
-    return cleanText(el.cloneNode(true));
+  // Call fn(text, column) for each cell of a row, or of part of one.
+  function eachCell(row, fn) {
+    var col = 0;
+    Array.from(row.children).forEach(function (cell) {
+      fn(cleanText(cell, CELL_STRIP), col);
+      col += cell.colSpan || 1;
+    });
+  }
+
+  var listFormat = window.Intl && Intl.ListFormat ?
+    new Intl.ListFormat('en-GB', { type: 'conjunction' }) : null;
+
+  function readHead(row) {
+    var names = [];
+    eachCell(row, function (text) { if (text) names.push(text); });
+    if (!names.length) return '';
+    return 'A table with the column' + (names.length > 1 ? 's ' : ' ') +
+      (listFormat ? listFormat.format(names) : names.join(', ')) + '.';
+  }
+
+  // A row's cells as sentences, each prefixed with its column's heading
+  // when the heading has at most four words.
+  function rowReader(headings) {
+    return function (row) {
+      var out = [];
+      eachCell(row, function (text, col) {
+        if (!text) return;
+        if (!/[.!?:;]["'’”)\]]*$/.test(text)) text += '.';
+        var h = headings[col];
+        out.push(h && h.split(' ').length <= 4 ? h + ': ' + text : text);
+      });
+      return out.join(' ');
+    };
+  }
+
+  // A table's header row (the last row of its head, or else a first row of
+  // header cells alone) and the reader of its other rows.
+  var tables = new Map();
+  function tableOf(table) {
+    if (!tables.has(table)) {
+      var head = table.tHead && table.tHead.rows.length ?
+        table.tHead.rows[table.tHead.rows.length - 1] :
+        table.rows.length && !table.rows[0].querySelector('td') ?
+          table.rows[0] : null;
+      var headings = [];
+      if (head) eachCell(head, function (text, col) { headings[col] = text; });
+      tables.set(table, { head: head, readRow: rowReader(headings) });
+    }
+    return tables.get(table);
+  }
+
+  // The function that gives an element's spoken text, or null when the
+  // element is not a block of its own.
+  function readerOf(el) {
+    var table = el.closest('table');
+    if (el.tagName === 'TR') {
+      var t = tableOf(table);
+      return el === t.head ? readHead : t.readRow;
+    }
+    if (table && el.tagName !== 'CAPTION') return null; /* read by its row */
+    // A loose list item's paragraphs are read as blocks of their own.
+    if (el.tagName === 'LI' &&
+        el.querySelector('p, h1, h2, h3, h4, h5, h6')) return null;
+    return cleanText;
   }
 
   // FNV-1a, to recognise a block again after the essay has been edited.
@@ -139,19 +209,18 @@ unreliable on Android and with Chrome's network voices.
   }
 
   var blocks = [];
-  essay.querySelectorAll('h1, h2, h3, h4, h5, h6, p, li')
+  essay.querySelectorAll('h1, h2, h3, h4, h5, h6, p, li, caption, tr')
     .forEach(function (el) {
       if (el.closest(SKIP) || el.querySelector('.github-link')) return;
-      // A loose list item's paragraphs are read as blocks of their own.
-      if (el.tagName === 'LI' &&
-          el.querySelector('p, h1, h2, h3, h4, h5, h6')) return;
-      var text = blockText(el);
+      var read = readerOf(el);
+      if (!read) return;
+      var text = read(el);
       if (!/[A-Za-z0-9À-￿]/.test(text)) return;
       var langEl = el.closest('[lang]');
       var lang = langEl && langEl !== document.documentElement ?
         langEl.getAttribute('lang') : '';
       blocks.push({ el: el, text: text, hash: hash(text), lang: lang,
-                    chunks: null });
+                    read: read, chunks: null });
     });
   if (!blocks.length) return;
 
@@ -484,7 +553,7 @@ unreliable on Android and with Chrome's network voices.
     before.setStart(blocks[i].el, 0);
     try { before.setEnd(picked.node, picked.offset); }
     catch (e) { return { block: i, chunk: 0 }; }
-    var at = cleanText(before.cloneContents()).length;
+    var at = blocks[i].read(before.cloneContents()).length;
     return { block: i, chunk: chunkAtOffset(i, at) };
   }
 
