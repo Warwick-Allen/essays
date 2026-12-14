@@ -18,6 +18,10 @@ web-ready copies from `docs/`, using a manifest-driven publishing script.
   publishing.
 - `scripts/check-style.py` and `scripts/bible.py` check an essay before it is
   published (see "Checking Essays" below).
+- `docs/_data/bible_books.tsv` lists the books of the Bible and their
+  abbreviations, for `scripts/bible.py` and the audio reader.
+- `docs/_data/pronunciations.yml` tells the audio reader how to say words
+  that speech synthesisers get wrong.
 - `.github/workflows/update-github-pages.yml` runs the publishing script on
   pushes to `main` and commits any updated `docs/` output.
 
