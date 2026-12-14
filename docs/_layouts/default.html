@@ -57,6 +57,21 @@
               <input type="range" id="reader-font-size" name="reader-font-size" min="90" max="150" step="5" value="100" aria-valuemin="90" aria-valuemax="150" aria-valuenow="100" aria-describedby="reader-font-size-value">
               <span class="reader-font-size-value" id="reader-font-size-value" aria-live="polite">100%</span>
             </div>
+            <div class="reader-control-group" id="reader-audio-group" hidden>
+              <span class="reader-label" id="reader-audio-label">Audio</span>
+              <label class="reader-checkbox">
+                <input type="checkbox" id="reader-audio-enabled" name="reader-audio-enabled" autocomplete="off" aria-describedby="reader-audio-label">
+                Show player
+              </label>
+            </div>
+            <div class="reader-control-group" id="reader-audio-voice-group" hidden>
+              <label class="reader-label" for="reader-audio-voice">Voice</label>
+              <select id="reader-audio-voice" name="reader-audio-voice" autocomplete="off"></select>
+            </div>
+            <div class="reader-control-group" id="reader-audio-rate-group" hidden>
+              <label class="reader-label" for="reader-audio-rate">Speed</label>
+              <select id="reader-audio-rate" name="reader-audio-rate" autocomplete="off"></select>
+            </div>
             <div class="reader-control-group reader-control-actions">
               <button type="button" class="reader-reset" id="reader-reset">Reset</button>
             </div>
@@ -93,6 +108,7 @@
           {{ content }}
         </div>
         {% include outline.html %}
+        {% include audio-reader.html %}
       </section>
     </div>
 
