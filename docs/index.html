@@ -114,18 +114,16 @@ title: Warwick Allen's Essays
   <div class="container">
     <h1>Warwick Allen's Essays</h1>
 
-    {% assign current_collection = '' %}
-    {% for essay in site.data.essays %}
-      {% if essay.collection != current_collection %}
-        {% unless forloop.first %}
-    </ul>
-    </section>
-        {% endunless %}
-    <section class="essay-collection" aria-labelledby="collection-{{ essay.collection | slugify }}">
-      <h2 class="collection-heading" id="collection-{{ essay.collection | slugify }}">{{ essay.collection }}</h2>
+    {% comment %}
+      Collections appear in manifest order; an essay appears under each
+      collection it names.  scripts/publish-essays.py validates the manifest.
+    {% endcomment %}
+    {% for collection in site.data.essays.collections %}
+    <section class="essay-collection" aria-labelledby="collection-{{ collection | slugify }}">
+      <h2 class="collection-heading" id="collection-{{ collection | slugify }}">{{ collection }}</h2>
       <ul class="essay-list">
-        {% assign current_collection = essay.collection %}
-      {% endif %}
+      {% for essay in site.data.essays.essays %}
+        {% unless essay.collections contains collection %}{% continue %}{% endunless %}
         <li class="essay-item">
           <h3 class="essay-title">
             {% if essay.type == 'html' %}
@@ -138,9 +136,10 @@ title: Warwick Allen's Essays
           </h3>
           <p class="essay-description">{{ essay.description }}</p>
         </li>
-    {% endfor %}
-    </ul>
+      {% endfor %}
+      </ul>
     </section>
+    {% endfor %}
 
     <footer>
       <p>
