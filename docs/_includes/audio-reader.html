@@ -11,7 +11,10 @@ stopped.
 
 The text is spoken one sentence at a time.  This avoids Chrome's habit of
 stopping long utterances part-way, and it gives the saved position and the
-Back and Forward buttons a natural unit.  Pausing cancels the speech and later
+Back and Forward buttons a natural unit.  "Read from here" starts at the
+caret or the selection if it is on screen, and otherwise at the text at the
+top of the window, so a reader who has read part of an essay, here or on
+another device, can listen to the rest.  Pausing cancels the speech and later
 replays the interrupted sentence, because speechSynthesis.pause() is
 unreliable on Android and with Chrome's network voices.
 {% endcomment %}
@@ -40,6 +43,14 @@ unreliable on Android and with Chrome's network voices.
           title="Forward to the next paragraph">
     <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16">
       <path d="M11.5 2h2v12h-2zM2 2.5v11L10.5 8z"></path>
+    </svg>
+  </button>
+  <button type="button" class="audio-reader-button" id="audio-reader-here"
+          aria-label="Read from here"
+          title="Read from the selected text, or from the top of the window">
+    <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16">
+      <path d="M1.5 2h4v1.5H4.25v9H5.5V14h-4v-1.5h1.25v-9H1.5z"></path>
+      <path d="M8 3.5v9L15 8z"></path>
     </svg>
   </button>
   <span class="audio-reader-status" id="audio-reader-status"></span>
@@ -73,6 +84,7 @@ unreliable on Android and with Chrome's network voices.
   var backEl = document.getElementById('audio-reader-back');
   var playEl = document.getElementById('audio-reader-play');
   var forwardEl = document.getElementById('audio-reader-forward');
+  var hereEl = document.getElementById('audio-reader-here');
   var statusEl = document.getElementById('audio-reader-status');
   var restartEl = document.getElementById('audio-reader-restart');
   var closeEl = document.getElementById('audio-reader-close');
@@ -106,10 +118,14 @@ unreliable on Android and with Chrome's network voices.
   var rootLang = (document.documentElement.getAttribute('lang') || '')
     .toLowerCase();
 
-  function blockText(el) {
-    var copy = el.cloneNode(true);
+  // The spoken text of a copied element or document fragment.
+  function cleanText(copy) {
     copy.querySelectorAll(STRIP).forEach(function (n) { n.remove(); });
     return copy.textContent.replace(/\s+/g, ' ').trim();
+  }
+
+  function blockText(el) {
+    return cleanText(el.cloneNode(true));
   }
 
   // FNV-1a, to recognise a block again after the essay has been edited.
@@ -419,6 +435,76 @@ unreliable on Android and with Chrome's network voices.
 
   forwardEl.addEventListener('click', function () {
     if (cur.block + 1 < blocks.length) goTo(cur.block + 1, 0);
+  });
+
+  // ---- Reading from here --------------------------------------------------
+
+  var blockIndex = new Map(blocks.map(function (b, i) { return [b.el, i]; }));
+
+  // The innermost block holding a node, or -1.
+  function blockOf(node) {
+    for (var n = node; n && n !== essay; n = n.parentNode) {
+      if (blockIndex.has(n)) return blockIndex.get(n);
+    }
+    return -1;
+  }
+
+  // The chunk of block i that holds the character at offset `at` of the
+  // block's text; the chunks are trimmed pieces of that text, in order.
+  function chunkAtOffset(i, at) {
+    var text = blocks[i].text;
+    var chunks = chunksOf(blocks[i]);
+    var from = 0;
+    for (var k = 0; k < chunks.length; k++) {
+      var start = text.indexOf(chunks[k], from);
+      if (start < 0) break;
+      from = start + chunks[k].length;
+      if (at < from) return k;
+    }
+    return chunks.length - 1;
+  }
+
+  // The start of the last selection, or the caret, made in the essay.  It
+  // is remembered because a tap on the bar can clear the selection first.
+  var picked = null;
+
+  document.addEventListener('selectionchange', function () {
+    var sel = window.getSelection();
+    if (!sel || !sel.rangeCount) return;
+    var r = sel.getRangeAt(0);
+    if (blockOf(r.startContainer) >= 0) {
+      picked = { node: r.startContainer, offset: r.startOffset };
+    }
+  });
+
+  function pickedPlace() {
+    var i = picked ? blockOf(picked.node) : -1;
+    if (i < 0 || !inView(blocks[i].el)) return null;
+    var before = document.createRange();
+    before.setStart(blocks[i].el, 0);
+    try { before.setEnd(picked.node, picked.offset); }
+    catch (e) { return { block: i, chunk: 0 }; }
+    var at = cleanText(before.cloneContents()).length;
+    return { block: i, chunk: chunkAtOffset(i, at) };
+  }
+
+  // The first block whose text shows at the top of the window.  For one cut
+  // by the top edge, guess the sentence from the share of it scrolled past.
+  function viewPlace() {
+    for (var i = 0; i < blocks.length; i++) {
+      var r = blocks[i].el.getBoundingClientRect();
+      if (!r.height || r.bottom <= 0) continue;
+      if (r.top >= 0) return { block: i, chunk: 0 };
+      var past = -r.top / r.height;
+      return { block: i,
+               chunk: chunkAtOffset(i, past * blocks[i].text.length) };
+    }
+    return { block: blocks.length - 1, chunk: 0 };
+  }
+
+  hereEl.addEventListener('click', function () {
+    cur = pickedPlace() || viewPlace();
+    play();
   });
 
   restartEl.addEventListener('click', function () {
