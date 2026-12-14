@@ -76,11 +76,6 @@ This essay was commissioned with the following brief:
 > The essay should contain two main sections: first a positive case for
 > Christ's divinity, then rebuttals to the strongest cases against His
 > divinity.
-> The essay should be comprehensive and thorough.
-> Prioritise ease-of-understanding over clever rhetoric.
-> You may use technical terms or theological jargon where that is justified,
-> but if the same point can be made in plain English, opt for the
-> plain-English version.
 
 ### 1.2 What the claim means, and what it does not mean
 
