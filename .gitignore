@@ -26,6 +26,7 @@
 !docs/_includes/breadcrumbs.html
 !docs/_includes/head-custom.html
 !docs/_includes/mermaid.html
+!docs/_includes/outline.html
 *.css
 # *.ps
 # *.eps

@@ -1,0 +1,200 @@
+{% comment %}
+An "Outline" of the essay's headings, after the style of GitHub's Markdown
+viewer: a button opens a panel that lists the headings, filters them as one
+types, and marks the section being read. The script builds the list from the
+rendered headings, so the panel appears only on pages that have some.
+{% endcomment %}
+<nav class="outline" id="outline" aria-label="Outline" hidden>
+  <button type="button" class="outline-toggle" id="outline-toggle"
+          aria-expanded="false" aria-controls="outline-panel"
+          title="Outline">
+    <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16">
+      <path d="M5.75 2.5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0-1.5Zm0 5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0-1.5Zm0 5h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1 0-1.5ZM2 14a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm1-6a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM2 4a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"></path>
+    </svg>
+    <span class="outline-toggle-label">Outline</span>
+  </button>
+  <aside class="outline-panel" id="outline-panel" hidden>
+    <header class="outline-header">
+      <span class="outline-title" id="outline-title">Outline</span>
+      <button type="button" class="outline-close" id="outline-close"
+              aria-label="Close outline">
+        <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16">
+          <path d="M3.72 3.72a.75.75 0 0 1 1.06 0L8 6.94l3.22-3.22a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734L9.06 8l3.22 3.22a.749.749 0 0 1-.326 1.275.749.749 0 0 1-.734-.215L8 9.06l-3.22 3.22a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042L6.94 8 3.72 4.78a.75.75 0 0 1 0-1.06Z"></path>
+        </svg>
+      </button>
+    </header>
+    <label class="outline-filter">
+      <svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16">
+        <path d="M.75 3h14.5a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1 0-1.5ZM3 7.75A.75.75 0 0 1 3.75 7h8.5a.75.75 0 0 1 0 1.5h-8.5A.75.75 0 0 1 3 7.75Zm3 4a.75.75 0 0 1 .75-.75h2.5a.75.75 0 0 1 0 1.5h-2.5a.75.75 0 0 1-.75-.75Z"></path>
+      </svg>
+      <input type="search" id="outline-filter" placeholder="Filter headings"
+             aria-label="Filter headings" autocomplete="off" spellcheck="false">
+    </label>
+    <ul class="outline-list" id="outline-list" aria-labelledby="outline-title"></ul>
+    <p class="outline-empty" id="outline-empty" hidden>No matching headings.</p>
+  </aside>
+</nav>
+<script>
+(function () {
+  var STORAGE_OPEN = 'essayOutlineOpen';
+  // From this width, the panel fits in the margin beside the text, so it may
+  // stay open while one reads; below it, the panel covers the text.
+  var docked = window.matchMedia('(min-width: 1280px)');
+
+  var outline = document.getElementById('outline');
+  var toggle = document.getElementById('outline-toggle');
+  var panel = document.getElementById('outline-panel');
+  var closeEl = document.getElementById('outline-close');
+  var filterEl = document.getElementById('outline-filter');
+  var list = document.getElementById('outline-list');
+  var empty = document.getElementById('outline-empty');
+  var essay = document.getElementById('essay-body');
+  if (!outline || !essay) return;
+
+  // The title block's headings (the title itself and "Abstract") are not
+  // sections of the essay.
+  var headings = Array.prototype.filter.call(
+    essay.querySelectorAll('h1, h2, h3, h4, h5, h6'),
+    function (h) { return !h.closest('.essay-title-block'); }
+  );
+  if (!headings.length) return;
+
+  function headingText(h) {
+    var copy = h.cloneNode(true);
+    copy.querySelectorAll('sup[role="doc-noteref"], .footnote')
+      .forEach(function (n) { n.remove(); });
+    return copy.textContent.replace(/\s+/g, ' ').trim();
+  }
+
+  var used = {};
+  headings.forEach(function (h) { if (h.id) used[h.id] = true; });
+
+  function ensureId(h, text) {
+    if (h.id) return h.id;
+    var base = text.toLowerCase().replace(/[^\w\- ]+/g, '')
+      .replace(/ /g, '-') || 'section';
+    var id = base;
+    for (var n = 1; used[id] || document.getElementById(id); n++) {
+      id = base + '-' + n;
+    }
+    used[id] = true;
+    h.id = id;
+    return id;
+  }
+
+  var topLevel = Math.min.apply(null, headings.map(function (h) {
+    return parseInt(h.tagName.charAt(1), 10);
+  }));
+
+  var items = headings.map(function (h) {
+    var text = headingText(h);
+    var li = document.createElement('li');
+    var a = document.createElement('a');
+    a.href = '#' + encodeURIComponent(ensureId(h, text));
+    a.textContent = text;
+    li.style.setProperty('--outline-depth',
+      parseInt(h.tagName.charAt(1), 10) - topLevel);
+    li.appendChild(a);
+    list.appendChild(li);
+    return { heading: h, item: li, link: a, text: text.toLowerCase() };
+  });
+
+  function setOpen(open, remember) {
+    panel.hidden = !open;
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    outline.classList.toggle('outline--open', open);
+    if (remember) {
+      try { localStorage.setItem(STORAGE_OPEN, open ? '1' : '0'); }
+      catch (e) { /* private mode etc. */ }
+    }
+    if (open) markCurrent();
+  }
+
+  toggle.addEventListener('click', function () {
+    var open = panel.hidden;
+    setOpen(open, docked.matches);
+    if (open) filterEl.focus();
+  });
+
+  closeEl.addEventListener('click', function () {
+    setOpen(false, docked.matches);
+    toggle.focus();
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !panel.hidden && !docked.matches) {
+      setOpen(false, false);
+      toggle.focus();
+    }
+  });
+
+  // A panel that covers the text closes when one clicks away or follows a
+  // link; a docked one stays open.
+  document.addEventListener('click', function (e) {
+    if (!panel.hidden && !docked.matches && !outline.contains(e.target)) {
+      setOpen(false, false);
+    }
+  });
+
+  list.addEventListener('click', function (e) {
+    if (e.target.closest('a') && !docked.matches) setOpen(false, false);
+  });
+
+  filterEl.addEventListener('input', function () {
+    var query = filterEl.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function (it) {
+      var match = !query || it.text.indexOf(query) !== -1;
+      it.item.hidden = !match;
+      if (match) shown++;
+    });
+    empty.hidden = shown > 0;
+  });
+
+  // Mark the last heading that has scrolled past the top of the window.
+  var current = null;
+  var pending = false;
+
+  function markCurrent() {
+    pending = false;
+    if (panel.hidden) return;
+    var found = null;
+    for (var i = 0; i < items.length; i++) {
+      if (items[i].heading.getBoundingClientRect().top > 80) break;
+      found = items[i];
+    }
+    if (found === current) return;
+    if (current) {
+      current.item.classList.remove('outline-current');
+      current.link.removeAttribute('aria-current');
+    }
+    current = found;
+    if (current) {
+      current.item.classList.add('outline-current');
+      current.link.setAttribute('aria-current', 'location');
+      // Keep the mark in view within the list, without scrolling the page.
+      var top = current.item.offsetTop - list.offsetTop;
+      var bottom = top + current.item.offsetHeight;
+      if (top < list.scrollTop) {
+        list.scrollTop = top;
+      } else if (bottom > list.scrollTop + list.clientHeight) {
+        list.scrollTop = bottom - list.clientHeight;
+      }
+    }
+  }
+
+  window.addEventListener('scroll', function () {
+    if (!pending) {
+      pending = true;
+      window.requestAnimationFrame(markCurrent);
+    }
+  }, { passive: true });
+
+  outline.hidden = false;
+
+  var wasOpen = false;
+  try { wasOpen = localStorage.getItem(STORAGE_OPEN) === '1'; }
+  catch (e) { /* ignore */ }
+  if (wasOpen && docked.matches) setOpen(true, false);
+})();
+</script>
