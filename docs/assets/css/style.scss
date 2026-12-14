@@ -172,6 +172,214 @@ table.table-of-contents tr:hover {
   background-color: #161b22;
 }
 
+/* Outline of the essay's headings (_includes/outline.html), after GitHub's
+   Markdown viewer. The button stays in the top right-hand corner of the
+   window, and the panel opens beneath it. From 1280px, the panel fits in the
+   margin beside the text. */
+.outline {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.outline[hidden],
+.outline-panel[hidden],
+.outline-list li[hidden],
+.outline-empty[hidden] {
+  display: none !important;
+}
+
+.outline svg {
+  flex-shrink: 0;
+  fill: currentColor;
+}
+
+.outline-toggle,
+.outline-close {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font: inherit;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.outline-toggle {
+  padding: 5px 12px;
+  border: 1px solid #30363d;
+  background-color: #21262d;
+  color: #c9d1d9;
+  font-weight: 500;
+  box-shadow: 0 0 transparent;
+}
+
+.outline-toggle:hover,
+.outline--open .outline-toggle {
+  border-color: #8b949e;
+  background-color: #30363d;
+}
+
+.outline-close {
+  padding: 6px;
+  border: 0;
+  background: transparent;
+  color: #8b949e;
+}
+
+.outline-close:hover {
+  background-color: rgba(177, 186, 196, 0.12);
+  color: #e6edf3;
+}
+
+.outline-panel {
+  display: flex;
+  flex-direction: column;
+  width: min(20rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 5rem);
+  margin-top: 0.5rem;
+  padding: 0.5rem 0;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  background-color: #161b22;
+  box-shadow: 0 8px 24px rgba(1, 4, 9, 0.75);
+}
+
+/* The site's blanket dark background for headers would otherwise show as a
+   band across the panel. */
+.outline .outline-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.5rem 0.25rem 1rem;
+  background: transparent !important;
+}
+
+.outline-title {
+  font-weight: 600;
+  color: #e6edf3;
+}
+
+.outline-filter {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.25rem 1rem 0.5rem;
+  padding: 0 0.5rem;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  background-color: #0d1117;
+  color: #8b949e;
+  cursor: text;
+}
+
+.outline-filter:focus-within {
+  border-color: #58a6ff;
+  box-shadow: inset 0 0 0 1px #58a6ff;
+}
+
+.outline-filter input {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 5px 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #e6edf3;
+  font: inherit;
+}
+
+.outline-filter input::placeholder {
+  color: #6e7681;
+}
+
+.outline-list {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  margin: 0 !important;
+  padding: 0 0.5rem !important;
+  list-style: none !important;
+  list-style-image: none !important;
+}
+
+.outline-list li {
+  position: relative;
+  margin: 0 !important;
+}
+
+.outline-list a {
+  display: block;
+  padding: 6px 8px 6px calc(8px + var(--outline-depth, 0) * 16px);
+  border-radius: 6px;
+  color: #c9d1d9;
+  overflow-wrap: anywhere;
+}
+
+.outline-list a:hover {
+  background-color: rgba(177, 186, 196, 0.12);
+  color: #e6edf3;
+  text-decoration: none;
+}
+
+.outline-list .outline-current a {
+  background-color: rgba(177, 186, 196, 0.08);
+  color: #e6edf3;
+  font-weight: 600;
+}
+
+.outline-list .outline-current::before {
+  content: "";
+  position: absolute;
+  top: calc(50% - 12px);
+  left: -6px;
+  width: 4px;
+  height: 24px;
+  border-radius: 6px;
+  background-color: #1f6feb;
+}
+
+.outline-empty {
+  margin: 0;
+  padding: 0.5rem 1rem;
+  color: #8b949e;
+}
+
+.outline-toggle:focus-visible,
+.outline-close:focus-visible,
+.outline-list a:focus-visible {
+  outline: 2px solid #58a6ff;
+  outline-offset: -2px;
+}
+
+/* Keep a docked panel clear of the 640px text column. */
+@media screen and (min-width: 1280px) {
+  .outline-panel {
+    width: min(20rem, calc(50vw - 320px - 2.5rem));
+  }
+}
+
+/* Leave only the icon on a narrow screen, where the button covers the text. */
+@media screen and (max-width: 768px) {
+  .outline-toggle {
+    padding: 6px;
+  }
+
+  .outline-toggle-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+}
+
 
 /* Horizontal rule styling */
 hr {
@@ -402,7 +610,8 @@ td {
     color: black;
   }
 
-  .reader-controls {
+  .reader-controls,
+  .outline {
     display: none !important;
   }
   
