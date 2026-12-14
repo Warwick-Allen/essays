@@ -19,6 +19,11 @@ top of the window, so a reader who has read part of an essay, here or on
 another device, can listen to the rest.  Pausing cancels the speech and later
 replays the interrupted sentence, because speechSynthesis.pause() is
 unreliable on Android and with Chrome's network voices.
+
+Each chunk is reworded just before it is spoken, so the saved position and
+"Read from here" still count the text as written.  Bible references are read
+in full, with the book names in _data/bible_books.tsv, and the words in
+_data/pronunciations.yml are respelled as that table directs.
 {% endcomment %}
 <div class="audio-reader" id="audio-reader" role="region"
      aria-label="Audio player" hidden>
@@ -237,8 +242,10 @@ unreliable on Android and with Chrome's network voices.
 
   function splitLong(sentence) {
     if (sentence.length <= MAX_CHUNK) return [sentence];
-    var clauses = sentence.match(/[^,;:—]+(?:[,;:—]+\s*|$)/g) ||
-      [sentence];
+    // A comma, semicolon or colon ends a clause only before a space, so
+    // that "1:7" and "1,000" stay whole.
+    var clauses = sentence.match(
+      /(?:[^,;:—]|[,;:](?!\s))+(?:[,;:]+\s+|—+\s*|$)/g) || [sentence];
     var pieces = [];
     clauses.forEach(function (c) {
       if (c.length <= MAX_CHUNK) pieces.push(c);
@@ -272,6 +279,166 @@ unreliable on Android and with Chrome's network voices.
       block.chunks = chunks.length ? chunks : [block.text];
     }
     return block.chunks;
+  }
+
+  // ---- What is said -------------------------------------------------------
+
+  // Bible references are read in full, so that "2 Thessalonians 1:7–9" is
+  // "Second Thessalonians, chapter 1, verses 7 to 9" rather than a time or a
+  // string of numbers.  The books come from the table that scripts/bible.py
+  // reads too.
+  var BOOK_ROWS = {{ site.data.bible_books | jsonify }} || [];
+  var ORDINALS = { 1: 'First', 2: 'Second', 3: 'Third',
+                   I: 'First', II: 'Second', III: 'Third' };
+
+  function bookKey(text) {
+    return text.replace(/[\s.]+/g, '').toLowerCase();
+  }
+
+  // Each way of writing a book, as bookKey gives it.  An abbreviation is
+  // recognised only before a chapter and verse, and is said in full.
+  var books = new Map();
+  BOOK_ROWS.forEach(function (row) {
+    var book = {
+      said: row.name.replace(/^[1-3]/, function (n) { return ORDINALS[n]; }),
+      psalm: row.name === 'Psalm',
+      single: !!row.one_chapter
+    };
+    function add(alias, full, asWritten) {
+      var k = bookKey(alias || '');
+      if (k && !books.has(k)) {
+        books.set(k, { book: book, full: full, asWritten: asWritten });
+      }
+    }
+    add(row.name, true, false);
+    add(row.osis, false, false);
+    add((row.gnt || '').split('-')[1], false, false);
+    (row.aliases || '').split(',').forEach(function (a) {
+      add(a, a.length > 4, a.length > 4);
+    });
+  });
+
+  var VERSE = '\\d+[a-f]?';
+  var DASH = '\\s?[–-]\\s?';
+  var WITH_VERSE = '\\d+:' + VERSE + '(?:' + DASH + '(?:\\d+:)?' + VERSE +
+    ')?';
+  var LOCATION = '(?:' + WITH_VERSE + '|\\d+(?:' + DASH + '\\d+)?)';
+  // A further verse or chapter in a list, as in "1:1, 14 and 18", but not
+  // the number of a book that follows, as in "19:2 and 1 Peter 1:15".
+  var NEXT = '\\d+(?:' + DASH + '\\d+)?(?!\\d|:\\d|\\s[A-Z])';
+  // Further locations: after a comma or "and", a chapter and verse or a
+  // number; after a semicolon, a chapter and verse.
+  var MORE = '(?:(?:,\\s?|,?\\s(?:and|&)\\s)(?:' + WITH_VERSE + '|' + NEXT +
+    ')|;\\s' + WITH_VERSE + ')*(?!\\d|:\\d)';
+  var REFERENCE = new RegExp('\\b(?:([1-3]|I{1,3}) ?)?' +
+    '([A-Z][a-z]+(?: of (?:Songs|Solomon))?)(?:\\.\\s?|\\s)' +
+    '(' + LOCATION + MORE + ')', 'g');
+  // A chapter and verse after a reference that gave the book, as in
+  // "(11:44, 45; 19:2)".
+  var BARE_REFERENCE = new RegExp('(^|[\\s(\\[;])(' + WITH_VERSE + MORE + ')',
+    'g');
+  // One location of a list, and the separator before it.
+  var PART = new RegExp('\\s*(;|,?\\s*and|&|,)?\\s*(\\d+)(?::(' + VERSE +
+    '))?(?:' + DASH + '(?:(\\d+):)?(' + VERSE + '))?', 'g');
+  var SEPARATORS = { ';': '; ', ',': ', ', '&': ' and ' };
+
+  function listOf(items) {
+    return listFormat ? listFormat.format(items) : items.join(', ');
+  }
+
+  // Say a list of locations, such as "1:7–9, 12; 2:3", in a book or in
+  // whichever book the text last named.
+  function sayLocations(list, book) {
+    var groups = [];
+    var m;
+    PART.lastIndex = 0;
+    while ((m = PART.exec(list)) && m[0]) {
+      var sep = m[1] ? m[1].replace(/^,?\s*and$/, 'and') : '';
+      var to = m[5] && (m[4] ? null : m[5]);
+      var last = groups[groups.length - 1];
+      var joins = last && sep !== ';' && !m[3] && !last.crossed;
+      if (joins) {
+        last.parts.push(m[2] + (to ? ' to ' + to : ''));
+      } else if (m[3]) {
+        groups.push({ sep: sep, chapter: m[2], crossed: !!m[4],
+                      parts: [m[3] + (m[4] ? '' : to ? ' to ' + to : '')],
+                      end: m[4] && [m[4], m[5]] });
+      } else {
+        groups.push({ sep: sep, chapter: book && book.single ? null : '',
+                      parts: [m[2] + (to ? ' to ' + to : '')] });
+      }
+    }
+    return groups.map(function (g, i) {
+      var plural = g.parts.length > 1 || / to /.test(g.parts[0]);
+      var chapter = book && book.psalm ? (i ? 'Psalm ' : '') : 'chapter ';
+      var text;
+      if (g.chapter === null) {
+        text = (plural ? 'verses ' : 'verse ') + listOf(g.parts);
+      } else if (g.chapter === '') {
+        text = (book && book.psalm ? '' : plural ? 'chapters ' : chapter) +
+          listOf(g.parts);
+      } else if (g.crossed) {
+        text = chapter + g.chapter + ', verse ' + g.parts[0] + ', to ' +
+          (chapter || 'Psalm ') + g.end[0] + ', verse ' + g.end[1];
+      } else {
+        text = chapter + g.chapter + ', ' + (plural ? 'verses ' : 'verse ') +
+          listOf(g.parts);
+      }
+      return (i ? SEPARATORS[g.sep] || ' and ' : '') + text;
+    }).join('');
+  }
+
+  function sayReferences(text) {
+    return text.replace(REFERENCE, function (all, n, name, list) {
+      var found = books.get(bookKey((n ? n + ' ' : '') + name));
+      if (!found && n) {
+        var roman = { I: 1, II: 2, III: 3 }[n];
+        if (roman) found = books.get(bookKey(roman + name));
+      }
+      if (!found || (!found.full && list.indexOf(':') < 0)) return all;
+      var b = found.book;
+      var said = found.asWritten ? name : b.said;
+      return said + (b.psalm ? ' ' : ', ') + sayLocations(list, b);
+    }).replace(BARE_REFERENCE, function (all, before, list) {
+      return before + sayLocations(list, null);
+    }).replace(/\b(vv|v|chs|ch|c)\.\s?(?=\d)/g, function (all, abbr) {
+      return { vv: 'verses ', v: 'verse ', chs: 'chapters ',
+               ch: 'chapter ', c: 'circa ' }[abbr];
+    }).replace(/(\d)\s?–\s?(?=\d)/g, '$1 to ');
+  }
+
+  // The pronunciation table, which maps a word or phrase as written to what
+  // is said in its place.  A key in lower case matches the word with a
+  // capital first letter too; any other key matches only as written.
+  var PRONOUNCE = {{ site.data.pronunciations | jsonify }} || {};
+  var respellings = new Map();
+  Object.keys(PRONOUNCE).forEach(function (k) {
+    var said = String(PRONOUNCE[k]);
+    respellings.set(k, said);
+    if (k === k.toLowerCase()) {
+      var capital = k.charAt(0).toUpperCase() + k.slice(1);
+      if (!respellings.has(capital)) respellings.set(capital, said);
+    }
+  });
+  var RESPELL = null;
+  try {
+    RESPELL = respellings.size && new RegExp('(?<![\\p{L}\\p{N}])(?:' +
+      Array.from(respellings.keys()).sort(function (a, b) {
+        return b.length - a.length;
+      }).map(function (k) {
+        return k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      }).join('|') + ')(?![\\p{L}\\p{N}])', 'gu');
+  } catch (e) { /* a browser without lookbehind says the words as written */ }
+
+  function respell(text) {
+    return RESPELL ? text.replace(RESPELL, function (word) {
+      return respellings.get(word);
+    }) : text;
+  }
+
+  // The words to say for a chunk of the text.
+  function spoken(chunk) {
+    return respell(sayReferences(chunk));
   }
 
   // ---- Voices and speed ---------------------------------------------------
@@ -417,7 +584,7 @@ unreliable on Android and with Chrome's network voices.
 
   function speak() {
     var block = blocks[cur.block];
-    var u = new SpeechSynthesisUtterance(chunksOf(block)[cur.chunk]);
+    var u = new SpeechSynthesisUtterance(spoken(chunksOf(block)[cur.chunk]));
     var g = ++generation;
     if (block.lang && (!voice || voice.lang.toLowerCase().split(/[-_]/)[0] !==
                        block.lang.toLowerCase().split('-')[0])) {

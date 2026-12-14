@@ -34,6 +34,7 @@ named by $ESSAYS_BIBLE_CACHE (by default ~/.cache/essays-bible).
 import argparse
 import bisect
 import collections
+import csv
 import functools
 import os
 import re
@@ -63,77 +64,12 @@ LXX_VERSES = "08_versification/001_verse_c_modified_KEEP.csv"
 OSIS_NS = "{http://www.bibletechnologies.net/2003/OSIS/namespace}"
 MAQQEF = "־"
 
-# The name of each book in the BSB, its OSIS code (which names the WLC
-# files), its MorphGNT file code, and any further abbreviations.
-BOOKS = """\
-Genesis|Gen||Gn
-Exodus|Exod||Ex
-Leviticus|Lev||Lv
-Numbers|Num||Nm
-Deuteronomy|Deut||Dt
-Joshua|Josh||
-Judges|Judg||Jdg
-Ruth|Ruth||
-1 Samuel|1Sam||
-2 Samuel|2Sam||
-1 Kings|1Kgs||
-2 Kings|2Kgs||
-1 Chronicles|1Chr||
-2 Chronicles|2Chr||
-Ezra|Ezra||
-Nehemiah|Neh||
-Esther|Esth||
-Job|Job||
-Psalm|Ps||Psalms,Pss
-Proverbs|Prov||
-Ecclesiastes|Eccl||Qoh
-Song of Solomon|Song||Song of Songs,Canticles
-Isaiah|Isa||
-Jeremiah|Jer||
-Lamentations|Lam||
-Ezekiel|Ezek||
-Daniel|Dan||
-Hosea|Hos||
-Joel|Joel||
-Amos|Amos||
-Obadiah|Obad||
-Jonah|Jonah||
-Micah|Mic||
-Nahum|Nah||
-Habakkuk|Hab||
-Zephaniah|Zeph||
-Haggai|Hag||
-Zechariah|Zech||
-Malachi|Mal||
-Matthew|Matt|61-Mt|
-Mark|Mark|62-Mk|
-Luke|Luke|63-Lk|
-John|John|64-Jn|
-Acts|Acts|65-Ac|
-Romans|Rom|66-Ro|
-1 Corinthians|1Cor|67-1Co|
-2 Corinthians|2Cor|68-2Co|
-Galatians|Gal|69-Ga|
-Ephesians|Eph|70-Eph|
-Philippians|Phil|71-Php|
-Colossians|Col|72-Col|
-1 Thessalonians|1Thess|73-1Th|
-2 Thessalonians|2Thess|74-2Th|
-1 Timothy|1Tim|75-1Ti|
-2 Timothy|2Tim|76-2Ti|
-Titus|Titus|77-Tit|
-Philemon|Phlm|78-Phm|
-Hebrews|Heb|79-Heb|
-James|Jas|80-Jas|
-1 Peter|1Pet|81-1Pe|
-2 Peter|2Pet|82-2Pe|
-1 John|1John|83-1Jn|
-2 John|2John|84-2Jn|
-3 John|3John|85-3Jn|
-Jude|Jude|86-Jud|
-Revelation|Rev|87-Re|Apocalypse
-"""
-SINGLE_CHAPTER = {"Obadiah", "Philemon", "2 John", "3 John", "Jude"}
+# The books of the Bible, in a table that the essay pages' audio reader
+# shares: the name of each in the BSB, its OSIS code (which names the WLC
+# files), its MorphGNT file code, any further abbreviations, and whether it
+# has only one chapter.
+BOOKS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
+    __file__))), "docs", "_data", "bible_books.tsv")
 # Septuagint books whose codes differ from the OSIS codes.  Nehemiah is
 # chapters 11-23 of 2 Esdras.
 LXX_CODES = {"Joshua": "JoshB", "Judges": "JudgB", "Daniel": "DanTh",
@@ -148,23 +84,27 @@ def key(text):
 
 
 def read_books():
-    """Return the book names in order, their codes and their aliases."""
-    names, osis, gnt, aliases = [], {}, {}, {}
-    for line in BOOKS.splitlines():
-        name, code, gnt_code, extra = line.split("|")
-        names.append(name)
-        osis[name] = code
-        if gnt_code:
-            gnt[name] = gnt_code
-        for alias in [name, code, gnt_code.partition("-")[2]]:
-            if alias:
+    """Return the book names in order, their codes, their aliases and the
+    books of one chapter."""
+    names, osis, gnt, aliases, single = [], {}, {}, {}, set()
+    with open(BOOKS, newline="", encoding="utf-8") as f:
+        for row in csv.DictReader(f, delimiter="\t"):
+            name, gnt_code = row["name"], row["gnt"]
+            names.append(name)
+            osis[name] = row["osis"]
+            if gnt_code:
+                gnt[name] = gnt_code
+            if row["one_chapter"]:
+                single.add(name)
+            for alias in [name, row["osis"], gnt_code.partition("-")[2]]:
+                if alias:
+                    aliases.setdefault(key(alias), name)
+            for alias in filter(None, row["aliases"].split(",")):
                 aliases.setdefault(key(alias), name)
-        for alias in filter(None, extra.split(",")):
-            aliases.setdefault(key(alias), name)
-    return names, osis, gnt, aliases
+    return names, osis, gnt, aliases, single
 
 
-NAMES, OSIS, GNT, ALIASES = read_books()
+NAMES, OSIS, GNT, ALIASES, SINGLE_CHAPTER = read_books()
 
 
 def book_name(text):

@@ -1,0 +1,57 @@
+# How the audio reader on the essay pages says words that speech
+# synthesisers get wrong: technical and unusual words, proper names, foreign
+# words and abbreviations.
+#
+# Each entry maps a word or phrase, as it is written in the essays, to the
+# words the reader speaks in its place.  Browsers do not accept phonetic
+# alphabets, so a pronunciation is given as an English respelling, with
+# hyphens between syllables where that helps.  Voices differ, so check a new
+# entry by ear in more than one browser if you can.
+#
+# An entry matches whole words only.  One written in lower case also matches
+# the same word with a capital first letter, as at the start of a sentence;
+# one with any capital matches only as written.  Quote a key or value that
+# contains a colon, or that YAML would read as something other than text,
+# such as yes, no or a number.
+#
+# Bible references, such as "2 Thessalonians 1:7–9", are read in full by the
+# reader itself, and need no entries here.
+
+# The divine name.
+LORD: Lord
+YHWH: Yahweh
+
+# Abbreviations.
+AD: A D
+cf.: compare
+e.g.: for example
+esp.: especially
+etc.: et cetera
+ff.: and following
+i.e.: that is
+LXX: Septuagint
+MT: Masoretic Text
+pp.: pages
+St: Saint
+St.: Saint
+vol.: volume
+
+# Greek.
+anastrophē: an-ass-troh-fay
+archē: ar-kay
+egō eimi: eh-go ay-mee
+esesthe: eh-sess-theh
+genēthēte: geh-nay-thay-teh
+kyrios: koo-ree-oss
+latreuō: lat-roo-oh
+monogenēs: mono-geh-nace
+proskyneō: pross-koo-neh-oh
+theiotēs: thay-oh-tace
+
+# Hebrew.
+hitqaddēš: hit-kah-daysh
+weqatal: weh-kah-tahl
+yiqtol: yick-tole
+
+# Latin.
+filioque: fill-ee-oh-kway

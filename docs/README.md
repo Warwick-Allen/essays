@@ -12,6 +12,9 @@ branch using the `/docs` folder.
 - `_config.yml` contains the GitHub Pages and Markdown configuration.
 - `index.html` renders the essay index from `_data/essays.yml`.
 - `_data/essays.yml` is the manifest that controls the published essay list.
+- `_data/bible_books.tsv` lists the books of the Bible, which the audio reader
+  uses to read references in full, and `_data/pronunciations.yml` tells it
+  how to say words that speech synthesisers get wrong.
 - `_layouts/default.html`, `_includes/`, and `assets/css/style.scss` define the
   shared reading layout and styling.
 - `<slug>/index.md` and `<slug>.html` files are published essay pages generated
