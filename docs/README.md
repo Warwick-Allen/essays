@@ -104,14 +104,19 @@ entries are copied to `<slug>.html`. The GitHub Actions workflow
 ## Adding Essays
 
 To publish a new essay, add its source file outside `docs/`, then add an entry
-to `_data/essays.yml` with:
+to the `essays` list in `_data/essays.yml` with:
 
 - `title`
-- `collection`
+- `collections` (a list, so an essay can appear in more than one collection)
 - `description`
-- `slug`
+- `slug` (which must be unique)
 - `source`
 - `type`
+
+The manifest's `collections` list sets the order in which the index shows the
+collections, and must name every collection that an essay uses. Within a
+collection, essays appear in the order of the `essays` list. The publisher
+refuses a manifest that breaks these rules.
 
 Run the publisher and review the generated page before committing.
 
