@@ -659,7 +659,8 @@ who have not seen and yet have believed" (John 20:29).
 John then states the purpose of his whole Gospel: "these are written so that you
 may believe that Jesus is the Christ, the Son of God, and that by believing you
 may have life in His name" (John 20:31).
-John's Gospel therefore begins (1:1, 18) and ends (20:28) by calling Jesus God.
+John's Gospel therefore begins (1:1, 18) and reaches its climax (20:28) by
+calling Jesus God.
 
 #### Romans 9:5
 
@@ -1666,7 +1667,7 @@ true God" and "Jesus Christ, whom You have sent".
 It would be strange to make knowing a creature part of the definition of eternal
 life, side by side with knowing God.
 The Gospel that records this prayer also calls Jesus "God" at its beginning and
-at its end (John 1:1, 18; 20:28).
+near its close (John 1:1, 18; 20:28).
 John plainly did not think that John 17:3 contradicted John 1:1.
 
 Second, the New Testament uses the same kind of exclusive language of the Son.
