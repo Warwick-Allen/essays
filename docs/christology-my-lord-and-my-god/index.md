@@ -1724,8 +1724,8 @@ Neither inference is valid.
 Jesus Himself said, "you have one Father, who is in heaven", and in the next
 breath, "you have one Instructor, the Christ" (Matthew 23:9–10).
 Christ's being the "one Instructor" does not stop the Father from teaching (John
-6:45), and the Father's being the "one Father" does not stop the Son from being
-God.
+6:45); in the same way, the Father's being "the only true God" (John 17:3) does
+not stop the Son from being God.
 
 Third, 1 Corinthians 8:6 cannot mean that Jesus is not God.
 Paul writes, "there is but one God, the Father... And there is but one Lord,
