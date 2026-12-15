@@ -268,7 +268,7 @@ the identity of the one God.
 The rest of Part One shows that the New Testament, from its earliest writings to
 its latest, puts Jesus on God's side of the line.
 
-[^monotheism]: This way of framing the question owes much to Richard Bauckham, *Jesus and the God of Israel: God Crucified and Other Studies on the New Testament's Christology of Divine Identity* (Grand Rapids: Eerdmans, 2008), who argues that Jewish writings of the period identified the one God chiefly as the sole Creator of all things, the sole Ruler of all things and the sole proper object of worship, and to Larry W. Hurtado, *One God, One Lord: Early Christian Devotion and Ancient Jewish Monotheism* (Philadelphia: Fortress, 1988) and *Lord Jesus Christ: Devotion to Jesus in Earliest Christianity* (Grand Rapids: Eerdmans, 2003), who shows how the worship of Jesus stood out against that background. Some scholars think the line was less sharp, pointing to exalted angels and to texts that honour figures such as Adam or Moses. But even on their reading, no figure other than Jesus became the regular object of prayer, hymns and worship in a community of Jewish believers, which is the point that matters here.
+[^monotheism]: This way of framing the question owes much to Richard Bauckham, *Jesus and the God of Israel: God Crucified and Other Studies on the New Testament's Christology of Divine Identity* (Grand Rapids: Eerdmans, 2008), and to Larry W. Hurtado, *One God, One Lord: Early Christian Devotion and Ancient Jewish Monotheism* (Philadelphia: Fortress, 1988) and *Lord Jesus Christ: Devotion to Jesus in Earliest Christianity* (Grand Rapids: Eerdmans, 2003). Bauckham argues that Jewish writings of the period identified the one God chiefly as the sole Creator of all things, the sole Ruler of all things and the sole proper object of worship. Hurtado shows how the worship of Jesus stood out against that background. Some scholars think the line was less sharp, pointing to exalted angels and to texts that honour figures such as Adam or Moses. But even on their reading, no figure other than Jesus became the regular object of prayer, hymns and worship in a community of Jewish believers, which is the point that matters here.
 
 ### 2.2 What the Old Testament led God's people to expect
 
@@ -1531,7 +1531,8 @@ undying love" (Ephesians 6:24).
 Above all, Jesus said that the Father has given all judgement to the Son "so
 that all may honor the Son just as they honor the Father. Whoever does not honor
 the Son does not honor the Father who sent Him" (John 5:22–23).
-Not merely "a lesser honour", but honour "just as" the Father is honoured.
+The honour due to the Son is therefore not a lesser honour than the
+Father's, but honour "just as" the Father is honoured.
 
 The New Testament scholar Larry Hurtado showed that, within the first few years
 after Jesus' death, this whole pattern of devotion, including prayer, hymns,
@@ -1556,25 +1557,13 @@ line**
 
 | What the New Testament says about Jesus | Some key passages |
 |---|---|
-| Jesus claimed by His words and deeds to do what only God can do. | Mark
-2:5–10; 2:28; 4:39–41; 14:62; Matthew 10:37; 18:20; John 5:17–23; 8:58 |
-| He is called "God". | John 1:1, 18; 20:28; Romans 9:5; Titus 2:13; Hebrews
-1:8; 2 Peter 1:1 |
-| He bears the name of the LORD, and Old Testament passages about the LORD are
-applied to Him. | Philippians 2:9–11; Romans 10:9–13; 1 Corinthians 8:6; Hebrews
-1:10–12; 1 Peter 3:15; John 12:41; Mark 1:2–3; Revelation 22:13 |
-| He does the works of God: He creates and sustains all things, saves, forgives,
-gives life, judges and sends the Spirit. | John 1:3; Colossians 1:16–17; Hebrews
-1:2–3; Matthew 1:21; John 5:21–22; Acts 2:33 |
-| He has the qualities of God: He is eternal and unchanging, knows all things,
-is present everywhere, has life in Himself and shares God's glory. | John 8:58;
-17:5; Hebrews 13:8; John 16:30; 21:17; Matthew 28:20; John 5:26; Colossians 2:9;
-Hebrews 1:3 |
-| He shares God's throne and rules over all things. | Psalm 110:1; Ephesians
-1:20–22; Hebrews 1:13; Revelation 3:21; 5:6; 22:1–3 |
-| He receives worship, prayer, hymns and doxologies. | Matthew 14:33; 28:9, 17;
-Hebrews 1:6; Revelation 5:8–14; Acts 7:59–60; 2 Corinthians 12:8–9; 1
-Corinthians 16:22 |
+| Jesus claimed by His words and deeds to do what only God can do. | Mark 2:5–10; 2:28; 4:39–41; 14:62; Matthew 10:37; 18:20; John 5:17–23; 8:58 |
+| He is called "God". | John 1:1, 18; 20:28; Romans 9:5; Titus 2:13; Hebrews 1:8; 2 Peter 1:1 |
+| He bears the name of the LORD, and Old Testament passages about the LORD are applied to Him. | Philippians 2:9–11; Romans 10:9–13; 1 Corinthians 8:6; Hebrews 1:10–12; 1 Peter 3:15; John 12:41; Mark 1:2–3; Revelation 22:13 |
+| He does the works of God: He creates and sustains all things, saves, forgives, gives life, judges and sends the Spirit. | John 1:3; Colossians 1:16–17; Hebrews 1:2–3; Matthew 1:21; John 5:21–22; Acts 2:33 |
+| He has the qualities of God: He is eternal and unchanging, knows all things, is present everywhere, has life in Himself and shares God's glory. | John 8:58; 17:5; Hebrews 13:8; John 16:30; 21:17; Matthew 28:20; John 5:26; Colossians 2:9; Hebrews 1:3 |
+| He shares God's throne and rules over all things. | Psalm 110:1; Ephesians 1:20–22; Hebrews 1:13; Revelation 3:21; 5:6; 22:1–3 |
+| He receives worship, prayer, hymns and doxologies. | Matthew 14:33; 28:9, 17; Hebrews 1:6; Revelation 5:8–14; Acts 7:59–60; 2 Corinthians 12:8–9; 1 Corinthians 16:22 |
 
 Three features of this evidence deserve emphasis.
 First, it is everywhere.
@@ -3002,40 +2991,17 @@ Table 3 summarises the objections and the answers given to them.
 
 | Objection | Answer |
 |---|---|
-| God is one, and the one God is the Father (section 3.1). | The "only God"
-texts exclude idols, not the Son. The same exclusive language is used of the
-Son, and Paul includes the Son in the Shema. |
-| The Son is subordinate to the Father (section 3.2). | An order in the
-relationship of the Father and the Son is not an inequality of nature, and many
-of these texts, read to the end, teach the Son's equality with the Father. The
-Father is called the God of the risen Jesus because the Son became man and
-remains man for ever, and the same writers call Jesus God. |
-| Jesus had human limitations (section 3.3). | These texts show that the Son
-became truly human, which Christians affirm. Scripture places His limitations
-side by side with His divine claims. |
-| Jesus never claimed to be God (section 3.4). | He claimed by His words and
-deeds what only God may claim, and He avoided saying "I am God" because that
-would have meant "I am the Father". |
-| The Son was created (section 3.5). | "Firstborn" means heir and ruler,
-"beginning" means source, Proverbs 8 personifies God's wisdom, and "begotten" is
-not "made". The Son made all things that were made. |
-| Jesus was a man whom God exalted (section 3.6). | The one who was exalted had
-first existed in the form of God and chosen to become man. |
-| Jesus was only God's agent (section 3.7). | Creation, worship, saving faith,
-eternity and God's throne can never be delegated to an agent. |
-| The key texts are mistranslated (section 3.8). | The grammar and context of
-John 1:1, John 20:28, Romans 9:5, Titus 2:13, 2 Peter 1:1, Hebrews 1:8 and John
-8:58 support the traditional readings, and the case does not depend on any
-uncertain text. |
-| The worship of Jesus was only homage (section 3.9). | The context, the
-refusals of apostles and angels, and the whole pattern of prayer, hymns and
-doxologies show that it was the worship of God. |
-| The belief developed late (section 3.10). | It is present in the earliest
-Christian writings, in Aramaic prayer and in the earliest Gospel, and it was not
-disputed among the apostles. |
-| The doctrine is incoherent (section 3.11). | God is one in being and three in
-persons, and Christ is one person in two natures. A mystery is not a
-contradiction. |
+| God is one, and the one God is the Father (section 3.1). | The "only God" texts exclude idols, not the Son. The same exclusive language is used of the Son, and Paul includes the Son in the Shema. |
+| The Son is subordinate to the Father (section 3.2). | An order in the relationship of the Father and the Son is not an inequality of nature, and many of these texts, read to the end, teach the Son's equality with the Father. The Father is called the God of the risen Jesus because the Son became man and remains man for ever, and the same writers call Jesus God. |
+| Jesus had human limitations (section 3.3). | These texts show that the Son became truly human, which Christians affirm. Scripture places His limitations side by side with His divine claims. |
+| Jesus never claimed to be God (section 3.4). | He claimed by His words and deeds what only God may claim, and He avoided saying "I am God" because that would have meant "I am the Father". |
+| The Son was created (section 3.5). | "Firstborn" means heir and ruler, "beginning" means source, Proverbs 8 personifies God's wisdom, and "begotten" is not "made". The Son made all things that were made. |
+| Jesus was a man whom God exalted (section 3.6). | The one who was exalted had first existed in the form of God and chosen to become man. |
+| Jesus was only God's agent (section 3.7). | Creation, worship, saving faith, eternity and God's throne can never be delegated to an agent. |
+| The key texts are mistranslated (section 3.8). | The grammar and context of John 1:1, John 20:28, Romans 9:5, Titus 2:13, 2 Peter 1:1, Hebrews 1:8 and John 8:58 support the traditional readings, and the case does not depend on any uncertain text. |
+| The worship of Jesus was only homage (section 3.9). | The context, the refusals of apostles and angels, and the whole pattern of prayer, hymns and doxologies show that it was the worship of God. |
+| The belief developed late (section 3.10). | It is present in the earliest Christian writings, in Aramaic prayer and in the earliest Gospel, and it was not disputed among the apostles. |
+| The doctrine is incoherent (section 3.11). | God is one in being and three in persons, and Christ is one person in two natures. A mystery is not a contradiction. |
 
 None of the objections, then, shows that Jesus is a mere creature.
 Most of them, when examined, show only what Christians have always believed:
@@ -3119,10 +3085,9 @@ operating within Claude Code in a local session in the Visual Studio Code
 editor. A single instance of the model planned, researched, drafted and revised
 the essay; it used helper agents only to fetch and read web pages. The
 commission, quoted in section 1.1, asked for a defence of the divinity of Christ
-that is grounded in Scripture, has two main sections and prefers plain English
-to clever rhetoric; the commissioner's standing instructions asked for formal
-British English and an educated, orthodox Protestant perspective. The quotations
-of Scripture are from the Berean Standard Bible and were checked mechanically,
+that is grounded in Scripture and has two main sections; the commissioner's
+standing instructions asked for formal British English and an educated,
+orthodox Protestant perspective. The quotations of Scripture are from the Berean Standard Bible and were checked mechanically,
 word for word, against a machine-readable copy of its public-domain text. The
 original languages were consulted in machine-readable editions: the SBL Greek
 New Testament with MorphGNT parsing, Rahlfs's Septuagint, and the Westminster
