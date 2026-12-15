@@ -6,6 +6,9 @@ import re
 FENCE = re.compile(r"^ {0,3}(`{3,}|~{3,})")
 # A passage in straight or curly double quotation marks.
 QUOTATION = re.compile(r'"([^"\n]+)"|“([^”\n]+)”')
+# The same, but running on to later lines, though not past a blank line.
+SPANNING_QUOTATION = re.compile(
+    r'"(?:[^"\n]|\n(?![ \t]*\n))+"|“(?:[^”\n]|\n(?![ \t]*\n))+”')
 
 
 def body_lines(path):
@@ -40,6 +43,14 @@ def quotations(line):
         yield match.group(1) or match.group(2), match.end()
 
 
-def strip_quotations(line):
-    """Return the line with the text of each quotation removed."""
-    return QUOTATION.sub('""', line)
+def blank_quotations(text):
+    """Return the text with the words of each quotation replaced by spaces.
+
+    The quotation marks and line breaks are kept, so the result is as long
+    as the text and an offset into one is an offset into the other.  A
+    quotation may run across lines, but not across a blank line.
+    """
+    def blank(match):
+        quoted = match[0]
+        return quoted[0] + re.sub(r"[^\n]", " ", quoted[1:-1]) + quoted[-1]
+    return SPANNING_QUOTATION.sub(blank, text)
