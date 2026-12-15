@@ -92,7 +92,7 @@ not require system-wide writes.
 ## Updating Published Essays
 
 Do not edit generated essay pages here as the source of truth. Edit the source
-essay in the relevant top-level folder, then run the publisher from the
+essay in its folder under `essays/`, then run the publisher from the
 repository root:
 
 ```sh
