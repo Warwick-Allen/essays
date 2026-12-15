@@ -2184,8 +2184,8 @@ first nation.
 He calls Ephraim "My firstborn" (Jeremiah 31:9), though his brother Manasseh was
 born first (Genesis 41:51–52), because Jacob had deliberately given Ephraim the
 greater blessing (Genesis 48:13–20).
-So "the firstborn over all creation" means the heir and ruler of all creation,
-and that is how the Berean Standard Bible renders it.
+So "the firstborn over all creation" means the heir and ruler of all creation.
+The Berean Standard Bible's "over", rather than "of", expresses this rank.
 Paul's next words confirm this: "For in Him all things were created, things in
 heaven and on earth, visible and invisible... All things were created through
 Him and for Him. He is before all things" (Colossians 1:16–17).
