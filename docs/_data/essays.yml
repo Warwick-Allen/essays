@@ -40,7 +40,7 @@ essays:
     provides a systematic overview of theological convictions organised by major
     doctrinal categories.
   slug: "theological-profile"
-  source: "Theological Profile/warwick_allen_theological_profile.md"
+  source: "essays/theological-profile/warwick_allen_theological_profile.md"
   type: "markdown"
 
 - title: "On the Emotional Life and Unchangeableness of God"
@@ -51,7 +51,7 @@ essays:
     compatible with his being without any deficiency, and what it means for
     Scripture to say that God does not change.
   slug: "theological-profile-the-emotional-life-and-unchangeableness-of-god"
-  source: "Theological Profile/On the Emotional Life and Unchangeableness of God.md"
+  source: "essays/theological-profile-the-emotional-life-and-unchangeableness-of-god/On the Emotional Life and Unchangeableness of God.md"
   type: "markdown"
 
 - title: "The Dominant Themes and Intersecting Motifs in the Book of Hebrews"
@@ -63,7 +63,7 @@ essays:
     atonement—unified by four interwoven motifs: rest, covenant fulfilment,
     access to God's presence, and perfection.
   slug: "themes-and-motifs-in-hebrews"
-  source: "Hebrews/themes_and_motifs_in_hebrews.html"
+  source: "essays/themes-and-motifs-in-hebrews/themes_and_motifs_in_hebrews.html"
   type: "html"
 
 - title: "The Irony of Insisting on Sabbath-Keeping"
@@ -71,7 +71,7 @@ essays:
   description: >-
     A warning against teaching mandatory Sabbath observance.
   slug: "the-irony-of-insisting-on-sabbath-keeping"
-  source: "The Sunday Obligation and Eternal Consequences/The Irony of Insisting on Sabbath-Keeping.md"
+  source: "essays/the-irony-of-insisting-on-sabbath-keeping/The Irony of Insisting on Sabbath-Keeping.md"
   type: "markdown"
 
 - title: "Tempted in Every Respect: Christ, the Spirit, and the Proclivity to Sin"
@@ -79,7 +79,7 @@ essays:
   description: >-
     An exploration of the tension between Hebrews 2:17 and Hebrews 4:15.
   slug: "tempted-in-every-respect-christ-the-spirit-and-the-proclivity-to-sin"
-  source: "Hebrews/Tempted in Every Respect: Christ, the Spirit, and the Proclivity to Sin.md"
+  source: "essays/tempted-in-every-respect-christ-the-spirit-and-the-proclivity-to-sin/Tempted in Every Respect: Christ, the Spirit, and the Proclivity to Sin.md"
   type: "markdown"
 
 - title: "On the Wretchedness of Man"
@@ -87,7 +87,7 @@ essays:
   description: >-
     A brief biblical defence of fallen state of humanity.
   slug: "on-the-wretchedness-of-man"
-  source: "Anthropology/On the Wretchedness of Man.md"
+  source: "essays/on-the-wretchedness-of-man/On the Wretchedness of Man.md"
   type: "markdown"
 
 - title: "The Sunday Obligation and Eternal Consequences"
@@ -97,7 +97,7 @@ essays:
     obligation and the doctrine of eternal consequences, featuring a Catholic
     essay, a Protestant reflection, and a Catholic reply.
   slug: "the-sunday-obligation-and-eternal-consequences"
-  source: "The Sunday Obligation and Eternal Consequences/The Sunday Obligation and Eternal Consequences.md"
+  source: "essays/the-sunday-obligation-and-eternal-consequences/The Sunday Obligation and Eternal Consequences.md"
   type: "markdown"
 
 - title: "The Sunday Obligation and Eternal Consequences: A Further Protestant Response to the Catholic Reply"
@@ -106,7 +106,7 @@ essays:
     An investigation of the claim that "the Church does not teach that
     salvation depends on 'meticulous attendance' or human performance."
   slug: "the-sunday-obligation-and-eternal-consequences-a-protestant-response"
-  source: "The Sunday Obligation and Eternal Consequences/The Sunday Obligation and Eternal Consequences: A Further Protestant Response to the Catholic Reply.md"
+  source: "essays/the-sunday-obligation-and-eternal-consequences-a-protestant-response/The Sunday Obligation and Eternal Consequences: A Further Protestant Response to the Catholic Reply.md"
   type: "markdown"
 
 - title: "Dishonouring Christ: A Facebook Conversation"
@@ -117,7 +117,7 @@ essays:
     Christ—drawing especially on Hebrews 10 and Protestant–Catholic differences
     over the Mass, mediation, and the sufficiency of Christ’s once-for-all work.
   slug: "dishonouring-christ-a-facebook-conversation"
-  source: "Dishonouring Christ/Dishonouring Christ.md"
+  source: "essays/dishonouring-christ-a-facebook-conversation/Dishonouring Christ.md"
   type: "markdown"
 
 - title: "Mission as it Relates to Stewardship of Creation"
@@ -127,7 +127,7 @@ essays:
     that Christians are mandated to care for creation, with critique and personal
     reflection on how ecological stewardship bears on mission.
   slug: "mission-of-god-stewardship-of-creation"
-  source: "The Mission of God/Assessment 1 - Mission as it Relates to Stewardship of Creation.md"
+  source: "essays/mission-of-god-stewardship-of-creation/Assessment 1 - Mission as it Relates to Stewardship of Creation.md"
   type: "markdown"
 
 - title: "The Bible’s Story of God’s Mission as Revealed in Deuteronomy, and the Practice of Mission Today"
@@ -137,7 +137,7 @@ essays:
     wider biblical narrative, then considering how those insights inform mission
     practice today.
   slug: "mission-of-god-deuteronomy-and-mission-today"
-  source: "The Mission of God/Assessment 2 - The Bible's Story of God's Mission and Mission Today.md"
+  source: "essays/mission-of-god-deuteronomy-and-mission-today/Assessment 2 - The Bible's Story of God's Mission and Mission Today.md"
   type: "markdown"
 
 - title: "Theology and Practice of Mission Participation"
@@ -147,7 +147,7 @@ essays:
     participation—including identity, Word, deed, creation care, justice, and a
     worked reflection on the author’s own missional involvement.
   slug: "mission-of-god-theology-and-practice-of-participation"
-  source: "The Mission of God/Assessment 3 - Theology and Practise of Mission Participation.md"
+  source: "essays/mission-of-god-theology-and-practice-of-participation/Assessment 3 - Theology and Practise of Mission Participation.md"
   type: "markdown"
 
 - title: "Divine Aseity and the Impossibility of Divine Loneliness"
@@ -156,7 +156,7 @@ essays:
     A scriptural and philosophical-theological analysis that makes a case
     against the claim that God is able to experience loneliness.
   slug: "theology-proper-divine-aseity-and-the-impossibility-of-loneliness"
-  source: "Theology Proper/Divine Aseity and the Impossibility of Loneliness.md"
+  source: "essays/theology-proper-divine-aseity-and-the-impossibility-of-loneliness/Divine Aseity and the Impossibility of Loneliness.md"
   type: "markdown"
 
 - title: >-
@@ -167,7 +167,7 @@ essays:
     This essay explores whether, given creation, God can suffer loneliness when
     His creatures turn away from Him.
   slug: "theology-proper-creaturely-apostasy-and-the-impossibility-of-divine-loneliness"
-  source: "Theology Proper/Creaturely Apostasy and the Impossibility of Divine Loneliness.md"
+  source: "essays/theology-proper-creaturely-apostasy-and-the-impossibility-of-divine-loneliness/Creaturely Apostasy and the Impossibility of Divine Loneliness.md"
   type: "markdown"
 
 - title: >-
@@ -180,7 +180,7 @@ essays:
     in 1860 and made his home in Whanganui.  This dossier tells his story, and
     the story of the people around him.
   slug: "whakapapa/gf-allen"
-  source: "Whakapāpā/George Frederic Allen (1837–1929) and His Whānau A Family Dossier.md"
+  source: "essays/whakapapa/gf-allen/George Frederic Allen (1837–1929) and His Whānau A Family Dossier.md"
   type: "markdown"
 
 - title: "Not All Summaries Are the Same"
@@ -189,7 +189,7 @@ essays:
     An exploration of near‑synonyms of "summary" through their etymology,
     showing how the origins shape how we use the words today. 
   slug: "language-synonyms-of-summary"
-  source: "Language/Not All Summaries Are the Same.md"
+  source: "essays/language-synonyms-of-summary/Not All Summaries Are the Same.md"
   type: "markdown"
 
 - title: "Be Holy, for I Am Holy: Gift and Summons in Leviticus 11:44–45, 19:2 and 1 Peter 1:15–16"
@@ -200,7 +200,7 @@ essays:
     making, His people holy against the reading on which He summons them to
     holiness, and asking which should be given priority.
   slug: "holiness-be-holy-for-i-am-holy"
-  source: "Holiness/Be Holy, for I Am Holy: Gift and Summons in Leviticus 11:44–45, 19:2 and 1 Peter 1:15–16.md"
+  source: "essays/holiness-be-holy-for-i-am-holy/Be Holy, for I Am Holy: Gift and Summons in Leviticus 11:44–45, 19:2 and 1 Peter 1:15–16.md"
   type: "markdown"
 
 - title: "My Lord and My God: A Scriptural Defence of the Divinity of Christ"
@@ -212,5 +212,5 @@ essays:
     qualities of God, seats Him on God's throne and worships Him; it then
     answers the strongest objections to His divinity.
   slug: "christology-my-lord-and-my-god"
-  source: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+  source: "essays/christology-my-lord-and-my-god/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
   type: "markdown"

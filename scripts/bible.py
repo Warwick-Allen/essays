@@ -7,7 +7,7 @@ Examples:
   python3 scripts/bible.py text --source sblgnt --parse "John 1:1"
   python3 scripts/bible.py text --source lxx "Isaiah 45:23"
   python3 scripts/bible.py text --source wlc "Isaiah 9:5"
-  python3 scripts/bible.py check-quotes "Christology/Some Essay.md"
+  python3 scripts/bible.py check-quotes "essays/<slug>/Some Essay.md"
 
 The texts are the Berean Standard Bible (bsb, the default), the SBL Greek
 New Testament with MorphGNT parsing (sblgnt), Rahlfs's Septuagint (lxx) and
