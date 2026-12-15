@@ -89,6 +89,22 @@ pronouns in sentences that mention God or Christ.
 python3 scripts/check-style.py path/to/essay.md
 ```
 
+A finding that has been accepted, such as an American spelling in the title
+of a cited book, can be recorded in a `.style-exceptions` file in the essay's
+folder so that it is not reported again.  Each line names the check (shown in
+brackets after each finding) and a regular expression that matches the text
+around the finding, so the exception survives edits elsewhere in the essay:
+
+```text
+# The title of the King James Version keeps its American spelling.
+american  Authorized or King James Version
+```
+
+An exception that no longer accepts anything is reported as a problem, so
+that it is removed.  This happens only when every essay in its folder has
+been checked, and for a `pronoun` exception only with `--pronouns`.
+`--no-exceptions` shows every finding.
+
 `scripts/bible.py` prints passages from the Berean Standard Bible (BSB), the
 SBL Greek New Testament (with the MorphGNT parsing of each word), Rahlfs's
 Septuagint and the Westminster Leningrad Codex. Its `check-quotes` command

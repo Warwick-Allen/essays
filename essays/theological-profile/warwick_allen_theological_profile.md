@@ -2603,8 +2603,8 @@ representing a thoughtful synthesis that:
 - Expects regular communion (weekly or more)
 - Open to prophetic words and tongues with testing
 - Values expository preaching and Scripture
-- Emphasizes both evangelism and social concern
-- Practices believers' baptism by immersion
+- Emphasises both evangelism and social concern
+- Practises believers' baptism by immersion
 - Complementarian leadership structure
 
 ### Spiritual Formation
@@ -2644,7 +2644,7 @@ This theological profile represents a believer who:
 - Engages both mind and heart in faith
 - Values both theological precision and practical application
 
-The profile is characterized by **internal coherence** within a Molinist
+The profile is characterised by **internal coherence** within a Molinist
 Arminian framework, **pastoral sensitivity** on matters of conscience and
 practice, and **theological confidence** balanced with humility where Scripture
 allows for diverse understandings.

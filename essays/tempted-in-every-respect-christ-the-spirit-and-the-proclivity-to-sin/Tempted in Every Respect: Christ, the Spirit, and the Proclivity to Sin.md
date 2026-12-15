@@ -854,7 +854,7 @@ contrary to God—then they are morally disordered whether or not they find a
 willing partner in a rebellious will.
 The Irving–Torrance tradition has not produced a fully satisfying answer to this
 point.
-The essay's acknowledgment in section XI that the question of the position's
+The essay's acknowledgement in section XI that the question of the position's
 internal stability "remains genuinely open" is more telling than it might first
 appear: it is a concession that the most fundamental objection has not been
 closed.

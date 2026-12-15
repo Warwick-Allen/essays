@@ -23,6 +23,11 @@
   Testament, the Septuagint and the Hebrew Bible.  The README describes both
   scripts.
 
+- When a finding of `scripts/check-style.py` is a deliberate exception, such
+  as an American spelling in a cited title, record it in the essay folder's
+  `.style-exceptions` file rather than re-examining it on every run.  Record
+  only what the author has accepted, not a lapse from the house style.
+
 # Coding
 
 - When writing code, maximise code reuse.  This includes using reliable

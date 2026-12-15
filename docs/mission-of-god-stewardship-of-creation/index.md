@@ -46,7 +46,7 @@ Although I agree with Wright’s overarching message, I disagree with his claim 
 
 ### The Development of My Conception of and Attitude Towards Mission
 
-In this personal reflection, I discuss my understanding of, and experience of, mission before starting the “Mission of God” course. I reflect on how the idea surveyed — that all Christians are mandated to care for creation — has impacted my understanding of mission. I then speculate on and how that idea might impact the outworking of God’s mission through my life.
+In this personal reflection, I discuss my understanding of, and experience of, mission before starting the “Mission of God” course. I reflect on how the idea surveyed—that all Christians are mandated to care for creation—has impacted my understanding of mission. I then speculate on and how that idea might impact the outworking of God’s mission through my life.
 
 My understanding of mission was already aligned with Wright’s thinking. When mission is considered in the sense of “task,” then it is obvious to include the outworking of the mandate for creation care in our life’s mission. I have always felt it intuitively true that being seen as responsible stewards of God’s earth will pave the way for the gospel, and help environmentally-conscious people be more willing to accept the message we have to proclaim. I feel a strong resonance with Douglas Hayhoe’s statement:
 
