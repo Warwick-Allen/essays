@@ -483,7 +483,8 @@ Jesus taught that He would come "in His Father's glory with the holy angels"
 13:27).
 In Matthew He calls them "His angels" (Matthew 13:41), although elsewhere they
 are "the angels of God" (Luke 12:8).
-God's elect are His elect, and God's angels are His angels.
+Those whom Paul calls "God's elect" (Romans 8:33) are the elect whom Jesus
+calls His own, and the angels of God are the angels of Jesus.
 At the end of the age He "will sit on His glorious throne", and "All the nations
 will be gathered before Him" (Matthew 25:31–32).
 On that day, each person's eternal destiny will turn on whether Jesus knows him:
