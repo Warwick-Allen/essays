@@ -2985,10 +2985,11 @@ Christians claim that Jesus is fully human, but not merely human.
 The Qur'an's denials are aimed at beliefs that Christians also reject.
 Christians do not believe that God took a wife and fathered a son by her, that
 Mary is divine, or that there are three gods.
-In the Bible, "Son" does not mean biological offspring.
-It means one who shares the Father's nature and comes eternally from Him, which
-is why Jesus' hearers understood His calling God "His own Father" as "making
-Himself equal with God" (John 5:18).
+When the New Testament calls Jesus *the* Son of God, in the unique sense
+described in section 2.3, "Son" does not mean biological offspring.
+It means one who shares the Father's nature and comes eternally from Him.
+Jesus' hearers grasped at least the first part of this when they understood His
+calling God "His own Father" as "making Himself equal with God" (John 5:18).
 Christians and Muslims agree that God is one and that He has no consort.
 Where they disagree is about who Jesus is, and that question can be answered
 only by examining what the earliest witnesses to Jesus actually said, which is
