@@ -12,10 +12,10 @@ web-ready copies from `docs/`, using a manifest-driven publishing script.
 
 - `essays/` contains the source essays, one folder per essay.  Each folder is
   named after the essay's slug, so `essays/<slug>/` holds the source of the
-  page published at `docs/<slug>/`, together with any files that belong to
-  that essay alone (build scripts, bibliographies and reference material).
-  Grouping essays by subject is the job of the manifest's `collections`, not
-  of the folders.
+  page published at `docs/<slug>/` (or `docs/<slug>.html` for HTML essays),
+  together with any files that belong to that essay alone (build scripts,
+  bibliographies and reference material).  Grouping essays by subject is the
+  job of the manifest's `collections`, not of the folders.
 - `docs/` contains the GitHub Pages site.
 - `docs/_data/essays.yml` is the manifest that controls which essays appear on
   the site, how they are grouped, and where each published page lives.
@@ -116,6 +116,12 @@ The site is configured with Jekyll for GitHub Pages:
 
 GitHub Pages should be configured to deploy from the `main` branch using the
 `/docs` folder.
+
+The publishing workflow can also be run by hand from the repository's
+**Actions** tab, by choosing "Update GitHub Pages" and then "Run workflow".  It
+commits the refreshed pages to `main`, so if it fails with a permission error,
+set **Settings → Actions → General → Workflow permissions** to "Read and write
+permissions".
 
 To preview the site locally with the same Jekyll stack as GitHub Pages, run
 `./scripts/serve-jekyll.sh` from the repository root (see `docs/README.md` for
