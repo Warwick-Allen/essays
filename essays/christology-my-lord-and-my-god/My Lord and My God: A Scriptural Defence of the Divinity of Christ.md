@@ -998,7 +998,7 @@ First, if Jesus made everything that was made, then He was not Himself made.
 John puts it plainly: "without Him nothing was made that has been made."
 Second, Paul's list includes "thrones or dominions or rulers or authorities",
 the highest ranks of heavenly beings.
-So the Son is not even the highest of the angels; He is their Maker.
+So the Son is not merely the highest of the angels; He is their Maker.
 Third, all things were created not only "through Him" but also "for Him": He is
 the purpose of creation as well as its agent.
 Paul says exactly the same of God: "from Him and through Him and to Him are all
