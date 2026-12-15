@@ -2549,8 +2549,20 @@ the New Testament (2 Peter 1:3–4).
 And the translation "a god" has a serious problem of its own.
 It makes John teach that there are two gods, the great God and a lesser god
 beside Him.
-But John, like the rest of the Bible, knows only the one true God and the false
-gods of the nations (John 5:44; 17:3; compare Isaiah 44:6).
+John does know that Scripture can call men "gods", for Jesus quoted Psalm 82:6
+(John 10:34–35), and defenders of "a god" appeal to that usage.
+But it cannot explain John 1:1.
+The judges of Psalm 82 were called "gods" because "the word of God came" to
+them (*ho logos tou theou egeneto*, John 10:35), and the psalm tells them, "like
+mortals you will die" (Psalm 82:7).
+The Word, by contrast, did not receive God's word at some point in time: He
+"was with God in the beginning", and "Through Him all things were made" (John
+1:2–3).
+The Bible knows no lesser divine being who shares in the work of creation, for
+the LORD says that He "alone stretched out the heavens" (Isaiah 44:24).
+Whatever beings Scripture may call "gods" in such a borrowed sense, John, like
+the rest of the Bible, knows only one true God, beside whom the gods of the
+nations are false (John 5:44; 17:3; compare Isaiah 44:6).
 The New World Translation's rendering of John 1:18, "the only-begotten god",
 makes this problem worse, not better.
 
