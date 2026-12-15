@@ -5,12 +5,17 @@ along with the GitHub Pages site that publishes them at:
 
 https://warwick-allen.github.io/essays/
 
-The repository keeps the original essay sources at the top level and publishes
+The repository keeps the original essay sources in `essays/` and publishes
 web-ready copies from `docs/`, using a manifest-driven publishing script.
 
 ## Repository Structure
 
-- The top-level directories with title-case names contain the source essays.
+- `essays/` contains the source essays, one folder per essay.  Each folder is
+  named after the essay's slug, so `essays/<slug>/` holds the source of the
+  page published at `docs/<slug>/`, together with any files that belong to
+  that essay alone (build scripts, bibliographies and reference material).
+  Grouping essays by subject is the job of the manifest's `collections`, not
+  of the folders.
 - `docs/` contains the GitHub Pages site.
 - `docs/_data/essays.yml` is the manifest that controls which essays appear on
   the site, how they are grouped, and where each published page lives.
@@ -40,13 +45,14 @@ diagrams in the browser by `docs/_includes/mermaid.html`.
 
 ## Adding Or Updating Essays
 
-To update an existing essay, edit its source file in the relevant top-level
-folder. If the essay is already listed in `docs/_data/essays.yml`, the publish
-script will refresh the corresponding page in `docs/`.
+To update an existing essay, edit its source file in `essays/<slug>/`. If the
+essay is already listed in `docs/_data/essays.yml`, the publish script will
+refresh the corresponding page in `docs/`.
 
 To add a new essay:
 
-1. Add the source file to the appropriate top-level folder.
+1. Choose a slug for the essay, and add the source file to a new folder,
+   `essays/<slug>/`.
 2. Add an entry to the `essays` list in `docs/_data/essays.yml` with its
    `title`, `collections`, `description`, `slug`, `source`, and `type`.
    `collections` is a list, so an essay can appear in more than one
