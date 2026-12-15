@@ -1572,8 +1572,8 @@ It is found in all four Gospels, in Acts, in Paul's letters, in Hebrews, in the
 letters of Peter and Jude, and in Revelation.
 It is not the private view of one writer or one community.
 Second, it is early.
-Paul's letters, which were written between about AD 48 and AD 62, contain some
-of the clearest examples, such as Philippians 2, 1 Corinthians 8:6 and the
+Paul's letters, which were written between about AD 48 and the mid-60s, contain
+some of the clearest examples, such as Philippians 2, 1 Corinthians 8:6 and the
 Aramaic prayer *Marana tha*, and they take it for granted that their readers
 already share this faith.
 Third, it comes from Jews who believed passionately in one God.
@@ -2799,19 +2799,20 @@ of expressing what Jesus meant to His followers, but not literally true.
 **The answer.**
 **The evidence of Paul.**
 The earliest Christian writings that survive are Paul's letters, written between
-about AD 48 and AD 62, within twenty to thirty years of the crucifixion.
+about AD 48 and the mid-60s, within about fifteen to thirty-five years of the
+crucifixion.
 They already contain the clearest statements of Christ's divinity: His existence
 in the form of God and the application to Him of Isaiah 45:23 (Philippians
 2:6–11), His inclusion in the Shema (1 Corinthians 8:6), the title "God over
 all" (Romans 9:5), and the application to Him of Joel's promise about calling on
 the name of the LORD (Romans 10:13).
-In what is probably his earliest surviving letter, written about AD 50, Paul
-greets "the church of the Thessalonians in God the Father and the Lord Jesus
-Christ" (1 Thessalonians 1:1), prays to the Father and the Son together with a
-singular verb (1 Thessalonians 3:11), and applies to Jesus Zechariah's prophecy
-that the LORD will come "and all the holy ones with Him", by speaking of "the
-coming of our Lord Jesus with all His saints" (Zechariah 14:5; 1 Thessalonians
-3:13).
+In 1 Thessalonians, one of his earliest surviving letters, written about AD 50,
+Paul greets "the church of the Thessalonians in God the Father and the Lord
+Jesus Christ" (1 Thessalonians 1:1), prays to the Father and the Son together
+with a singular verb (1 Thessalonians 3:11), and applies to Jesus Zechariah's
+prophecy that the LORD will come "and all the holy ones with Him", by speaking
+of "the coming of our Lord Jesus with all His saints" (Zechariah 14:5;
+1 Thessalonians 3:13).
 Many scholars think that Philippians 2:6–11 was a hymn that was already in use
 before Paul quoted it.
 
