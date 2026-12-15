@@ -2653,8 +2653,8 @@ It does not show that the Son is not God.
 It is true that Psalm 45 was first addressed to a king of David's line (section
 2.2).
 But the writer of Hebrews saw in it a description that fitted only the true
-King, and he set it beside Psalm 102, which calls the Son the Creator of heaven
-and earth (Hebrews 1:10–12).
+King, and he set it beside Psalm 102, which he applies to the Son as the Creator
+of heaven and earth (Hebrews 1:10–12).
 
 #### "Before Abraham came into existence, I have been" (John 8:58)
 
