@@ -298,13 +298,8 @@ sentences about God, but Isaiah's own words point the other way.
 The next verse speaks of the child's own "government and peace" (Isaiah 9:7),
 and the Hebrew word for "government" (*misrah*) comes from the same root as
 "Prince" (*sar*) in "Prince of Peace".
-Two chapters later, Isaiah describes a shoot from the stump of Jesse (Isaiah
-11:1), whom most interpreters take to be the same royal son of David, and says
-that "the Spirit of counsel and strength" (Isaiah 11:2) will rest on Him.
-The Hebrew words for "counsel" and "strength" (*ʿetsah* and *gevurah*) share
-their roots with "Counselor" and "Mighty" (*yoʿets* and *gibbor*).
-So Isaiah ascribes to the child Himself the qualities that three of the titles
-name, and it is natural to read all four as describing Him.
+So Isaiah ascribes to the child Himself the rule that this title names, and it
+is natural to read the other titles as describing Him too.
 And because Isaiah uses "Mighty God" for the LORD in 10:21, the title cannot
 easily be weakened to mean a merely godlike hero.
 These observations favour the traditional reading, though they fall short of
