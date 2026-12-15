@@ -2705,9 +2705,12 @@ divinity of Christ but that rest on uncertain texts or translations.
   bear record in heaven, the Father, the Word, and the Holy Ghost: and these
   three are one". These words are not found in any early Greek manuscript and
   are not quoted by any early Greek church father. They appear in only a handful
-  of late manuscripts and entered printed editions of the Greek New Testament
-  with the third edition of Erasmus in 1522. They were not part of what John
-  wrote, and modern translations rightly omit them.
+  of late manuscripts. In print, they appeared in the Greek text of the
+  Complutensian Polyglot, whose New Testament volume was printed in 1514 but
+  not circulated until about 1522, and they entered the line of printed
+  editions that became the Textus Receptus with the third edition of Erasmus in
+  1522. They were not part of what John wrote, and modern translations rightly
+  omit them.
 - The King James Version of 1 Timothy 3:16 reads "God was manifest in the
   flesh". The earliest manuscripts read "He who was manifested in the flesh",
   and modern translations follow them; the Berean Standard Bible has "He
