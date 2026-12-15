@@ -293,8 +293,22 @@ peace there will be no end" (Isaiah 9:7).
 Some Jewish interpreters read the four titles as a sentence about God rather
 than as names that describe the child, much as the name Elijah ("my God is the
 LORD") says something about God rather than about Elijah.[^isaiah-names]
-But Isaiah says that the child Himself "will be called" by these names, and the
-use of "Mighty God" for the LORD in 10:21 makes the title hard to weaken.
+That reading is grammatically possible, since many Hebrew names are short
+sentences about God, but Isaiah's own words point the other way.
+The next verse speaks of the child's own "government and peace" (Isaiah 9:7),
+and the Hebrew word for "government" (*misrah*) comes from the same root as
+"Prince" (*sar*) in "Prince of Peace".
+Two chapters later, Isaiah describes a shoot from the stump of Jesse (Isaiah
+11:1), whom most interpreters take to be the same royal son of David, and says
+that "the Spirit of counsel and strength" (Isaiah 11:2) will rest on Him.
+The Hebrew words for "counsel" and "strength" (*ʿetsah* and *gevurah*) share
+their roots with "Counselor" and "Mighty" (*yoʿets* and *gibbor*).
+So Isaiah ascribes to the child Himself the qualities that three of the titles
+name, and it is natural to read all four as describing Him.
+And because Isaiah uses "Mighty God" for the LORD in 10:21, the title cannot
+easily be weakened to mean a merely godlike hero.
+These observations favour the traditional reading, though they fall short of
+proof.
 The title "Everlasting Father" does not mean that the Messiah is God the Father.
 It describes His everlasting, fatherly care for His people, in the way that a
 faithful royal official could be called "a father to the dwellers of Jerusalem"
