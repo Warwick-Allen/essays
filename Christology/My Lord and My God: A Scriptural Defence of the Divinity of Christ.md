@@ -2401,7 +2401,7 @@ hand, sharing His throne, which no mere man may do (section 2.8).
 And it rests on Jesus' question: "David himself calls Him 'Lord.' So how can He
 be David's son?" (Mark 12:37).
 
-[^adoni]: The vowel signs of the Hebrew Bible were added by Jewish scholars known as the Masoretes, who worked between about the seventh and tenth centuries AD. The consonants of the two words are the same. The Septuagint uses the same word, *kyrios*, for both: *eipen ho kyrios tō kyriō mou*, "the Lord said to my Lord" (Psalm 109:1 in its numbering).
+[^adoni]: The vowel signs of the Hebrew Bible were added by Jewish scholars known as the Masoretes, who worked between about the seventh and tenth centuries AD. The consonants of the two words are the same. The Septuagint uses the same word, *kyrios*, for the LORD and for David's Lord: *eipen ho kyrios tō kyriō mou*, "the Lord said to my Lord" (Psalm 109:1 in its numbering).
 
 **Existence before His birth.**
 The New Testament does say that Jesus was "known before the foundation of the
