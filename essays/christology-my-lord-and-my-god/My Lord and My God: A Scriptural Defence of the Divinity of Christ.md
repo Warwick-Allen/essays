@@ -2471,9 +2471,9 @@ name above all names".
 The Son does all of these (sections 2.5, 2.7 and 2.8).
 
 The Bible's own examples of agency show the difference.
-Moses was made "like God to Pharaoh" (Exodus 7:1), just as Aaron would be his
-"spokesman" (Exodus 4:16), but no one prayed to Moses, sang hymns to him or
-called on his name for salvation.
+Moses was made "like God to Pharaoh" (Exodus 7:1), and God told him that, to
+Aaron his spokesman, it would be "as if you were God" (Exodus 4:16), but no one
+prayed to Moses, sang hymns to him or called on his name for salvation.
 Hebrews compares Jesus with Moses directly: "Jesus has been counted worthy of
 greater glory than Moses, just as the builder of a house has greater honor than
 the house itself. And every house is built by someone, but God is the builder of
