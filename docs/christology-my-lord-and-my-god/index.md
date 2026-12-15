@@ -1029,8 +1029,8 @@ If the Son were to stop upholding the universe, it would cease to exist.
 The Old Testament is clear that God alone is the Saviour of His people (Isaiah
 45:21; Hosea 13:4).
 Yet the New Testament calls Jesus "Savior" again and again.
-The angels announced that "a Savior has been born to you. He is Christ the
-Lord!" (Luke 2:11).
+The angel announced to the shepherds that "a Savior has been born to you. He
+is Christ the Lord!" (Luke 2:10–11).
 The Samaritans said, "this man truly is the Savior of the world" (John 4:42).
 In the letter to Titus, Paul calls God "our Savior" three times (Titus 1:3;
 2:10; 3:4) and calls Jesus "our Savior" three times (Titus 1:4; 2:13; 3:6), and
