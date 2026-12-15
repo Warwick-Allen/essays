@@ -802,7 +802,18 @@ He is including Jesus within the one God whom the Shema confesses.
 He also gives Jesus a share in the work of creation ("through whom all things
 came"), which, as we have seen, belongs to God alone.[^shema]
 
+Jude uses the same exclusive language.
+He warns against false teachers who "deny our only Master and Lord, Jesus
+Christ" (Jude 4).
+In the Greek Old Testament, "Master" (*despotēs*) is a title of God, as in "the
+Master, the Lord of Hosts" (Isaiah 1:24, Septuagint), and the church in
+Jerusalem still addressed God by it in prayer (Acts 4:24).
+Like Paul, Jude gives Jesus the one lordship that Israel's faith reserved for
+God.[^jude4]
+
 [^shema]: See N. T. Wright, *The Climax of the Covenant: Christ and the Law in Pauline Theology* (Edinburgh: T&T Clark, 1991), chapter 6, and Bauckham, *Jesus and the God of Israel*, especially the chapter "Paul's Christology of Divine Identity". In the Septuagint, Deuteronomy 6:4 reads *kyrios ho theos hēmōn kyrios heis estin*, "the Lord our God, the Lord is one", and Paul's "one God... one Lord" (*heis theos... heis kyrios*) takes up its vocabulary.
+
+[^jude4]: In Jude 4 a single Greek article governs both titles, *ton monon despotēn kai kyrion hēmōn Iēsoun Christon*, so that both refer to Jesus, as in 2 Peter 1:1 and 1:11. Some later manuscripts add "God" after "Master", and the King James Version, which follows them, reads the verse as referring to two persons, but the early manuscripts lack the addition, and the main critical editions do not print it.
 
 #### The Creator who never changes
 
@@ -1561,8 +1572,8 @@ line**
 | He is called "God". | John 1:1, 18; 20:28; Romans 9:5; Titus 2:13; Hebrews
 1:8; 2 Peter 1:1 |
 | He bears the name of the LORD, and Old Testament passages about the LORD are
-applied to Him. | Philippians 2:9–11; Romans 10:9–13; 1 Corinthians 8:6; Hebrews
-1:10–12; 1 Peter 3:15; John 12:41; Mark 1:2–3; Revelation 22:13 |
+applied to Him. | Philippians 2:9–11; Romans 10:9–13; 1 Corinthians 8:6; Jude 4;
+Hebrews 1:10–12; 1 Peter 3:15; John 12:41; Mark 1:2–3; Revelation 22:13 |
 | He does the works of God: He creates and sustains all things, saves, forgives,
 gives life, judges and sends the Spirit. | John 1:3; Colossians 1:16–17; Hebrews
 1:2–3; Matthew 1:21; John 5:21–22; Acts 2:33 |
