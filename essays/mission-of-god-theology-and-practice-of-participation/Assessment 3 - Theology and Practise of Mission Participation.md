@@ -216,25 +216,25 @@ The goal of this subsection is to review the Hebrew and Greek words that are tra
 
 This is an extract of Elwell’s commentary of the words used to express the concept of redemption in the Old Testament (the underlines and footnotes are mine):
 
-In the Old Testament, redemption involves deliverance from bondage based on the payment of a price by a redeemer. …
-
-The verb *pada*[^62] … is a legal term concerning the substitution required for the person or animal delivered. … Human firstborn were also redeemed, either by the substitution of an animal or by the payment of a fixed sum (Num 18:16). … Money was sometimes paid to deliver a person from death …
-
-The verb *gaal*[^63] … is a legal term for the deliverance of some person, property, or right to which one had a previous claim through family relation or possession. *Goel*, the participle of *gaal* …, is the term for the person who performed the duties of “redeemer.” … It was the duty of a man's redeemer … to buy back the freedom that he had lost …
-
-The meaning of the third verb, *kapar*[^64] …, is to cover. To cover sin, atone, or make expiation are associated meanings. The substantive *koper* … (ransom) is of interest in that it signifies a price paid for a life that has become forfeit (Exod 21:30 ; 30:11-16).
-
-… There is only one explicit Old Testament reference to redemption from sin (Psalm 130:8), the emphasis falling in the majority of references on God's deliverance from the results of sin.
+> In the Old Testament, redemption involves deliverance from bondage based on the payment of a price by a redeemer. …
+>
+> The verb *pada*[^62] … is a legal term concerning the substitution required for the person or animal delivered. … Human firstborn were also redeemed, either by the substitution of an animal or by the payment of a fixed sum (Num 18:16). … Money was sometimes paid to deliver a person from death …
+>
+> The verb *gaal*[^63] … is a legal term for the deliverance of some person, property, or right to which one had a previous claim through family relation or possession. *Goel*, the participle of *gaal* …, is the term for the person who performed the duties of “redeemer.” … It was the duty of a man's redeemer … to buy back the freedom that he had lost …
+>
+> The meaning of the third verb, *kapar*[^64] …, is to cover. To cover sin, atone, or make expiation are associated meanings. The substantive *koper* … (ransom) is of interest in that it signifies a price paid for a life that has become forfeit (Exod 21:30 ; 30:11-16).
+>
+> … There is only one explicit Old Testament reference to redemption from sin (Psalm 130:8), the emphasis falling in the majority of references on God's deliverance from the results of sin.
 
 ##### Greek
 
 Similar to above, this is an extract of Elwell’s commentary of the words used to express the concept of redemption in the New Testament (again, the underlines and footnotes are mine):
 
-Fundamental to the message of the New Testament is the announcement that Jesus of Nazareth is the fulfillment of Israel's messianic hope and that, in him, the long-awaited redemption has arrived. … In the New Testament, redemption requires the payment of a price, …
-
-Although the concept of redemption is central to the New Testament, the occurrence of redemption terminology is relatively limited. … The concept of redemption is nevertheless conveyed in the New Testament by the *agorazo* and *lyo* word groups. These terms have in mind the context of a marketplace transaction with reference to the purchase of goods or the releasing of slaves. In using these words, New Testament writers sought to represent Jesus' saving activity in terms that convey deliverance from bondage. Most of these words infer deliverance from captivity by means of a ransom price paid. The noun “ransom” (*lytron*[^65],[^66] …), however, only appears in three locations in the New Testament (Matt 20:28 ; Mark 10:45 ; 1 Tim 2:6). Redemption language is merged with substitutionary language in these verses and applied to Jesus' death. Pauline usage of the noun “redemption” (*apolytrosis* [^67]…) is limited and generally conveys the meaning of deliverance (Rom 3:24 ; 8:23 ; 1 Cor 1:30 ; Eph 1:14 ; 4:30), although substitutionary meaning is evident in Ephesians 1:7, where Christ's blood is depicted as the means of redemption.
-
-… An important text with regard to Jesus' understanding of his redemptive work is \[Mark\] 10:45, in which Jesus declares that his mission not only includes self-sacrificial service, but also involves giving his life as a “ransom” for many. Thus, Christ's death is portrayed as the payment price for the deliverance …
+> Fundamental to the message of the New Testament is the announcement that Jesus of Nazareth is the fulfillment of Israel's messianic hope and that, in him, the long-awaited redemption has arrived. … In the New Testament, redemption requires the payment of a price, …
+>
+> Although the concept of redemption is central to the New Testament, the occurrence of redemption terminology is relatively limited. … The concept of redemption is nevertheless conveyed in the New Testament by the *agorazo* and *lyo* word groups. These terms have in mind the context of a marketplace transaction with reference to the purchase of goods or the releasing of slaves. In using these words, New Testament writers sought to represent Jesus' saving activity in terms that convey deliverance from bondage. Most of these words infer deliverance from captivity by means of a ransom price paid. The noun “ransom” (*lytron*[^65],[^66] …), however, only appears in three locations in the New Testament (Matt 20:28 ; Mark 10:45 ; 1 Tim 2:6). Redemption language is merged with substitutionary language in these verses and applied to Jesus' death. Pauline usage of the noun “redemption” (*apolytrosis* [^67]…) is limited and generally conveys the meaning of deliverance (Rom 3:24 ; 8:23 ; 1 Cor 1:30 ; Eph 1:14 ; 4:30), although substitutionary meaning is evident in Ephesians 1:7, where Christ's blood is depicted as the means of redemption.
+>
+> … An important text with regard to Jesus' understanding of his redemptive work is \[Mark\] 10:45, in which Jesus declares that his mission not only includes self-sacrificial service, but also involves giving his life as a “ransom” for many. Thus, Christ's death is portrayed as the payment price for the deliverance …
 
 #### Conclusion about the Use of ‘Redemption’ {#conclusion-about-the-use-of-‘redemption’}
 
