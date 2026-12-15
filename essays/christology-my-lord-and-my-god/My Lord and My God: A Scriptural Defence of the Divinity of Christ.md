@@ -430,8 +430,21 @@ Yet Jesus declared that "the Son of Man is Lord even of the Sabbath" (Mark
 2:28).
 In Matthew's account He adds, "One greater than the temple is here" (Matthew
 12:6).
-The temple was the place where God dwelt among His people, so the only one
-greater than the temple is the God who dwelt in it.
+The Greek is neuter (*tou hierou meizon estin hōde*, literally "something
+greater than the temple is here"), and some interpreters take the "something" to
+be the kingdom of God or Jesus' ministry rather than His person.
+But later in the same chapter Jesus uses a similar neuter construction
+(*pleion*, "something more") when He says that "One greater than Jonah is here" and "One
+greater than Solomon is here" (Matthew 12:41–42), and there it most naturally
+refers to Jesus Himself, who surpasses both the prophet and the wise king.
+The saying in verse 6 also belongs to an argument that ends, "For the Son of
+Man is Lord of the Sabbath" (Matthew 12:8).
+Whatever the "something greater" is, it is present because He is present.
+The temple was the place where God dwelt among His people.
+This saying does not by itself prove that Jesus is God, but no prophet or priest
+of Israel ever claimed to surpass the house of God, and the claim fits well
+with the truth that the God who dwelt in the temple had come to dwell among His
+people in person.
 
 #### Master of wind and sea
 
