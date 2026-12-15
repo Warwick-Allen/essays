@@ -62,7 +62,7 @@ of idolatry, because Scripture forbids the worship of any creature (Exodus
 20:3–5; Revelation 22:8–9).
 If He is God, then those who refuse to worship Him withhold the honour that God
 Himself requires, for the Father has given all judgement to the Son "so that all
-may honor the Son just as they honor the Father" (John 5:23).
+may honor the Son just as they honor the Father" (John 5:22–23).
 The answer also bears on salvation, since God insists that "there is no Savior
 but Me" (Isaiah 43:11), and on whether, when we look at Jesus, we really see God
 (John 14:9).
@@ -1549,7 +1549,7 @@ undying love" (Ephesians 6:24).
 
 Above all, Jesus said that the Father has given all judgement to the Son "so
 that all may honor the Son just as they honor the Father. Whoever does not honor
-the Son does not honor the Father who sent Him" (John 5:23).
+the Son does not honor the Father who sent Him" (John 5:22–23).
 The honour due to the Son is therefore not a lesser honour than the
 Father's, but honour "just as" the Father is honoured.
 
