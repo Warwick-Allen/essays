@@ -1301,8 +1301,8 @@ No creature, however exalted, could be described in this way.
 In the Bible, a throne stands for the right to rule.
 God's throne stands for His rule over all things: "The LORD has established His
 throne in heaven, and His kingdom rules over all" (Psalm 103:19).
-In the Bible's visions of heaven, the angels do not sit with God.
-They stand before Him as His servants.
+In the Bible's visions of heaven, the angels usually stand before God as His
+servants.
 The prophet Micaiah "saw the LORD sitting on His throne, and all the host of
 heaven standing by Him on His right and on His left" (1 Kings 22:19).
 Daniel saw that "Thousands upon thousands attended Him, and myriads upon myriads
@@ -1311,6 +1311,21 @@ Gabriel, one of the greatest of the angels, says, "I stand in the presence of
 God" (Luke 1:19).
 Standing is the posture of a servant; sitting on the throne is the posture of
 the King.
+
+Some members of the heavenly court do sit.
+In Daniel's vision, "thrones were set in place" before the Ancient of Days took
+His seat (Daniel 7:9), and the Aramaic words translated "The court was convened"
+(*dina yetib*) mean literally "the court sat" (Daniel 7:10).
+Daniel does not say who sits on the other thrones; many interpreters think of
+the angelic council that sits with God in judgement.
+In Revelation, twenty-four elders, whom some interpreters take to be angels,
+sit on "twenty-four other thrones" that surround the throne of God (Revelation
+4:4).
+But these figures sit on thrones of their own around God's throne, not on His
+throne, and the elders leave their seats to "fall down before the One seated on
+the throne" and to cast their crowns before it (Revelation 4:10).
+The contrast that matters, then, is not simply between standing and sitting,
+but between sitting near God's throne and sitting on it.
 
 #### At the right hand of God
 
