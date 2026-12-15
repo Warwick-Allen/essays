@@ -1036,7 +1036,7 @@ is Christ the Lord!" (Luke 2:10–11).
 The Samaritans said, "this man truly is the Savior of the world" (John 4:42).
 In the letter to Titus, Paul calls God "our Savior" three times (Titus 1:3;
 2:10; 3:4) and calls Jesus "our Savior" three times (Titus 1:4; 2:13; 3:6), and
-he places each pair close together, as if the two titles were interchangeable.
+he places each pair close together, as if the title belonged equally to both.
 The angel told Joseph that Jesus "will save His people from their sins" (Matthew
 1:21).
 "His people" were God's people, and the psalmist had said of the LORD that "He
@@ -2401,7 +2401,7 @@ The New Testament does say that Jesus was "known before the foundation of the
 world" (1 Peter 1:20), and God's eternal plan certainly included Him.
 But many passages say far more than that He existed in God's plan.
 Jesus spoke of "the glory I had with You before the world existed" (John 17:5):
-a glory that He had, "with" the Father.
+a glory that He had *with* the Father.
 He said, "I came from the Father and entered the world" (John 16:28), and He
 spoke of "the Son of Man ascend[ing] to where He was before" (John 6:62).
 John the Baptist, who was born before Jesus, said of Him, "He was before me"
