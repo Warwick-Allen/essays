@@ -1531,7 +1531,8 @@ undying love" (Ephesians 6:24).
 Above all, Jesus said that the Father has given all judgement to the Son "so
 that all may honor the Son just as they honor the Father. Whoever does not honor
 the Son does not honor the Father who sent Him" (John 5:23).
-Not merely "a lesser honour", but honour "just as" the Father is honoured.
+The honour due to the Son is therefore not a lesser honour than the
+Father's, but honour "just as" the Father is honoured.
 
 The New Testament scholar Larry Hurtado showed that, within the first few years
 after Jesus' death, this whole pattern of devotion, including prayer, hymns,
