@@ -36,7 +36,7 @@ check and gives a Python regular expression, separated by spaces:
 
     # The KJV's title keeps its American spelling.
     american     Authorized or King James Version
-    spaced-dash  ^Catholics in the Mass
+    spaced-dash  ^Catholics in the Mass.*
     list-item    .
 
 A finding is accepted when an expression for its check matches the source
@@ -45,13 +45,18 @@ dash, the match must also overlap the word or dash that was flagged, so
 "american  honor the Son" accepts that "honor" but not another on the same
 line, and "^Catholics in the Mass.*" accepts every dash on its line.
 Exceptions name text, not line numbers, so they survive edits elsewhere in
-the essay.  Blank lines and lines that begin with "#" are
-ignored, and so is space at either end of an expression.  An exception that
-accepts nothing is reported, so that stale ones can be removed;
---no-exceptions reports everything.
+the essay.  Blank lines and lines that begin with "#" are ignored, and so is
+space at either end of an expression.
+
+An exception that accepts nothing is reported as a problem, so that stale
+ones are removed.  This is done only when every essay in the folder has
+been checked, and a pronoun exception only when --pronouns is given, since
+otherwise the finding it accepts may simply not have been looked for.
+--no-exceptions reports every finding.
 """
 
 import argparse
+import glob
 import os
 import re
 import sys
@@ -149,10 +154,15 @@ class Exception_:
 
 
 def load_exceptions(directory, cache):
-    """Return (exceptions, errors) for the essays in the directory."""
+    """Return (exceptions, errors) for the essays in the directory.
+
+    The cache maps each directory's real path to its exceptions, so that a
+    folder named in two ways is read once.
+    """
     path = os.path.join(directory, EXCEPTIONS_FILE)
-    if path in cache:
-        return cache[path], []
+    key = os.path.realpath(directory)
+    if key in cache:
+        return cache[key], []
     exceptions, errors = [], []
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
@@ -160,9 +170,8 @@ def load_exceptions(directory, cache):
                 line = line.strip()
                 if not line or line.startswith("#"):
                     continue
-                check, _, expression = line.replace("\t", " ").partition(
-                    " ")
-                expression = expression.strip()
+                check, expression = (re.split(r"\s+", line, maxsplit=1)
+                                     + [""])[:2]
                 if check not in CHECKS:
                     errors.append(f"{path}:{number}: unknown check {check!r}"
                                   f" (expected one of "
@@ -176,8 +185,25 @@ def load_exceptions(directory, cache):
                     except re.error as error:
                         errors.append(f"{path}:{number}: bad expression: "
                                       f"{error}")
-    cache[path] = exceptions
+    cache[key] = exceptions
     return exceptions, errors
+
+
+def stale_exceptions(cache, checked, pronouns):
+    """Yield each exception that accepted nothing, where that shows.
+
+    Only folders whose essays were all checked are considered, and pronoun
+    exceptions only if pronouns were checked.
+    """
+    for directory, exceptions in cache.items():
+        essays = {os.path.realpath(path) for path in
+                  glob.glob(os.path.join(glob.escape(directory), "*.md"))}
+        if not essays <= checked:
+            continue
+        for exception in exceptions:
+            if not exception.used and (pronouns
+                                       or exception.check != "pronoun"):
+                yield exception
 
 
 def list_items(lines):
@@ -314,6 +340,7 @@ def main():
     parser.add_argument("essay", nargs="+")
     args = parser.parse_args()
     problems, cache = 0, {}
+    checked = {os.path.realpath(path) for path in args.essay}
     for path in args.essay:
         exceptions = []
         if not args.no_exceptions:
@@ -323,12 +350,10 @@ def main():
                 print(error)
             problems += len(errors)
         problems += check(path, args.pronouns, exceptions)
-    for exceptions in cache.values():
-        for exception in exceptions:
-            if not exception.used:
-                print(f"{exception.path}:{exception.number}: exception "
-                      f"accepts nothing: {exception.check} "
-                      f"{exception.pattern.pattern}")
+    for exception in stale_exceptions(cache, checked, args.pronouns):
+        print(f"{exception.path}:{exception.number}: exception accepts "
+              f"nothing: {exception.check} {exception.pattern.pattern}")
+        problems += 1
     return 1 if problems else 0
 
 

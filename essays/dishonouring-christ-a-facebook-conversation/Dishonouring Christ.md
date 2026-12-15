@@ -80,7 +80,7 @@ A friend has suggested that this may not be a true quote, but even if it isn't i
 *Interlocutor 2*
 
 The New Testament clearly identifies actions and beliefs that dishonour Jesus Christ, most pointedly in Hebrews 10:29, which warns that those who “trample
-underfoot the Son of God,” “profane the blood of the covenant by which he was sanctified,” and “outrage the Spirit of grace” face severe judgement.  These are
+underfoot the Son of God,” “profane the blood of the covenant by which he was sanctified,” and “outrage the Spirit of grace” face severe judgment.  These are
 not minor disagreements but deliberate, ongoing rejection of Christ’s person and finished work after having known the truth.  The passage contrasts the old
 covenant’s animal sacrifices with the new: Jesus offered himself “once for all” (Hebrews 10:10, 14), making any system that treats his blood as needing
 repetition or supplementation an insult to his sufficiency.  The Bible affirms that scorning his unique lordship, diminishing his atoning death, or rejecting
@@ -107,10 +107,10 @@ whether our doctrines and practices truly exalt Christ as the all-sufficient Sav
 
 *Interlocutor 1*
 
-Catholics in the Mass remember Jesus in the same way Protestants do—they simply believe that the Eucharist is far more powerful than Protestants usually do.
+Catholics in the Mass remember Jesus in the same way Protestants do — they simply believe that the Eucharist is far more powerful than Protestants usually do.
 Re Mary etc, Catholics believe (I'm not saying if they're right or wrong) that when we die we go to be with Jesus, and are alive in heaven, so they can pray for
 us in exactly the same way we ask our friends at church to pray for us.  Are you saying that we should ignore Leo's use of scripture simply because he doesn't
-practise his faith in exactly the same way Protestants do.  Remember, it was the Catholic church which gave us the Bible that Protestants now read—maybe God
+practice his faith in exactly the same way Protestants do.  Remember, it was the Catholic church which gave us the Bible that Protestants now read — maybe God
 has a bigger perspective on all of this than we do?
 
 ## Third Reply
@@ -201,7 +201,7 @@ most significant differences are:
     is no adoration of the elements as Christ.
 
 Despite these serious differences, I wholeheartedly affirm that all those who fully trust in Christ—those who rely not on their own righteousness (“all our
-righteous deeds are like a polluted garment”—Isaiah 64:6) but on “that which comes through faith in Christ, the righteousness from God that depends on faith”
+righteous deeds are like a polluted garment” – Isaiah 64:6) but on “that which comes through faith in Christ, the righteousness from God that depends on faith”
 (Philippians 3:9)—are part of the holy, catholic and apostolic Church.  All of us are “made ... alive together with Christ” (Ephesians 2:5; c.f. Col 2:13; Rom
 6:11).
 
@@ -224,7 +224,7 @@ access to the Father that Christ purchased for us at great cost.
 
 ### Learning from Those of Other Traditions
 
-You asked whether I was saying that we should ignore Pope Leo's use of Scripture simply because he doesn't practise his faith in exactly the same way
+You asked whether I was saying that we should ignore Pope Leo's use of Scripture simply because he doesn't practice his faith in exactly the same way
 Protestants do.  No, that was not what I was saying.  I don't think that we have to discard teaching that arises from sound exegesis, just because the teacher
 has other teachings that do not arise from sound exegesis.  All teachings, regardless of who is doing the teaching, must be evaluated against The Sure and True
 Word, that good deposit that was laid by the Apostles.

@@ -100,8 +100,10 @@ around the finding, so the exception survives edits elsewhere in the essay:
 american  Authorized or King James Version
 ```
 
-An exception that no longer accepts anything is reported, so that it can be
-removed, and `--no-exceptions` shows every finding.
+An exception that no longer accepts anything is reported as a problem, so
+that it is removed.  This happens only when every essay in its folder has
+been checked, and for a `pronoun` exception only with `--pronouns`.
+`--no-exceptions` shows every finding.
 
 `scripts/bible.py` prints passages from the Berean Standard Bible (BSB), the
 SBL Greek New Testament (with the MorphGNT parsing of each word), Rahlfs's

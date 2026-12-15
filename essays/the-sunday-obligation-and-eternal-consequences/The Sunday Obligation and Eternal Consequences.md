@@ -45,7 +45,7 @@ divine vengeance but as the tragic, self-chosen consequence of dying unrepentant
 When these two paragraphs are read together, a clear doctrinal logic emerges. Deliberately missing Sunday Mass without legitimate excuse is grave matter (2181).
 If this act is committed with **full knowledge** of its sinful character and **deliberate consent**, it fulfils the three conditions for mortal sin (see CCC
 1857). Should a person die in that state without repentance or sacramental absolution, the consequence described in 1035 follows: descent into eternal hell. The
-teaching is not speculative; it rests on Christ’s own words about the narrow gate, the need for watchfulness, and the reality of final judgement.
+teaching is not speculative; it rests on Christ’s own words about the narrow gate, the need for watchfulness, and the reality of final judgment.
 
 Yet the Catechism avoids both presumption and despair. It repeatedly stresses that God “predestines no one to hell” and desires the salvation of all.
 Unintentional ignorance can diminish or even remove culpability for a grave act (CCC 1860), which explains why many Catholics today, amid widespread gaps in
