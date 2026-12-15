@@ -2845,8 +2845,8 @@ That is the opposite of a late, Gentile development.
 **The earliest Gospel.**
 Mark, usually thought to be the earliest of the Gospels, written around AD 65 to
 70, presents Jesus as the one who forgives sins, rules the sea and will come on
-the clouds to share God's throne, and it opens by identifying His coming with
-the coming of the LORD (Mark 1:2–3; section 2.3).
+the clouds to share God's throne (section 2.3), and it opens by identifying His
+coming with the coming of the LORD (Mark 1:2–3; section 2.5).
 
 **A Jewish, not a Greek, origin.**
 The worship of Jesus did not grow out of pagan ideas.
