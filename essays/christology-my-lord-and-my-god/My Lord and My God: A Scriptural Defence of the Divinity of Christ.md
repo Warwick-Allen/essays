@@ -1480,7 +1480,7 @@ Every creature in the universe worships Him, so He cannot Himself be a creature.
 And this is the book in which an angel twice forbids John to worship him
 (Revelation 19:10; 22:8–9).
 
-[^deut3243]: The line comes from the Song of Moses in the form preserved in the Septuagint and in a Hebrew manuscript of Deuteronomy found among the Dead Sea Scrolls (4QDeut<sup>q</sup>); the traditional Hebrew text lacks it. The Berean Standard Bible includes it at Deuteronomy 32:43. A similar line appears in Psalm 97:7 ("Worship Him, all you gods!"), where the Septuagint has "all His angels". In both places, the one to be worshipped is the LORD.
+[^deut3243]: The line comes from the Song of Moses in the form preserved in the Septuagint and in a Hebrew manuscript of Deuteronomy found among the Dead Sea Scrolls (4QDeut<sup>q</sup>); the traditional Hebrew text lacks it. The witnesses differ in wording, however. Rahlfs's text of Deuteronomy reads "let all the sons of God (*pantes huioi theou*) worship Him", and 4QDeut<sup>q</sup> reads "worship Him, all gods" (*kol ʾelohim*). Hebrews' "all God's angels" (*pantes angeloi theou*) agrees, apart from a single article, with the form of the Song that the Septuagint preserves among the Odes (Odes 2:43). The Berean Standard Bible includes the line at Deuteronomy 32:43. A similar line appears in Psalm 97:7 ("Worship Him, all you gods!"), where the Septuagint has "all His angels". In both places, the one to be worshipped is the LORD.
 
 #### Prayer to Jesus
 
