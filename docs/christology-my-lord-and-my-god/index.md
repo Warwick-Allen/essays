@@ -1114,10 +1114,12 @@ you" (John 16:23).
 Jesus thus speaks of Himself and of the Father in the same terms: each hears the
 disciples' prayers and answers them.
 Paul's letters open with a blessing of "Grace and peace to you from God our
-Father and the Lord Jesus Christ" (Romans 1:7; Galatians 1:3), and one of them
-closes with "The grace of the Lord Jesus Christ, and the love of God, and the
-fellowship of the Holy Spirit be with all of you" (2 Corinthians 13:14).
-The Father and the Son are named together as the one source of grace.
+Father and the Lord Jesus Christ" (Romans 1:7; Galatians 1:3).
+In those greetings, the Father and the Son are named together as the one source
+of grace.
+One of the letters closes with "The grace of the Lord Jesus Christ, and the love
+of God, and the fellowship of the Holy Spirit be with all of you" (2 Corinthians
+13:14).
 When Paul prays that "our God and Father Himself, and our Lord Jesus, direct our
 way to you" (1 Thessalonians 3:11), he uses a singular verb in Greek, as though
 the Father and the Son acted as one, and he does the same in 2 Thessalonians
