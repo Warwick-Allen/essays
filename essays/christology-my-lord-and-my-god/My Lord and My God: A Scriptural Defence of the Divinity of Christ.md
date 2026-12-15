@@ -2277,12 +2277,21 @@ In it, wisdom is pictured as a woman who calls out in the streets (Proverbs
 This is a personification of God's own wisdom, by which "The LORD founded the
 earth" (Proverbs 3:19).
 God was never without His wisdom.
-If Proverbs 8:22 were pressed to mean that wisdom was created, it would imply
-that there was a time when God had no wisdom, which no Jew or Christian
-believes.
 The Hebrew verb in verse 22, *qanah*, usually means "to acquire" or "to
 possess", and older English versions translated it "possessed"; others,
 following the Septuagint, render it "created".[^qanah]
+Even the word "created", however, does not make Wisdom a creature distinct from
+God.
+Ben Sira, a Jewish teacher of the early second century BC, used the same
+language: "wisdom was created before all things" (Sirach 1:4).
+Yet he began his book by saying that "all wisdom is from the Lord, and is with
+Him for ever" (Sirach 1:1), and he identified Wisdom with "the law that Moses
+commanded us" (Sirach 24:23).[^sirach]
+His words suggest that, for him, to call wisdom created was a poetic way of
+saying that it stood before all God's other works, not a claim that God had once
+been without it.
+Whichever translation is right, then, a poem that personifies God's wisdom
+cannot by itself settle whether the Son, a distinct person, was created.
 But the decisive point is that the New Testament never quotes Proverbs 8:22 of
 Christ.
 When the New Testament does use the language of God's wisdom for Christ, it says
@@ -2290,6 +2299,8 @@ not that He was created, but that all things were created through Him
 (Colossians 1:16; Hebrews 1:2–3).
 
 [^qanah]: The Septuagint reads *kyrios ektisen me*, "the Lord created me". The verb *qanah* is used, for example, of buying a field (Jeremiah 32:9), and the King James Version renders Proverbs 8:22 "The LORD possessed me in the beginning of his way". In a few places, such as Genesis 14:19 and Deuteronomy 32:6, it may mean "create". Athanasius, who answered the Arian use of this verse at length, took "created" to refer to the Son's becoming man (*Discourses against the Arians* 2.44–82).
+
+[^sirach]: Sirach, also called Ecclesiasticus, is not part of the Protestant canon, but it shows how Jews of the period spoke about wisdom. Ben Sira wrote in Hebrew in about 180 BC, and his grandson translated the book into Greek after 132 BC (see the book's Prologue). The passages cited here do not survive in Hebrew, and the translations are the essay's own, from the Greek: *protera pantōn ektistai sophia* (1:4) and *pasa sophia para kyriou kai met' autou estin eis ton aiōna* (1:1). In Sirach 24:9 Wisdom says both "He created me" (*ektisen me*) and "to eternity I shall never cease" (*heōs aiōnos ou mē eklipō*).
 
 **"Only-begotten."**
 The Greek word *monogenēs* describes someone who is the only one of his kind.
