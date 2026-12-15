@@ -1419,7 +1419,8 @@ Revelation 20:4).
 That promise does not weaken the argument.
 Believers reign because they share in Christ's victory, as those whom He has
 redeemed.
-They are never worshipped, and they never become the source of the world's life.
+They never receive the worship that is due to God (on Revelation 3:9, see
+section 3.9), and they never become the source of the world's life.
 The Lamb, by contrast, is worshipped by every creature together with the One who
 sits on the throne, as the next section shows.[^thrones]
 
@@ -2841,6 +2842,26 @@ The angels are commanded to worship Him with words that, in the Song of Moses,
 refer to the worship of the LORD (Hebrews 1:6; Deuteronomy 32:43).
 And in Revelation 5, every creature in the universe gives the Lamb exactly the
 same praise as the One on the throne.
+
+Revelation 3:9, the strongest text for the objection, shows how the book itself
+draws the line.
+Its words echo Isaiah's promise to Zion that her oppressors "will fall facedown
+at your feet" (Isaiah 60:14; compare 49:23).
+In Isaiah, such bowing acknowledges the God who is present among His people:
+"God is indeed with you, and there is no other" (Isaiah 45:14).
+In Revelation 3:9, likewise, the purpose of the bowing is that the church's
+opponents "will know that I love you".
+It vindicates a persecuted church before those who despised it, and nothing in
+the passage suggests that the church is praised, prayed to or confessed as God.
+The posture alone does not decide the matter, since John also fell "at the feet
+of the angel" (Revelation 22:8).
+But the angel refused that act as worship that belongs to God alone (Revelation
+19:10; 22:9), whereas the Lamb receives with the One on the throne the praise of
+every creature "forever and ever" (Revelation 5:13).
+Revelation 3:9 therefore confirms what this answer has already granted, that
+the verb on its own does not settle the question.
+It does not show that the worship given to the Lamb is mere homage, because the
+same book distinguishes the two.
 
 The devotion that the first Christians offered to Jesus went far beyond homage
 (section 2.9).
