@@ -1881,7 +1881,7 @@ In the same way it can say that the Son has a God, although God as God has no
 God, because the Son has a God in the human nature that He has taken and will
 never lay aside.
 
-[^gregory-god]: Gregory of Nazianzus, *Oration* 30.8 (the fourth of his five *Theological Orations*), translated by Charles Gordon Browne and James Edward Swallow, in *Nicene and Post-Nicene Fathers*, Second Series, vol. 7 (Buffalo: Christian Literature Publishing Co., 1894). Gregory explains the distinction by adding that "our Lord was of two Natures".
+[^gregory-god]: Gregory of Nazianzus, *Oration* 30.8 (the fourth of his five *Theological Orations*), translated by Charles Gordon Browne and James Edward Swallow, in *Nicene and Post-Nicene Fathers*, Second Series, vol. 7 (New York: Christian Literature Co., 1894). Gregory explains the distinction by adding that "our Lord was of two Natures".
 
 [^augustine-god]: Augustine, *Tractates on the Gospel of John* 121.3, translated by John Gibb, in *Nicene and Post-Nicene Fathers*, First Series, vol. 7 (Buffalo: Christian Literature Publishing Co., 1888).
 
@@ -3164,7 +3164,7 @@ Matthew, Mark, and Luke*. Grand Rapids: Eerdmans, 2006.
 Gregory of Nazianzus. *The Fourth Theological Oration* (*Oration* 30).
 Translated by Charles Gordon Browne and James Edward Swallow. In *Nicene and
 Post-Nicene Fathers*, 2nd ser., vol. 7, edited by Philip Schaff and Henry Wace.
-Buffalo: Christian Literature Publishing Co., 1894.
+New York: Christian Literature Co., 1894.
 
 Harner, Philip B. "Qualitative Anarthrous Predicate Nouns: Mark 15:39 and John
 1:1." *Journal of Biblical Literature* 92 (1973): 75–87.
