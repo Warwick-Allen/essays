@@ -1034,7 +1034,7 @@ Lord!" (Luke 2:11).
 The Samaritans said, "this man truly is the Savior of the world" (John 4:42).
 In the letter to Titus, Paul calls God "our Savior" three times (Titus 1:3;
 2:10; 3:4) and calls Jesus "our Savior" three times (Titus 1:4; 2:13; 3:6), and
-he places each pair close together, as if the two titles were interchangeable.
+he places each pair close together, as if the title belonged equally to both.
 The angel told Joseph that Jesus "will save His people from their sins" (Matthew
 1:21).
 "His people" were God's people, and the psalmist had said of the LORD that "He
