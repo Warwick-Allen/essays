@@ -3119,10 +3119,9 @@ operating within Claude Code in a local session in the Visual Studio Code
 editor. A single instance of the model planned, researched, drafted and revised
 the essay; it used helper agents only to fetch and read web pages. The
 commission, quoted in section 1.1, asked for a defence of the divinity of Christ
-that is grounded in Scripture, has two main sections and prefers plain English
-to clever rhetoric; the commissioner's standing instructions asked for formal
-British English and an educated, orthodox Protestant perspective. The quotations
-of Scripture are from the Berean Standard Bible and were checked mechanically,
+that is grounded in Scripture and has two main sections; the commissioner's
+standing instructions asked for formal British English and an educated,
+orthodox Protestant perspective. The quotations of Scripture are from the Berean Standard Bible and were checked mechanically,
 word for word, against a machine-readable copy of its public-domain text. The
 original languages were consulted in machine-readable editions: the SBL Greek
 New Testament with MorphGNT parsing, Rahlfs's Septuagint, and the Westminster
