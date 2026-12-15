@@ -707,9 +707,9 @@ That is exactly what the doctrine of the Trinity leads us to expect.
 
 #### 1 John 5:20 and the names of the Messiah
 
-The first letter of John ends with these words about the Father and the Son: "we
-are in Him who is true—in His Son Jesus Christ. He is the true God and eternal
-life" (1 John 5:20).
+Near its end, the first letter of John says this about the Father and the Son:
+"we are in Him who is true—in His Son Jesus Christ. He is the true God and
+eternal life" (1 John 5:20).
 Many readers take "He is the true God" to refer to Jesus Christ, the person most
 recently named, especially as John calls Jesus "the eternal life that was with
 the Father" earlier in the same letter (1 John 1:2).
