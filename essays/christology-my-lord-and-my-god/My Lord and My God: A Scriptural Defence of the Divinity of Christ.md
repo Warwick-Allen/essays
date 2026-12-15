@@ -2408,7 +2408,7 @@ The New Testament does say that Jesus was "known before the foundation of the
 world" (1 Peter 1:20), and God's eternal plan certainly included Him.
 But many passages say far more than that He existed in God's plan.
 Jesus spoke of "the glory I had with You before the world existed" (John 17:5):
-a glory that He had, "with" the Father.
+a glory that He had *with* the Father.
 He said, "I came from the Father and entered the world" (John 16:28), and He
 spoke of "the Son of Man ascend[ing] to where He was before" (John 6:62).
 John the Baptist, who was born before Jesus, said of Him, "He was before me"
