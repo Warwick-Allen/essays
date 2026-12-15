@@ -1107,6 +1107,10 @@ No creature could send God's Spirit, or call God's Spirit his own.
 
 Jesus promised, "If you ask Me for anything in My name, I will do it" (John
 14:14).
+A little later He said, "whatever you ask the Father in My name, He will give
+you" (John 16:23).
+Jesus thus speaks of Himself and of the Father in the same terms: each hears the
+disciples' prayers and answers them.
 Paul's letters open with a blessing of "Grace and peace to you from God our
 Father and the Lord Jesus Christ" (Romans 1:7; Galatians 1:3), and one of them
 closes with "The grace of the Lord Jesus Christ, and the love of God, and the
