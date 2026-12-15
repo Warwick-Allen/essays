@@ -2519,9 +2519,9 @@ to the one true God: John "was sent from God" (John 1:6), believers become
 seen God" (John 1:18).
 In each of these verses, the New World Translation itself renders the word
 "God".
-It uses a lower-case "god" only where *theos* refers to the Word: "a god" in
-John 1:1, and "the only-begotten god" in the second half of John 1:18, where the
-word again lacks the article.
+In this chapter it uses a lower-case "god" only where *theos* refers to the
+Word: "a god" in John 1:1, and "the only-begotten god" in the second half of
+John 1:18, where the word again lacks the article.
 The article gives no ground for this distinction, which comes instead from a
 prior belief about who the Word is.
 
