@@ -903,6 +903,116 @@ so please read them before relying on them:
 	were printed in April 1894, but the days of the week they give fit March
 	1893.
 
+## Appendix I: Descendants
+
+George and Carrie’s five children who reached adulthood produced a large number
+of grandchildren.  This appendix traces one direct line in more detail—the line
+that runs through their eldest son Fred to the present day—and briefly notes the
+other known branches.
+
+```mermaid
+flowchart TD
+    %% Generation 3: Fred
+    FrHA["Frederick Hanson ‘Fred’ Allen<br/>1864–1946<br/>m. 1894 Ethel Elizabeth Barns"]
+
+    %% Generation 4
+    FrHA --> RNBA["Rupert Neville Barns Allen<br/>1905–1987<br/>m. Elizabeth Cecil Hutton"]
+
+    %% Generation 5
+    RNBA --> AnHA["Andrew Hutton Allen<br/>b. November 1945"]
+
+    %% Generation 6
+    AnHA --> WPMA["Warwick Peter Malcolm Allen<br/>1976–<br/>m. Wendy Grace Dawson"]
+
+    %% Generation 7
+    WPMA --> AEGA["Azaria Emetia Grace Allen"]
+    WPMA --> EAFA["Eden Amelia Faith Allen"]
+    WPMA --> SSHA["Samara Sophie Hope Allen"]
+
+    classDef allen    fill:#e8f0fa,stroke:#2f5d8a,color:#10263d
+    classDef spouse   fill:#eef3ea,stroke:#4f7a3a,color:#1c2e13
+    class FrHA,RNBA,AnHA,WPMA,AEGA,EAFA,SSHA      allen
+    style WPMA                                    stroke-width:3px
+```
+
+The diagram shows the direct male line from Fred to the present generation.  Blue boxes are Allens.
+
+<table>
+  <tbody>
+    <tr>
+      <th> Person </th>
+      <th> Born </th>
+      <th> Died </th>
+      <th> What we know </th>
+    </tr>
+    <tr>
+      <td> Rupert Neville Barns Allen </td>
+      <td> 1905 </td>
+      <td> 1987 </td>
+      <td>
+        Son of Frederick Hanson Allen and Ethel Elizabeth Barns.  Married Elizabeth Cecil Hutton (1909–1987).  Father of Andrew Hutton Allen.
+      </td>
+    </tr>
+    <tr>
+      <td> Andrew Hutton Allen </td>
+      <td> November 1945 </td>
+      <td>  </td>
+      <td>
+        Son of Rupert Neville Barns Allen and Elizabeth Cecil Hutton.  Father of Warwick Peter Malcolm Allen.
+      </td>
+    </tr>
+    <tr>
+      <td> Warwick Peter Malcolm Allen </td>
+      <td> 1976 </td>
+      <td>  </td>
+      <td>
+        Son of Andrew Hutton Allen and Mary Anne Coughlan.  Married Wendy Grace Dawson.  Father of Azaria Emetia Grace, Eden Amelia Faith and Samara Sophie Hope Allen.  Author of this dossier.
+      </td>
+    </tr>
+    <tr>
+      <td> Azaria Emetia Grace Allen </td>
+      <td>  </td>
+      <td>  </td>
+      <td>
+        Daughter of Warwick Peter Malcolm Allen and Wendy Grace Dawson.
+      </td>
+    </tr>
+    <tr>
+      <td> Eden Amelia Faith Allen </td>
+      <td>  </td>
+      <td>  </td>
+      <td>
+        Daughter of Warwick Peter Malcolm Allen and Wendy Grace Dawson.
+      </td>
+    </tr>
+    <tr>
+      <td> Samara Sophie Hope Allen </td>
+      <td>  </td>
+      <td>  </td>
+      <td>
+        Daughter of Warwick Peter Malcolm Allen and Wendy Grace Dawson.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### Other grandchildren of George and Carrie
+
+The family website records the following additional grandchildren (generation 4):
+
+- **Children of Fred and Ethel**: Roy Arnold (‘Eric’), Nita (McCallum), Rupert Neville Barns (shown above), Keith, Grant, and Nancie (Frizzell).
+- **Children of Maude and Oliver Taylor**: Arnold Edward, Vernon Ellis, Evadne Moana (Ball), Edith Olive (Skinner/Oldfield), Cedric Hanson Allen, Theodore Ernest Selwyn, Rowena Gweneth (Mann/Webber), and Viola Ngarete (Walsh).  (Two further children died at birth.)
+- **Children of Ralph and Ida**: Vivian Hayward (Taylor), Neville Hanson (Hanson de Neville Allen, 1923–2013), Adrienne Jean (Burr), and Warwick Hanson Allen.
+
+Further research into these branches, and into the Coughlan, Hutton, Dawson, Allomes and Cargill lines that marry into the family, is ongoing.
+
+Sources:  
+[Geni pedigree charts, December 2026];  
+[Hanson-Allen Family website – First Generation, New Zealand];  
+[the family’s MyHeritage site].
+
+
+<!-- Link definitions -->
 
 [Wikipedia: George Allen (architect)]:
 https://en.wikipedia.org/wiki/George_Allen_(architect)
