@@ -243,6 +243,26 @@ line in at least seven ways.
 - Only God can forgive sins committed against Him. "I, yes I, am He who blots
   out your transgressions for My own sake" (Isaiah 43:25).
 
+These marks must be stated with care, because God gives His creatures a share
+in some of His works.
+He gave the first human beings dominion over the earth (Genesis 1:28).
+He raised up judges who saved Israel from its enemies (Judges 3:9), and He set
+David's son "to sit on the throne of the kingdom of the LORD over Israel" (1
+Chronicles 28:5).
+Prophets announced His forgiveness (2 Samuel 12:13), and the apostles will share
+in His judgement (Matthew 19:28).
+In every such case, however, the creature acts within a limited sphere, as God's
+servant and in His name.
+The judges delivered Israel from its oppressors, and the king ruled God's people
+on earth under God's law.
+What God never gives to another is the work in its full extent: to make all
+things, to rule over all things in heaven and on earth, to save from sin and
+death, to forgive sins as the one against whom they were committed, and to
+receive His people's worship.
+So the question is not merely whether the New Testament says that Jesus rules,
+judges or saves, but whether it says that He does these things in the way that
+God alone does them.
+
 The New Testament keeps this line firmly in place.
 When the crowd at Lystra tried to offer sacrifices to Paul and Barnabas, the two
 apostles tore their clothes and shouted, "We too are only men, human like you"
@@ -309,7 +329,7 @@ It describes His everlasting, fatherly care for His people, in the way that a
 faithful royal official could be called "a father to the dwellers of Jerusalem"
 (Isaiah 22:21).
 
-[^isaiah-names]: The Jewish Publication Society's translation of 1985 renders the names as a sentence describing God: "He has been named 'The Mighty God is planning grace; The Eternal Father, a peaceable ruler'" (Isaiah 9:5 in its numbering). The Septuagint gives the child a different title, "Messenger of Great Counsel". The Hebrew phrase *ʾel gibbor* recurs in Isaiah 10:21, where it names the LORD.
+[^isaiah-names]: The Jewish Publication Society's translation of 1985 renders the names as a sentence describing God: "He has been named 'The Mighty God is planning grace; The Eternal Father, a peaceable ruler'" (Isaiah 9:5 in its numbering). The Septuagint gives the child a different title, "Messenger of Great Counsel". The Hebrew phrase *ʾel gibbor* recurs in Isaiah 10:21, where it names the LORD. Elsewhere the singular *ʾel* joined to *gibbor*, "mighty", describes only God, in the phrase *ha-ʾel ha-gadol ha-gibbor*, "the great and mighty God", or, with a further title, "the great, mighty, and awesome God" (Jeremiah 32:18; Deuteronomy 10:17; compare Nehemiah 9:32). The plural phrase in Ezekiel 32:21, which the Berean Standard Bible renders "Mighty chiefs", is sometimes compared, but it describes dead warriors in Sheol, and its first word may come from a different noun, *ʾayil*, "leader", which Ezekiel uses of Nebuchadnezzar a chapter earlier in the spelling *ʾêl* (Ezekiel 31:11).
 
 #### The King addressed as "God"
 
@@ -344,14 +364,19 @@ Two details are striking.
 In the Old Testament, riding on the clouds is something that God does: "Behold,
 the LORD rides on a swift cloud" (Isaiah 19:1; compare Psalm 104:3).
 And the Aramaic verb translated "serve" (*pelach*) is used elsewhere in Daniel
-only for the service that people give to God or to the gods (Daniel 3:12, 14,
-17, 18, 28; 6:16, 20).
-The older Greek translation of Daniel even uses a verb for religious worship at
-this point.[^daniel-serve]
+for the service that people give to God or to the gods (Daniel 3:12, 14, 17, 18,
+28; 6:16, 20).
+Its one other use, in the interpretation of the vision, is less clear: "all
+rulers will serve and obey Him" (Daniel 7:27) may refer to the Most High, or to
+"the people, the saints of the Most High", who receive the kingdom in the same
+verse.
+The older Greek translation of Daniel uses a verb for religious worship at
+verse 14, but not at verse 27.[^daniel-serve]
+So the evidence of the verb is suggestive rather than decisive.
 Jesus' favourite name for Himself, "the Son of Man", comes from this vision, and
 at His trial He applied the vision to Himself (Mark 14:62).
 
-[^daniel-serve]: In the Old Greek translation of Daniel 7:14, the service rendered to the Son of Man is expressed with *latreuousa*, a form of *latreuō*, which is the verb that the Septuagint uses for the worship of God (as in Deuteronomy 6:13) and that Jesus uses in Matthew 4:10. Theodotion's later Greek version has the more general *douleusousin*, "they will serve". The Aramaic verb *pelach* occurs in Daniel 3:12, 14, 17, 18, 28; 6:16, 20 (6:17, 21 in the Aramaic numbering); 7:14 and 7:27.
+[^daniel-serve]: In the Old Greek translation of Daniel 7:14, the service rendered to the Son of Man is expressed with *latreuousa*, a form of *latreuō*, which is the verb that the Septuagint uses for the worship of God (as in Deuteronomy 6:13) and that Jesus uses in Matthew 4:10. Theodotion's later Greek version has the more general *douleusousin*, "they will serve". In 7:27 the Old Greek says instead that all authorities "will be subject" (*hypotagēsontai*) to Him. The Aramaic verb *pelach* occurs in Daniel 3:12, 14, 17, 18, 28; 6:16, 20 (6:17, 21 in the Aramaic numbering); 7:14 and 7:27.
 
 #### The LORD who is pierced
 
@@ -361,10 +386,20 @@ pierced" (Zechariah 12:10).
 John quotes this verse at the crucifixion (John 19:37), and Revelation applies
 it to Jesus' return (Revelation 1:7).
 In Zechariah, the one who is pierced is the LORD Himself.[^zechariah]
+Yet the verse goes on, "They will mourn for Him", and so speaks of the pierced
+one in the third person as well.
+The prophecy both identifies Him with the LORD who speaks and distinguishes Him
+from the speaker, which is the pattern that the New Testament fills out when it
+speaks of the Father and the Son.
+At the very least, Zechariah joins the LORD so closely to the pierced one that
+to pierce Him is to pierce the LORD.
+John quotes the verse in a shorter form, without the pronoun ("They will look on
+the One they have pierced"), so this point rests on Zechariah's own wording
+rather than on John's quotation of it.
 
 [^zechariah]: The standard Hebrew text reads "they will look on Me" (*ʾelay*). Some medieval Hebrew manuscripts read "on him" (*ʾelav*), but that is the easier reading, and copyists were more likely to soften a startling phrase than to create one.
 
-#### The angel who is God
+#### The angel who speaks as God
 
 In several Old Testament stories, "the angel of the LORD" appears, speaks as God
 and is recognised as God, while also being distinguished from Him.
@@ -390,12 +425,16 @@ creation.
 "By the word of the LORD the heavens were made" (Psalm 33:6).
 In Proverbs 8, Wisdom speaks like a person who was with God before the world
 began and who was at His side when He made it (Proverbs 8:22–31).
-These are poetic ways of describing God's own activity.
-God's Word and God's Wisdom are not creatures alongside Him: they belong to God
-Himself.
-The New Testament takes up this language and applies it to Christ.
+In the Old Testament these are poetic ways of describing God's own activity, and
+they do not yet describe a second person beside Him.
+What they do show is that God's Word and God's Wisdom are not creatures
+alongside Him: they belong to God Himself.
+The New Testament takes up this language and goes further, for it applies it to
+a person who was born, died and rose again.
 He is the Word who "was with God" and "was God" (John 1:1), and He is the one
 through whom all things were made (John 1:3; Colossians 1:16; Hebrews 1:2).
+Whether the Word in John's prologue is such a person before His birth, and not
+only God's plan or speech, is a question that section 3.6 takes up.
 
 None of these passages settles the question on its own.
 Together they show that the Old Testament left room for a divine Messiah and for
@@ -427,6 +466,28 @@ That makes sense only if Jesus is the God whose law every sin breaks.
 Jesus did not correct the scribes' theology.
 Instead, He healed the man, "so that you may know that the Son of Man has
 authority on earth to forgive sins" (Mark 2:10).
+
+It might be said that "your sins are forgiven" only declares that God has
+forgiven, as when Nathan told David, "The LORD has taken away your sin" (2
+Samuel 12:13).
+But Jesus did not say that the LORD had forgiven the man.
+He claimed that He Himself had authority to forgive, and He proved it by a word
+of His own: "I tell you, get up" (Mark 2:11).
+In Matthew's account the crowds "glorified God, who had given such authority to
+men" (Matthew 9:8).
+They were right to glorify God, since the Son's authority is given to Him by the
+Father (see section 3.2), but what was given was authority to do what the scribes
+rightly said that God alone does.
+Luke makes the same point in another way.
+When a sinful woman wept over Jesus' feet, He told a parable about a moneylender
+who forgave two debtors and asked which of them would love him more (Luke
+7:41–42).
+He then applied it to the woman's love for Himself: "her many sins have been
+forgiven, for she has loved much" (Luke 7:47).
+In the parable, the forgiven debtor loves the creditor who cancelled the debt;
+in the story, the woman loves Jesus.
+The other guests drew the obvious conclusion: "Who is this who even forgives
+sins?" (Luke 7:49).
 
 [^lewis-forgiveness]: C. S. Lewis, *Mere Christianity* (London: Geoffrey Bles, 1952), book 2, chapter 3.
 
@@ -476,8 +537,26 @@ compare Exodus 33:19–22 and Job 9:11).
 Then Jesus said, "Take courage! It is I. Do not be afraid" (Mark 6:50).
 The words "It is I" translate the Greek *egō eimi*, literally "I am", the words
 with which God identifies Himself in Isaiah (see section 2.5).
+On their own, the words can be an ordinary way of identifying oneself, as
+section 2.5 notes.
+Here, however, they come from one who is doing what Job says that God alone
+does, and who is "passing by" as God passes by.
 In Matthew's account, "those who were in the boat worshiped Him, saying, 'Truly
 You are the Son of God!'" (Matthew 14:33).
+
+Other men of God performed wonders at sea, but not in this way.
+Moses stretched out his hand at God's command, and "the LORD drove back the sea"
+(Exodus 14:16, 21).
+Elisha struck the Jordan and asked, "Where now is the LORD, the God of Elijah?"
+(2 Kings 2:14).
+Peter walked on the water only because Jesus said "Come", and he began to sink
+and cried out, "Lord, save me!" (Matthew 14:28–30).
+Jesus, by contrast, did not pray or appeal to another: He rebuked the wind and
+the sea Himself (Mark 4:39), and He trod on the waves in His own person.
+Peter could later say that God did miracles "through Him" (Acts 2:22), and that
+is true, for the Father works through the Son (John 5:19).
+But the Gospels show the Son doing these works by His own word and authority, as
+the God of the Psalms does them.
 
 #### The bridegroom
 
@@ -498,6 +577,13 @@ Jesus said, "Heaven and earth will pass away, but My words will never pass away"
 Isaiah had said that only God's word lasts for ever: "The grass withers and the
 flowers fall, but the word of our God stands forever" (Isaiah 40:8).
 Jesus claims for His own words the permanence of the word of God.
+A prophet might also say that his message would last, because it was God's
+word and not his own: God said to Jeremiah, "I have put My words in your mouth"
+(Jeremiah 1:9).
+The prophets therefore introduced their messages with "This is what the LORD
+says".
+Jesus spoke instead on His own authority ("But I tell you", Matthew 5:22), and
+He called the words that will outlast heaven and earth "My words".
 
 #### The Judge, with His own angels
 
@@ -570,8 +656,8 @@ Jesus often spoke of why He had "come": not "to be served, but to serve" (Mark
 10:45), and "to seek and to save the lost" (Luke 19:10).
 In Ezekiel, it is God who says, "I Myself will search for My flock and seek them
 out.... I will seek the lost" (Ezekiel 34:11, 16).
-Simon Gathercole has shown that Jesus' sayings of the form "I have come in order
-to..." most closely resemble the way that heavenly visitors, such as angels,
+Simon Gathercole has argued that Jesus' sayings of the form "I have come in
+order to..." most closely resemble the way that heavenly visitors, such as angels,
 describe their mission in Jewish writings.[^gathercole]
 They suggest that Jesus came from somewhere else.
 
@@ -667,8 +753,11 @@ means "the one and only, [who is] God"; later manuscripts have "the one and only
 Son".
 The translation quoted here combines the two, but the older reading calls Jesus
 "God" a second time.[^john118]
+The reading is disputed, and the case made in this essay does not rest on it.
+Either way, the verse describes the Son as the one who is "at the Father's side"
+and who alone can make the unseen God known.
 
-[^john118]: The reading *monogenēs theos* is found in the two earliest papyrus manuscripts of John (P66 and P75, both from about AD 200) and in Codex Sinaiticus and Codex Vaticanus (fourth century), and it is printed in the main critical editions of the Greek New Testament. Even the New World Translation of the Jehovah's Witnesses follows it ("the only-begotten god").
+[^john118]: The reading *monogenēs theos* is found in the two earliest papyrus manuscripts of John (P66 and P75, both from about AD 200) and in Codex Sinaiticus and Codex Vaticanus (fourth century), and it is printed in the main critical editions of the Greek New Testament. Even the New World Translation of the Jehovah's Witnesses follows it ("the only-begotten god"). The reading "the one and only Son" (*ho monogenēs huios*) is found in Codex Alexandrinus (fifth century), in most later Greek manuscripts and in some early translations, including the Old Latin and the Curetonian Syriac, and it fits John's usage elsewhere (John 3:16, 18; 1 John 4:9). One member of the committee that prepared the United Bible Societies' edition, Allen Wikgren, preferred it. See Bruce M. Metzger, *A Textual Commentary on the Greek New Testament*, 2nd edition (Stuttgart: Deutsche Bibelgesellschaft, 1994), on John 1:18.
 
 #### John 20:28
 
@@ -806,6 +895,14 @@ He quotes Joel's promise (Acts 2:21) and then tells his hearers to be baptised
 "in the name of Jesus Christ" (Acts 2:38).
 In the Old Testament, to "call upon the name of the LORD" was to worship Him
 (Genesis 4:26).
+The Greek verb on its own can mean simply "appeal to", as when Paul said, "I
+appeal to Caesar!" (Acts 25:11).
+But the phrase "call on the name of" belongs to worship.
+Abram "built an altar to the LORD, and he called on the name of the LORD"
+(Genesis 12:8; compare 26:25), and the psalmist promises, "I will offer to You a
+sacrifice of thanksgiving and call on the name of the LORD" (Psalm 116:17).
+In the Old Testament the phrase is used of the LORD and of false gods (1 Kings
+18:24–26), but never of a human being.
 In the New Testament, Christians are simply "all those everywhere who call on
 the name of our Lord Jesus Christ" (1 Corinthians 1:2).
 
@@ -824,8 +921,14 @@ Paul divides those two words between the Father and Jesus.
 He is not adding a second God alongside the one God, for that would contradict
 the very confession he is defending against paganism.
 He is including Jesus within the one God whom the Shema confesses.
+Paul elsewhere calls Jesus "Lord" in the light of Psalm 110 (1 Corinthians
+15:25), but here the setting is the Shema: he has just said that "there is no
+God but one" (8:4), and his "one God... one Lord" takes up both the Shema's two
+titles and its word "one".
 He also gives Jesus a share in the work of creation ("through whom all things
 came"), which, as we have seen, belongs to God alone.[^shema]
+The "all things" that came through Jesus are the same "all things" that came
+from the Father, which is to say, the whole of creation.
 
 Jude uses the same exclusive language.
 He warns against false teachers who "deny our only Master and Lord, Jesus
@@ -855,6 +958,11 @@ remain.... You remain the same, and Your years will never end" (Hebrews
 1:10–12).
 According to Hebrews, then, the Son is the LORD who made the world and who
 remains the same for ever.
+The world in question is the present one, not only the world to come, for the
+heavens that the Lord founded "will perish" (Hebrews 1:11), whereas the coming
+kingdom is "unshakable" (Hebrews 12:27–28).[^psalm102-lxx]
+
+[^psalm102-lxx]: The Septuagint of this psalm (numbered Psalm 101) may help to explain how Hebrews could read it as God's words to the Son. In the Greek, verse 24 begins "He answered him" (*apekrithē autō*), and the words that follow, "In the beginning, O Lord, You laid the foundations of the earth", become the reply of God to someone whom He addresses as "Lord".
 
 #### The One to be regarded as holy
 
@@ -882,6 +990,13 @@ What did Isaiah see?
 One of the passages that John quotes comes from Isaiah's vision in the temple:
 "I saw the Lord seated on a throne, high and exalted... my eyes have seen the
 King, the LORD of Hosts" (Isaiah 6:1, 5).
+The words that John quotes in John 12:40 were spoken to Isaiah in that very
+vision (Isaiah 6:10).
+Some readers take John to mean only that Isaiah foresaw the glory that Jesus
+would have, as Abraham "rejoiced that he would see My day" (John 8:56).
+But the only thing that Isaiah ever says he "saw" is the Lord on His throne, and
+in the Greek translation that John's readers knew, the temple in that vision was
+full of the Lord's own glory (Isaiah 6:1, Septuagint).[^isaiah6-lxx]
 John says that the glory Isaiah saw on that throne was the glory of Jesus.
 The other passage comes from Isaiah's description of the suffering Servant
 (Isaiah 53:1, quoted in John 12:38), and the two are linked.
@@ -890,6 +1005,8 @@ who suffers and is exalted (Isaiah 52:13) with the same two Hebrew words, "high
 and lifted up".
 John saw that the Servant who was "lifted up" on the cross shares the throne of
 the LORD.[^isaiah6]
+
+[^isaiah6-lxx]: The Septuagint of Isaiah 6:1 reads *kai plērēs ho oikos tēs doxēs autou*, "and the house was full of His glory", where the Hebrew has "the train of His robe filled the temple".
 
 [^isaiah6]: The Hebrew phrase is *ram venissaʾ* in Isaiah 6:1 and 57:15 and *yarum venissaʾ* in 52:13. The Berean Standard Bible translates it differently in each place ("high and exalted", "high and lifted up", "raised and lifted up"). On John's use of these passages, see Bauckham, *Jesus and the God of Israel*.
 
@@ -905,7 +1022,14 @@ In Malachi, God says, "I will send My messenger, who will prepare the way before
 Me. Then the Lord whom you seek will suddenly come to His temple" (Malachi 3:1).
 The messenger is John the Baptist, and the one for whom he prepares the way is
 Jesus.
-So the coming of Jesus is the coming of "the LORD", of "our God".
+Mark keeps Isaiah's "the Lord", which in the Greek Old Testament stands for the
+divine name, but where Isaiah has "our God", Mark has "Him".
+The change keeps the Father and the Son distinct, as the New Testament usually
+does when it uses the word "God" (see section 2.4), but it does not reduce the
+claim.
+The one whose coming Isaiah announces is the LORD, and in Malachi the Lord whose
+way is prepared comes "to His temple", the house of God.
+So the coming of Jesus is the coming of the LORD.
 All four Gospels make this connection (Matthew 3:3; Mark 1:3; Luke 3:4; John
 1:23).
 Luke adds that John the Baptist would turn many "to the Lord their God" and
@@ -928,6 +1052,8 @@ coming soon.... I am the Alpha and the Omega, the First and the Last, the
 Beginning and the End" (Revelation 22:12–13).
 That the speaker is Jesus is clear from the words that follow: "I, Jesus, have
 sent My angel" (Revelation 22:16).
+The one who says "I am coming soon" in verse 12 says it again in verse 20, and
+John answers Him, "Amen. Come, Lord Jesus!" (Revelation 22:20).
 Revelation gives Jesus the very titles that Isaiah uses to deny that any other
 god exists.
 
@@ -997,6 +1123,18 @@ believe that I am He" (John 13:19).
 The last of these closely follows Isaiah 43:10, with its call to "believe" and
 its "I am He", and like Isaiah it rests the claim on the fulfilment of prophecy
 (compare Isaiah 46:9–10).
+
+The phrase can, of course, be ordinary.
+The man born blind used the same Greek words of himself ("I am the one", John
+9:9), and Jesus used them when He told the Samaritan woman that He was the
+Messiah ("I who speak to you am He", John 4:26).
+What sets the sayings in John 8 and 13 apart is their setting.
+In John 8:24 Jesus warns that unless His hearers believe "that I am He", they
+will die in their sins.
+In Isaiah 43:25, where God says, "I, yes I, am He who blots out your
+transgressions", the Septuagint has *egō eimi egō eimi*, "I am, I am".
+The one in whom people must believe in order to escape their sins is the one
+who, in Isaiah, blots them out.
 When the soldiers came to arrest Jesus and He told them, "I am He", "they drew
 back and fell to the ground" (John 18:6).
 And when He said, "before Abraham was born, I am!" (John 8:58), His hearers
@@ -1037,6 +1175,26 @@ Third, all things were created not only "through Him" but also "for Him": He is
 the purpose of creation as well as its agent.
 Paul says exactly the same of God: "from Him and through Him and to Him are all
 things" (Romans 11:36).
+
+Some readers take Colossians 1:16 to describe not the first creation but the new
+creation, the renewed order of which Christ is the head.
+The passage itself, however, distinguishes the two.
+Its first half (1:15–17) speaks of creation: "all things were created", "things
+in heaven and on earth, visible and invisible", and the Son "is before all
+things".[^pro-panton]
+Its second half (1:18–20) speaks of the new creation: He is "the head of the
+body, the church", "firstborn from among the dead", and the one through whom
+God reconciles all things "through the blood of His cross".
+The two titles "firstborn over all creation" (1:15) and "firstborn from among
+the dead" (1:18) mark the beginning of each half.
+The first half includes everything that exists, in heaven and on earth, visible
+and invisible.
+In the same way, the word that Hebrews uses when it says that God "made the
+universe" through the Son (Hebrews 1:2) is *tous aiōnas*, literally "the ages",
+but Hebrews uses the same words of the first creation: "By faith we understand
+that the universe was formed at God's command" (Hebrews 11:3).
+
+[^pro-panton]: The Greek *pro pantōn*, "before all things" (Colossians 1:17), can mean "above all things" in rank, as in James 5:12 ("Above all, my brothers, do not swear"). Here, however, it follows directly on the statement that all things were created through Him, and so it most naturally includes priority in time.
 
 Someone may object that being the one "through whom" God made the world makes
 the Son a mere instrument, like a tool in a craftsman's hand.
@@ -1128,10 +1286,16 @@ The judge of the world must have the knowledge of God.
 
 Through Joel, God promised, "I will pour out My Spirit on all people" (Joel
 2:28).
-On the day of Pentecost, Peter announced that Jesus, "Exalted, then, to the
-right hand of God,... has poured out what you now see and hear" (Acts 2:33).
-Jesus Himself had said, "if I go, I will send Him to you" (John 16:7; compare
-John 15:26).
+On the day of Pentecost, Peter announced, "Exalted, then, to the right hand of
+God, He has received from the Father the promised Holy Spirit and has poured out
+what you now see and hear" (Acts 2:33).
+The Son receives the Spirit from the Father, as He receives everything from the
+Father (see section 3.2), but it is the Son who pours Him out.
+Jesus Himself had said, "if I go, I will send Him to you" (John 16:7), and He
+called the Spirit "the Advocate... whom I will send to you from the Father"
+(John 15:26).
+God did share the Spirit who rested on Moses with the seventy elders (Numbers
+11:25), but it was God, not Moses, who gave the Spirit.
 The Holy Spirit is "the Spirit of God", but He is also "the Spirit of Christ"
 (Romans 8:9), "the Spirit of His Son" (Galatians 4:6) and "the Spirit of Jesus"
 (Acts 16:7).
@@ -1142,28 +1306,39 @@ No creature could send God's Spirit, or call God's Spirit his own.
 #### Answering prayer and giving grace
 
 Jesus promised, "If you ask Me for anything in My name, I will do it" (John
-14:14).
+14:14).[^john1414]
 A little later He said, "whatever you ask the Father in My name, He will give
 you" (John 16:23).
 Jesus thus speaks of Himself and of the Father in the same terms: each hears the
 disciples' prayers and answers them.
 Paul's letters open with a blessing of "Grace and peace to you from God our
 Father and the Lord Jesus Christ" (Romans 1:7; Galatians 1:3).
-In those greetings, the Father and the Son are named together as the one source
-of grace.
+In those greetings, the Father and the Son are named together as the source of
+grace and peace.
+Paul could charge Timothy "before God and Christ Jesus and the elect angels" (1
+Timothy 5:21), calling angels as witnesses, but he never names any creature
+beside God as a giver of grace.
 One of the letters closes with "The grace of the Lord Jesus Christ, and the love
 of God, and the fellowship of the Holy Spirit be with all of you" (2 Corinthians
 13:14).
 When Paul prays that "our God and Father Himself, and our Lord Jesus, direct our
-way to you" (1 Thessalonians 3:11), he uses a singular verb in Greek, as though
-the Father and the Son acted as one, and he does the same in 2 Thessalonians
-2:16–17.
+way to you" (1 Thessalonians 3:11), he uses a singular verb in Greek.
+A singular verb with two subjects is not unusual in Greek, so the grammar on its
+own proves little.
+What is striking is the prayer itself.
+Paul asks the Father and Jesus together to act, and in the very next verse he
+prays to the Lord Jesus alone: "And may the Lord cause you to increase and
+overflow with love" (1 Thessalonians 3:12; compare 3:13).
+In a similar prayer in his second letter to the same church, he names Jesus
+first (2 Thessalonians 2:16–17).
 And Paul insists that his apostleship came "not from men nor by man, but by
 Jesus Christ and God the Father" (Galatians 1:1).
 In that sentence, Jesus stands with God the Father, over against "man".
 
 In short, the works by which the Old Testament shows that God is God are all, in
 the New Testament, the works of Jesus.
+
+[^john1414]: Some manuscripts lack the word "Me" in John 14:14, so that the verse speaks only of asking in Jesus' name. The point does not depend on it, for in either case Jesus says, "I will do it", and in the previous verse, "I will do whatever you ask in My name" (John 14:13).
 
 ### 2.7 Qualities that belong to God alone
 
@@ -1184,11 +1359,19 @@ Jesus prayed, "Father, glorify Me in Your presence with the glory I had with You
 before the world existed" (John 17:5), and He spoke of the Father's love for Him
 "before the foundation of the world" (John 17:24).
 Paul says simply, "He is before all things" (Colossians 1:17).
+Hebrews says that Melchizedek, of whose birth and death Scripture says nothing,
+is "without beginning of days or end of life, like the Son of God" (Hebrews 7:3).
+The picture works only if the Son of God really has no beginning of days.
 And Jesus said, "before Abraham was born, I am!" (John 8:58).
 He did not say "I was", which would have claimed only that He was older than
 Abraham.
-He said "I am", which speaks of an existence that has no beginning, like God's
-(see sections 2.5 and 3.8).
+He set His own "I am" against Abraham's coming into being (the Greek verb
+*genesthai* means "to come to be"), as the psalmist sets God's existence
+against the birth of the world: "Before the mountains were born or You brought
+forth the earth and the world, from everlasting to everlasting You are God"
+(Psalm 90:2).
+The saying is most naturally read as a claim to an existence that has no
+beginning, like God's (see sections 2.5 and 3.8).
 
 #### Unchanging
 
@@ -1229,6 +1412,11 @@ He promised that He and the Father would come to everyone who loves Him and
 "make Our home with him" (John 14:23).
 Paul says that Christ "ascended above all the heavens, in order to fill all
 things" (Ephesians 4:10; compare 1:23).
+Paul could tell the Corinthians that, although absent in body, he was "present
+with you in spirit" (1 Corinthians 5:3; compare Colossians 2:5).
+But that was the presence of an apostle's concern and authority with one church
+that he knew, and in the next breath Paul says that the power at work when the
+church assembles is "the power of the Lord Jesus" (1 Corinthians 5:4).
 A creature, however great, is in one place at a time.
 Only God can be present with every gathering of His people, in every place and
 in every age, at once.
@@ -1246,13 +1434,21 @@ Son to have life in Himself" (John 5:26).
 At first sight, this verse might seem to count against His divinity, because it
 says that the Son's life is "granted" by the Father.
 But notice what is granted: "life in Himself", the kind of life that only God
-has, which depends on nothing outside itself.
+has, which depends on no creature.
 No creature could receive that kind of life, for a creature, by definition,
 depends on its Creator for everything.
-The verse speaks of the relationship between the Father and the Son, in which
-the Son receives everything from the Father, including the very life that the
-Father has (see section 3.2).
-It does not describe a gift of life to a creature.
+The Son has this life from the Father, and so He can say, "I live because of the
+Father" (John 6:57).
+But the Father is not outside the divine life, as a Creator is outside the
+creature to which He gives life.
+The Son's life is the Father's own life, "life in Himself", and the verse speaks
+of the eternal relationship between the Father and the Son, in which the Son
+receives everything from the Father (see section 3.2).
+The next verse gives a different gift for a different reason: the Father "has
+given Him authority to execute judgment, because He is the Son of Man" (John
+5:27).
+Authority to judge is given to Him as man; life in Himself belongs to Him as the
+Son.
 
 #### The fullness of God
 
@@ -1283,7 +1479,7 @@ before the world existed, is not "another".
 John writes, "We have seen His glory, the glory of the one and only Son from the
 Father" (John 1:14).
 Hebrews says, "The Son is the radiance of God's glory and the exact
-representation of His nature" (Hebrews 1:3).
+representation of His nature" (Hebrews 1:3).[^apaugasma]
 The radiance of a light is not a second thing alongside the light: it exists
 whenever the light exists, and it shows what the light is.
 Paul speaks of "the glory of Christ, who is the image of God" (2 Corinthians
@@ -1292,6 +1488,8 @@ He also calls Jesus "the Lord of glory" (1 Corinthians 2:8), a title that
 recalls Psalm 24, where the LORD of Hosts is "the King of Glory" (Psalm 24:10).
 That is why Jesus could say, "Anyone who has seen Me has seen the Father" (John
 14:9).
+
+[^apaugasma]: The Greek word *apaugasma* can mean either "radiance", light shining out from its source, or "reflection", light given back from a surface. Most interpreters prefer "radiance" here, but on either reading the next phrase calls the Son the *charaktēr* of God's *hypostasis*, the impression that matches a seal exactly, taken from God's very being.
 
 #### The form of God
 
@@ -1305,8 +1503,10 @@ Paul's point is not that Jesus lacked equality with God and decided not to
 snatch at it.
 His point is that Jesus, who already possessed equality with God, did not treat
 it as something to be used for His own advantage, but humbled Himself to the
-point of death on a cross (Philippians 2:8).
+point of death on a cross (Philippians 2:8).[^harpagmos]
 Section 3.6 returns to this passage.
+
+[^harpagmos]: The Greek noun *harpagmos*, "something to be grasped", is rare. Roy Hoover argued that, in the idiom that Paul uses here, it refers to something that a person already has but does not use for his own advantage: Roy W. Hoover, "The Harpagmos Enigma: A Philological Solution", *Harvard Theological Review* 64 (1971): 95–119. N. T. Wright follows him in *The Climax of the Covenant*, chapter 4.
 
 #### Holy
 
@@ -1385,6 +1585,14 @@ Jesus Himself said, "All authority in heaven and on earth has been given to Me"
 All the powers of heaven, which stand before God's throne, are subject to the
 One who sits on it.
 
+The Old Testament can say that Solomon "sat on the throne of the LORD as king"
+(1 Chronicles 29:23), because the king of Israel ruled God's people on God's
+behalf.
+But Solomon's throne stood in Jerusalem, and his rule extended over Israel and
+its neighbours.
+The throne at which Jesus sits is in heaven, and His rule extends over the
+angels and powers that stand before God.
+
 [^hay]: See David M. Hay, *Glory at the Right Hand: Psalm 110 in Early Christianity* (Nashville: Abingdon, 1973).
 
 #### One throne for God and the Lamb
@@ -1392,24 +1600,29 @@ One who sits on it.
 Someone might reply that to sit at God's right hand is only to sit beside the
 throne, in the place of honour, like a favoured minister beside a king.
 The book of Revelation rules this reading out.
-In John's vision of heaven, he sees "a Lamb who appeared to have been slain,
-standing in the center of the throne" (Revelation 5:6).
-He hears that "the Lamb in the center of the throne will be their shepherd"
+Jesus Himself says that He "sat down with My Father on His throne" (Revelation
+3:21).
+John hears that "the Lamb in the center of the throne will be their shepherd"
 (Revelation 7:17).
 In the new creation, he sees a river flowing "from the throne of God and of the
 Lamb" (Revelation 22:1).
-It is one throne, and God and the Lamb share it.
-Jesus Himself says that He "sat down with My Father on His throne" (Revelation
-3:21).
+It is one throne, and God and the Lamb share it.[^rev56]
+
+[^rev56]: Revelation 5:6 is often cited as well, since the Lamb is seen "standing in the center of the throne". The Greek phrase there (*en mesō tou thronou kai tōn tessarōn zōōn kai en mesō tōn presbyterōn*) may, however, mean "between the throne and the four living creatures, and among the elders". John uses a similar phrase of the living creatures themselves in 4:6, and in 5:7 the Lamb "came and took the scroll from the right hand of the One seated on the throne". The argument here therefore does not rest on that verse.
 
 Revelation also shows how closely God and the Lamb are joined on that throne.
 John writes, "The throne of God and of the Lamb will be within the city, and His
 servants will worship Him" (Revelation 22:3).
 He does not say "Their servants will worship Them".
-God and the Lamb are together the "Him" whom God's servants worship.
-In the same way, when the seventh trumpet sounds, voices in heaven say, "The
-kingdom of the world has become the kingdom of our Lord and of His Christ, and
-He will reign forever and ever" (Revelation 11:15).
+The singular pronoun could refer to God alone.
+But John has just named God and the Lamb together on one throne, and Richard
+Bauckham argues that the singular is deliberate: God and the Lamb are together
+the "Him" whom God's servants worship.[^bauckham-rev]
+The same feature appears when the seventh trumpet sounds and voices in heaven
+say, "The kingdom of the world has become the kingdom of our Lord and of His
+Christ, and He will reign forever and ever" (Revelation 11:15).
+Even if the singular in these verses refers to God alone, the throne from which
+that worship is offered is "the throne of God and of the Lamb".
 The verb translated "worship" in Revelation 22:3 is *latreuō*, the verb that
 Jesus used when He said of God, "serve Him only" (Matthew 4:10).
 
@@ -1423,6 +1636,8 @@ They never receive the worship that is due to God (on Revelation 3:9, see
 section 3.9), and they never become the source of the world's life.
 The Lamb, by contrast, is worshipped by every creature together with the One who
 sits on the throne, as the next section shows.[^thrones]
+
+[^bauckham-rev]: Richard Bauckham, *The Theology of the Book of Revelation* (Cambridge: Cambridge University Press, 1993), chapter 3.
 
 [^thrones]: A few Jewish writings from around the time of Jesus picture an exalted figure seated on a heavenly throne. The most important is the "Son of Man" of the Parables of Enoch (1 Enoch 37–71), who sits on the "throne of glory" and before whom the kings of the earth fall down. In the *Exagōgē* of Ezekiel the Tragedian, Moses dreams that God gives him a great throne, a dream that is then explained as a sign of his rule on earth. Bauckham argues that the Parables, exceptionally, include their Son of Man in the identity of God. Whether or not he is right about the Parables, there is no evidence that any Jewish group actually prayed to either figure or worshipped either of them. The Parables do picture the inhabitants of the earth, and especially its kings, worshipping the Son of Man (1 Enoch 48:5; 62:9), but that is a scene in a vision, not the practice of a worshipping community. See Bauckham, *Jesus and the God of Israel*, especially the chapter "The Throne of God and the Worship of Jesus".
 
@@ -1502,6 +1717,12 @@ His prayers echo the prayers that Jesus Himself had addressed to the Father on
 the cross: "Father, forgive them, for they do not know what they are doing" and
 "Father, into Your hands I commit My Spirit" (Luke 23:34, 46).
 Stephen prayed to Jesus as Jesus had prayed to the Father.
+It might be said that Stephen was simply speaking to someone he could see, for
+he had just seen "the Son of Man standing at the right hand of God" (Acts 7:56).
+But what he asked for is what only God can give.
+He committed his spirit at death to Jesus, as the psalmist committed his spirit
+to the LORD ("Into Your hands I commit my spirit", Psalm 31:5), and he asked
+Jesus not to hold against his killers a sin that was committed against God.
 Paul writes about "a thorn in my flesh" (2 Corinthians 12:7): "Three times I
 pleaded with the Lord to take it away from me. But He said to me, 'My grace is
 sufficient for you, for My power is perfected in weakness'" (2 Corinthians
@@ -1513,6 +1734,11 @@ When the apostles chose a successor to Judas, they prayed, "Lord, You know
 everyone's heart. Show us which of these two You have chosen" (Acts 1:24).
 Since Luke has just told us that it was Jesus who chose the apostles (Acts 1:2),
 the Lord whom they addressed was probably Jesus.
+The title they used, "Knower of all hearts" (*kardiognōsta pantōn*), appears
+elsewhere in the New Testament only in Acts 15:8, where Peter uses it of God.
+If the prayer was addressed to Jesus, then the apostles gave Him a title of God;
+if it was addressed to the Father, this example falls away, but the others
+remain.
 
 One short prayer is especially revealing.
 At the end of his first letter to the Corinthians, Paul writes two Aramaic
@@ -1576,6 +1802,14 @@ trusts in the LORD, whose confidence is in Him" (Jeremiah 17:5, 7).
 Yet Jesus said, "You believe in God; believe in Me as well" (John 14:1), and
 Paul and Silas told the jailer at Philippi, "Believe in the Lord Jesus and you
 will be saved" (Acts 16:31).
+Israel, it is true, "believed in Him and in His servant Moses" (Exodus 14:31),
+so to believe a messenger of God is not in itself to worship him.
+But no one was ever said to be saved from sin, or given eternal life, by
+believing in Moses.
+The New Testament makes faith in Jesus the condition of eternal life: "Whoever
+believes in the Son has eternal life" (John 3:36), and a man is justified "by
+faith in Jesus Christ" (Galatians 2:16).
+That is the trust of which Jeremiah says that it may be placed only in the LORD.
 The Law commanded Israel to love the LORD with all their heart (Deuteronomy
 6:5).
 Paul writes, "If anyone does not love the Lord, let him be under a curse" (1
@@ -1616,7 +1850,7 @@ line**
 | He bears the name of the LORD, and Old Testament passages about the LORD are applied to Him. | Philippians 2:9–11; Romans 10:9–13; 1 Corinthians 8:6; Jude 4; Hebrews 1:10–12; 1 Peter 3:15; John 12:41; Mark 1:2–3; Revelation 22:13 |
 | He does the works of God: He creates and sustains all things, saves, forgives, gives life, judges and sends the Spirit. | John 1:3; Colossians 1:16–17; Hebrews 1:2–3; Matthew 1:21; John 5:21–22; Acts 2:33 |
 | He has the qualities of God: He is eternal and unchanging, knows all things, is present everywhere, has life in Himself and shares God's glory. | John 8:58; 17:5; Hebrews 13:8; John 16:30; 21:17; Matthew 28:20; John 5:26; Colossians 2:9; Hebrews 1:3 |
-| He shares God's throne and rules over all things. | Psalm 110:1; Ephesians 1:20–22; Hebrews 1:13; Revelation 3:21; 5:6; 22:1–3 |
+| He shares God's throne and rules over all things. | Psalm 110:1; Ephesians 1:20–22; Hebrews 1:13; Revelation 3:21; 7:17; 22:1–3 |
 | He receives worship, prayer, hymns and doxologies. | Matthew 14:33; 28:9, 17; Hebrews 1:6; Revelation 5:8–14; Acts 7:59–60; 2 Corinthians 12:8–9; 1 Corinthians 16:22 |
 
 Three features of this evidence deserve emphasis.
@@ -1669,6 +1903,15 @@ It confirms another part of it.
 
 An objection succeeds only if it shows that Jesus is merely a creature: that He
 is not God at all.
+These keys are not invented to rescue the doctrine.
+They come from the same Scriptures, which say both that the Word "was God" and
+that He "became flesh" (John 1:1, 14), and that Christ, "existing in the form of
+God", took "the form of a servant" (Philippians 2:6–7).
+Nor do they put the doctrine beyond the reach of evidence.
+A text that placed the Son among the things that God made, that said He came
+into existence, that forbade His worship or that denied that He is God would
+count against it, and the sections that follow consider the texts that are said
+to do these things.
 As section 1.2 warned, however, these two keys are not a way of escaping hard
 texts.
 Every passage must still be read in its own context, and the question is always
@@ -1685,6 +1928,9 @@ Paul writes that "for us there is but one God, the Father" (1 Corinthians 8:6),
 that there is "one God and Father of all" (Ephesians 4:6), and that "there is
 one God, and there is one mediator between God and men, the man Christ Jesus" (1
 Timothy 2:5).
+Jesus Himself quoted the Shema, "the Lord our God, the Lord is One", and
+commended the scribe who replied that "God is One and there is no other but Him"
+(Mark 12:29, 32–34).
 If the Father is the only true God, then Jesus, who is not the Father, cannot be
 God.
 This is the central argument of biblical unitarians, and Jehovah's Witnesses
@@ -1711,6 +1957,12 @@ life, side by side with knowing God.
 The Gospel that records this prayer also calls Jesus "God" at its beginning and
 near its close (John 1:1, 18; 20:28).
 John plainly did not think that John 17:3 contradicted John 1:1.
+In the same way, Christians gladly join in the scribe's confession (Mark 12:32).
+But Mark follows that exchange at once with Jesus' own question to the crowds:
+if the Messiah is David's son, why does David, speaking by the Holy Spirit, call
+Him "Lord" (Mark 12:35–37)?
+Jesus affirmed the oneness of God and, in the same breath, pointed to the
+mystery of a Messiah who is more than David's son.
 
 Second, the New Testament uses the same kind of exclusive language of the Son.
 Jude says that false teachers "deny our only Master and Lord, Jesus Christ"
@@ -1741,12 +1993,19 @@ The same pattern appears in Ephesians 4:4–6, where "one Spirit", "one Lord" an
 "one God and Father of all" stand side by side.
 
 Fourth, the Old Testament's "alone" statements include the Son.
-God says that He made all things "alone" and "by Myself" (Isaiah 44:24).
+God says that He made all things "alone" and "by Myself" (Isaiah
+44:24).[^isaiah4424]
 Yet the New Testament says that all things were made through the Son (John 1:3;
 Colossians 1:16).
 If the Son were a creature, then God would not have made the world alone.
 The only way to hold both statements together is to recognise that the Son is
 included in the "Myself" of Isaiah 44:24.
+Isaiah's point, made in a chapter that mocks the making of idols (Isaiah
+44:9–20), is that no other god or being helped the LORD.
+The Word who "was with God" in the beginning is not such a helper, for He "was
+God" (John 1:1).
+
+[^isaiah4424]: The last words of the verse are written in the traditional Hebrew text as *mi ʾitti*, "Who was with Me?", although they are read aloud as *meʾitti*, "by Myself". Either way, the point is that the LORD had no helper.
 
 Fifth, 1 Timothy 2:5 describes Jesus as "the man Christ Jesus" because it is
 speaking of Him as the mediator between God and humanity.
@@ -1810,6 +2069,36 @@ Christ, and the head of the woman is man, and the head of Christ is God."
 Paul did not think that women are less human than men.
 So "the head of Christ is God" does not mean that Christ is less divine than the
 Father.
+Analogies of this kind show only that an order of relationship does not imply a
+difference of nature.
+They do not suggest that the Father and the Son are two beings, as a human
+father and his son are.
+The divine nature is not divided between them; each is wholly God (see section
+3.11).
+
+**What the Son receives.**
+The New Testament often says that the Father has given the Son glory, authority
+or a name, and it is sometimes argued that one who must be given things cannot
+be God.
+Two kinds of giving should be distinguished.
+Some gifts belong to the eternal relationship between the Father and the Son.
+The Father has granted the Son "to have life in Himself" (John 5:26), and Jesus
+speaks of "the glory You gave Me because You loved Me before the foundation of
+the world" (John 17:24).
+These are not gifts that the Son once lacked, for there was never a time when He
+did not have them.
+Other gifts are given in history to the Son as man and as Messiah.
+"All authority in heaven and on earth has been given to Me" (Matthew 28:18).
+God "exalted Him to the highest place and gave Him the name above all names"
+(Philippians 2:9).
+He "became as far superior to the angels as the name He has inherited is
+excellent beyond theirs" (Hebrews 1:4), and God "has made this Jesus, whom you
+crucified, both Lord and Christ" (Acts 2:36).
+Authority to judge, as section 2.7 noted, is given to Him "because He is the Son
+of Man" (John 5:27).
+These are the rewards of the obedience that the Son rendered in the flesh, and
+they set the incarnate Son over all things.
+They do not show that He was not God before He became man.
 
 **The texts themselves teach equality.**
 Many of these sayings, read to the end, teach the Son's equality with the
@@ -1823,8 +2112,14 @@ same honour as the Father (John 5:21–23).
 "The Son can do nothing by Himself" means that the Son never acts apart from the
 Father, and that the Father and the Son always act together.
 It is a statement of perfect unity, not of weakness.
-The same passage begins with John's comment that Jesus was "calling God His own
-Father, making Himself equal with God" (John 5:18).
+The same passage begins with John's comment that Jesus "was even calling God His
+own Father, making Himself equal with God" (John 5:18).
+It is sometimes said that John is only reporting the opponents' view.
+But John gives it as his own explanation of why they sought to kill Jesus, and
+Jesus' reply does not deny the equality; it explains it.
+What was mistaken in the charge was the word "making".
+The Son does not make Himself equal with God by grasping at equality.
+He is equal with God as the Son who does whatever the Father does (John 5:19).
 
 **"The Father is greater than I."**
 When Jesus said this, He was about to go to the Father, and He told His
@@ -1942,8 +2237,8 @@ writers plainly did not think that "the God of our Lord Jesus Christ" made Jesus
 a creature.
 In 2 Corinthians and Ephesians, the verse just before the blessing names "God
 our Father and the Lord Jesus Christ" together as the source of grace and peace
-(2 Corinthians 1:2; Ephesians 1:2), and no apostle would set a creature beside
-God in that way.
+(2 Corinthians 1:2; Ephesians 1:2), and, as section 2.6 noted, the apostles
+never name a creature beside God as a giver of grace.
 Later in 2 Corinthians, Paul prays to the Lord Jesus (2 Corinthians 12:8–9),
 speaks of the riches that Christ had before He "became poor" (2 Corinthians
 8:9), and closes with a blessing in the name of the Lord Jesus Christ, God and
@@ -2057,6 +2352,10 @@ tempted.
 But the Son became man, and in His human nature "He Himself suffered when He was
 tempted" (Hebrews 2:18).
 His temptations were real, and His victory over them was real.
+Hebrews holds the two truths together: He "was tempted in every way that we are,
+yet was without sin" (Hebrews 4:15).
+His temptations show that He was truly man; they no more show that He was not
+also God than His hunger or His weariness does.
 Precisely because He was both God and man, He is able to help those who are
 tempted.[^tempted]
 
@@ -2074,6 +2373,13 @@ of properties": because Christ is one person, what is true of either of His
 natures can be said of Him.[^calvin]
 It is not that God's nature changed into a mortal nature.
 It is that the immortal Son took a mortal nature, and died in it.
+In Scripture, death is the separation of the spirit from the body: "the body
+without the spirit is dead" (James 2:26).
+Jesus died when He committed His spirit to the Father: "Father, into Your hands
+I commit My Spirit" (Luke 23:46).
+So the Son truly died, for His human spirit was separated from His human body.
+But the divine nature has no body to lose, and no life that can be taken from
+it.
 
 [^calvin]: John Calvin, *Institutes of the Christian Religion* 2.14.1–2, where Calvin discusses 1 Corinthians 2:8.
 
@@ -2112,6 +2418,9 @@ But John 1:18 itself answers the objection: "No one has ever seen God, but the
 one and only Son, who is Himself God and is at the Father's side, has made Him
 known."
 The Son, who is God, is the one who makes the invisible God known.
+Elsewhere Jesus makes it clear that the God whom no one has seen is the Father:
+it is "not that anyone has seen the Father except the One who is from God; only
+He has seen the Father" (John 6:46).
 In the incarnation people saw the Son in human flesh, which is why Jesus could
 say, "Anyone who has seen Me has seen the Father" (John 14:9).
 
@@ -2149,10 +2458,17 @@ conclusion; it does not deny anything.
 
 **"You are gods."**
 In John 10, Jesus said, "I and the Father are one" (John 10:30).
-The context shows what kind of unity He meant.
+The Greek word for "one" (*hen*) is neuter, so Jesus does not say that He and
+the Father are one person, which Christians also deny.
+Some take the saying to mean only a unity of will and purpose, like the unity
+for which Jesus prays among His disciples, "that they may be one as We are one"
+(John 17:22).
+The context shows that more is meant.
 He had just said that no one can snatch His sheep "out of My hand", and that no
 one can snatch them "out of My Father's hand" (John 10:28–29).
 The Son's hand is as strong as the Father's.
+In Isaiah, God says, "none can deliver out of My hand" (Isaiah 43:13), and here
+the Son says the same of His own hand.
 His opponents took up stones, "for blasphemy, because You, who are a man, make
 Yourself out to be God" (John 10:33).
 Jesus replied by quoting Psalm 82:6: "If he called them gods to whom the word of
@@ -2267,9 +2583,15 @@ so does Jesus (Revelation 22:13).
 In that title, "Beginning" cannot mean the first thing to be created, since God
 was never created.
 It means the one from whom all things begin.
-Paul also calls Christ "the beginning" (Colossians 1:18), and the church at
-Laodicea, to which Revelation 3:14 is addressed, had been told to read Paul's
-letter to the Colossians (Colossians 4:16).
+The church at Laodicea, to which Revelation 3:14 is addressed, had been told to
+read Paul's letter to the Colossians (Colossians 4:16), and in that letter
+Christ is the one in whom "all things were created" (Colossians 1:16).
+The same letter also calls Christ "the beginning", where the word refers to His
+resurrection as the "firstborn from among the dead" (Colossians 1:18).
+Some interpreters therefore take Revelation 3:14 to mean that the risen Jesus is
+the beginning of God's new creation.
+On that reading too, the verse does not make Him the first thing that God
+created.
 
 **Wisdom in Proverbs 8.**
 Proverbs 8 is poetry.
@@ -2319,6 +2641,17 @@ As C. S. Lewis observed, "What God begets is God; just as what man begets is
 man."[^lewis-begets]
 A man makes a statue, but he begets a son who shares his own nature.
 That is why the Nicene Creed confesses that the Son is "begotten, not made".
+It is often objected that a son who is begotten must have a beginning.
+Among human beings that is true, because human fathers themselves begin to be.
+But Scripture describes the Son of God as having no "beginning of days" (Hebrews
+7:3; see section 2.7), and the Father has never been without His Son, as He has
+never been without His Word (John 1:1).
+Luke does say that, because of the virgin conception, "the Holy One to be born
+will be called the Son of God" (Luke 1:35).
+That verse describes the beginning of the Son's human life, which gives a
+further reason for calling Him the Son of God as man.
+It does not deny that He was already the Son when "God sent His Son, born of a
+woman" (Galatians 4:4).
 And in John 1:18 the word is joined to "God": "the one and only Son, who is
 Himself God", or, in the Witnesses' own translation, "the only-begotten god".
 
@@ -2383,6 +2716,12 @@ the title *ʾAdonai*, which is used of God.
 And they argue that the New Testament speaks of Jesus' existence before His
 birth only in the sense that He existed in God's plan, since He was "known
 before the foundation of the world" (1 Peter 1:20).
+On this view, the Word of John 1:1 is God's plan or self-expression, which
+"became flesh" when Jesus was conceived, and the pronoun in "Through Him all
+things were made" (John 1:3) could as well be translated "it".
+Philippians 2, they add, holds Jesus up as an example for believers to follow
+("Let this mind be in you", Philippians 2:5), and so it must describe the
+choices of a man, not of a divine being.
 
 [^ehrman]: Bart D. Ehrman, *How Jesus Became God: The Exaltation of a Jewish Preacher from Galilee* (New York: HarperOne, 2014), argues that the earliest Christians believed that Jesus was exalted to divine status at His resurrection. For a reply, see Michael F. Bird, Craig A. Evans, Simon J. Gathercole, Charles E. Hill and Chris Tilling, *How God Became Jesus: The Real Origins of Belief in Jesus' Divine Nature* (Grand Rapids: Zondervan, 2014).
 
@@ -2413,6 +2752,18 @@ It is the Father's answer to the Son's humiliation, in which the Son receives,
 as man, the glory that He had with the Father before the world existed (John
 17:5).
 
+That the passage sets Christ before believers as an example does not make Him a
+mere man.
+Paul often holds up Christ's unique acts as patterns.
+Husbands are to love their wives "just as Christ loved the church and gave
+Himself up for her" (Ephesians 5:25), and the Corinthians are to give
+generously because "though He was rich, yet for your sake He became poor" (2
+Corinthians 8:9).
+No husband can give himself up for the church, and no Christian can become poor
+in the way that Christ did.
+Believers are to have the mind that led Christ to act, not to repeat the act
+itself.
+
 [^wright-phil]: See N. T. Wright, *The Climax of the Covenant*, chapter 4.
 
 **"Declared with power to be the Son of God."**
@@ -2421,11 +2772,19 @@ according to the flesh, and who through the Spirit of holiness was declared with
 power to be the Son of God by His resurrection from the dead".
 Notice that the passage begins "regarding His Son" (Romans 1:3): He was already
 God's Son before He was born a descendant of David.
+It could be replied that this is only a way of speaking, as one might say that
+a queen was born in a certain year, long before she was queen.
+But Paul elsewhere speaks of the sending of the Son before His birth.
+"God sent His Son, born of a woman", he writes, and two verses later, "God sent
+the Spirit of His Son into our hearts" (Galatians 4:4, 6).
+The Spirit existed before He was sent, and the parallel implies that the Son
+did too.
+God also sent "His own Son in the likeness of sinful man" (Romans 8:3), and one
+who comes "in the likeness" of man must have existed before He took that
+likeness.
+The Son existed before He was sent and before He was born.
 The resurrection did not make Him the Son; it installed Him as the Son "with
 power".
-Elsewhere Paul says that God sent "His own Son in the likeness of sinful man"
-(Romans 8:3), and that "God sent His Son, born of a woman" (Galatians 4:4).
-The Son existed before He was sent and before He was born.
 
 **"Both Lord and Christ."**
 When Peter said that "God has made this Jesus... both Lord and Christ" (Acts
@@ -2451,7 +2810,8 @@ It is true that the traditional Hebrew text distinguishes *ʾadoni*, "my lord",
 from *ʾAdonai*, "the Lord", by its vowels.[^adoni]
 But the New Testament's argument from Psalm 110 does not rest on that word.
 It rests on the fact that David's Lord is invited to sit at the LORD's right
-hand, sharing His throne, which no mere man may do (section 2.8).
+hand in heaven, sharing His throne and ruling over the powers of heaven, which
+no mere man may do (section 2.8).
 And it rests on Jesus' question: "David himself calls Him 'Lord.' So how can He
 be David's son?" (Mark 12:37).
 
@@ -2475,6 +2835,28 @@ A plan does not share glory with God, choose to become poor, come into the world
 or speak.
 These passages describe a person who existed before His birth and who chose, out
 of love, to become man.
+
+The same is true of the Word in John's prologue.
+The pronoun for the Word is masculine because the Greek noun *logos* is
+masculine, so the grammar alone cannot decide between "Him" and "it"; the
+context must decide.
+John the Baptist says, "He who comes after me has surpassed me because He was
+before me" (John 1:15; compare 1:30).
+If "He was before me" referred only to rank, the Baptist would be saying that
+Jesus surpassed him because He surpassed him.
+The saying makes sense only if Jesus, who was born after John, existed before
+him.
+The prologue ends with "the one and only Son... at the Father's side" (John
+1:18), and the Son is a person, not a plan.
+Jesus said, "I came from the Father and entered the world. In turn, I will leave
+the world and go to the Father" (John 16:28), and His coming from the Father is
+as personal as His going to Him.
+And the glory of John 17:5 is a glory that He "had with" the Father, not a glory
+prepared for Him in the way that the kingdom is "prepared for you from the
+foundation of the world" (Matthew 25:34) or believers' hope is "stored up for
+you in heaven" (Colossians 1:5).
+And in the same prayer it is the same "Me" whom the Father "loved... before the
+foundation of the world" (John 17:24).
 
 ### 3.7 The claim that Jesus was only God's agent
 
@@ -2516,9 +2898,11 @@ If the Son were an agent distinct from God who made all things, God would not
 have made the world by Himself.
 
 An agent may not be the object of saving faith.
-"Cursed is the man who trusts in mankind", but "blessed is the man who trusts in
-the LORD" (Jeremiah 17:5, 7).
-Yet the New Testament calls everyone to trust in Jesus (John 14:1; Acts 16:31).
+He may be believed, as Israel "believed in Him and in His servant Moses"
+(Exodus 14:31), but "Cursed is the man who trusts in mankind", and "blessed is
+the man who trusts in the LORD" (Jeremiah 17:5, 7).
+Yet the New Testament calls everyone to trust in Jesus for salvation and eternal
+life (John 3:36; 14:1; Acts 16:31), as section 2.9 showed.
 
 An agent does not share his sender's eternity, His throne, His glory or "the
 name above all names".
@@ -2535,6 +2919,9 @@ everything" (Hebrews 3:3–4).
 Moses was "faithful as a servant in all God's house", but "Christ is faithful as
 the Son over God's house" (Hebrews 3:5–6).
 The writer puts Moses inside the house and puts Christ with the builder.
+When he says that Jesus "was faithful to the One who appointed Him" (Hebrews
+3:2), he is speaking of the Son's appointment as "apostle and high priest"
+(Hebrews 3:1), not of His creation.[^heb32]
 In the same way, Hebrews 1 contrasts the Son with God's agents par excellence,
 the angels.
 Of the angels God says, "He makes His angels winds, His servants flames of fire"
@@ -2544,8 +2931,17 @@ To the Son, however, He says, "Your throne, O God, endures forever and ever"
 earth" (Hebrews 1:10).
 
 As for the angel of the LORD, in whom God's name dwelt (Exodus 23:21), section
-2.2 showed that this figure speaks as God and is recognised as God.
-If anything, these passages support the Christian claim.
+2.2 showed that this figure speaks as God and is recognised as God, while also
+being distinguished from Him.
+Either the angel is the LORD Himself appearing, in which case these passages
+support the Christian claim that one who is sent by God can also be God, or he
+is a created messenger who bears God's name.
+In the second case, he is like the angels of Revelation, who refuse worship, and
+the Old Testament never makes him, as distinct from the LORD, the object of
+Israel's worship or trust.
+The New Testament asks for both in the case of Jesus.
+
+[^heb32]: The Greek is *tō poiēsanti auton*, literally "to the One who made Him". The verb *poieō* is used in the sense "appoint" when Jesus "appointed twelve" (Mark 3:14) and in the Septuagint of 1 Samuel 12:6, where the LORD "appointed Moses and Aaron". The context, which compares Jesus with Moses as God's faithful servant, concerns an office, not an origin.
 
 ### 3.8 Objections from translation and from the text
 
@@ -2623,6 +3019,12 @@ which was noted above, makes this problem worse, not better.
 **The objection.**
 Thomas's words were an exclamation of astonishment, such as "My God!", directed
 to God the Father rather than to Jesus.
+Others accept that Thomas addressed Jesus, but argue that he called Him "God"
+only in the representative sense in which Scripture calls judges "gods" (Psalm
+82:6).
+They point out that three verses earlier Jesus had called the Father "My God"
+(John 20:17), and that John states the purpose of his Gospel as belief that
+Jesus is "the Christ, the Son of God" (John 20:31), not that He is God.
 
 **The answer.**
 John says that Thomas said these words "to Him" (Greek *eipen autō*), that is,
@@ -2635,6 +3037,18 @@ The words echo the psalmist's prayer to God, "my God and my Lord!" (Psalm
 35:23), where the Septuagint uses the same two nouns.[^ps35]
 And John immediately goes on to state the purpose of his Gospel (John 20:30–31),
 which suggests that he saw Thomas's confession as the climax of the whole book.
+
+Nor can "my God" be taken in the representative sense in which judges were
+called "gods".
+In the Bible, to call someone "my God" is the language of prayer and worship:
+"my King and my God" (Psalm 84:3), "my God and King" (Psalm 145:1).
+The phrase is addressed to the LORD, and, in the mouths of idolaters, to idols
+(Isaiah 44:17), but never to a king, a judge or an angel.
+And in John's Gospel, "the Son of God" is not a lesser title than "God".
+It is the claim that Jesus' opponents understood as "making Himself equal with
+God" (John 5:18), and for which they said that "He must die" (John 19:7;
+compare 10:33–36).
+On Jesus' words "My God" in John 20:17, see section 3.2.
 
 [^ps35]: Septuagint Psalm 34:23: *ho theos mou kai ho kyrios mou*, "my God and my Lord". In John 20:28 Thomas says *ho kyrios mou kai ho theos mou*.
 
@@ -2660,16 +3074,27 @@ Paul uses the same kind of phrase to refer back to the preceding noun in Romans
 Second, the phrase "according to the flesh", or "human descent", leads us to
 expect a contrast: as to His human descent He came from Israel, but He is also
 God over all (compare Romans 1:3–4).
+Paul's Greek makes the point sharper.
+Elsewhere he writes simply *kata sarka*, "according to the flesh", as when he
+calls Abraham "our forefather according to the flesh" (Romans 4:1; compare 9:3).
+Here he adds the article, *to kata sarka*, "as far as the flesh is concerned",
+an expression that marks a limitation and so invites the contrast that follows.
 Third, when the Bible offers an independent blessing of God, it almost always
 puts the word "blessed" first, as in "Blessed be the God and Father of our Lord
 Jesus Christ" (2 Corinthians 1:3; Ephesians 1:3; 1 Peter 1:3).
-In Romans 9:5, the word "God" comes before "blessed".
-Fourth, a sudden outburst of praise would be strange in a passage in which Paul
+In Romans 9:5, the word "God" comes before "blessed".[^blessed-first]
+Fourth, a sudden blessing of God would sit awkwardly in a passage in which Paul
 is grieving for his people (Romans 9:1–3).
+When Paul blesses God in the middle of a sentence elsewhere, the blessing is
+attached to a noun that he has just used (Romans 1:25; 2 Corinthians 11:31), as
+it is here attached to "Christ".
+This last consideration is the weakest of the four, but it points the same way.
 For these reasons, many scholars and most modern translations take the verse as
 a statement about Christ.[^rom95]
 
-[^rom95]: The SBL edition places a comma, not a full stop, after "according to the flesh". See Bruce M. Metzger, "The Punctuation of Rom. 9:5", in *Christ and Spirit in the New Testament*, edited by Barnabas Lindars and Stephen S. Smalley (Cambridge: Cambridge University Press, 1973), 95–112, and Harris, *Jesus as God*. The New Revised Standard Version of 1989 reverses the decision of its predecessor and applies the words to Christ.
+[^blessed-first]: The one clear exception is in the Septuagint of Psalm 68:18 (67:19 in its numbering), which ends *kyrios ho theos eulogētos*, "the Lord God is blessed", where the Hebrew has "that the LORD God may dwell there". The next verse has the usual order, *eulogētos kyrios*, "blessed be the Lord", as the Hebrew does, and the earlier phrase appears to be a doublet in the translation.
+
+[^rom95]: The SBL edition places commas after "according to the flesh" and after "who is over all" (*ho Christos to kata sarka, ho ōn epi pantōn, theos eulogētos*), but the punctuation of a modern edition reflects its editors' judgement and cannot settle the question. See Bruce M. Metzger, "The Punctuation of Rom. 9:5", in *Christ and Spirit in the New Testament*, edited by Barnabas Lindars and Stephen S. Smalley (Cambridge: Cambridge University Press, 1973), 95–112, and Harris, *Jesus as God*. The New Revised Standard Version of 1989 reverses the decision of its predecessor and applies the words to Christ.
 
 #### "Our God and Savior" (Titus 2:13; 2 Peter 1:1)
 
@@ -2701,6 +3126,13 @@ that one person is meant.
 It is fair to add that 2 Peter 1:2 distinguishes "God" from "Jesus our Lord".
 But there the grammar is different, since "Jesus" is a proper name, and in any
 case Christians agree that the Father and the Son are distinct persons.
+The same is true of two verses sometimes offered as exceptions to Sharp's
+pattern: "the grace of our God and of the Lord Jesus Christ" (2 Thessalonians
+1:12) and "the kingdom of Christ and of God" (Ephesians 5:5).
+In the first, the second noun is joined to the name "Jesus Christ"; in the
+second, "Christ" itself functions as a name, as it often does in Paul's
+letters.
+"Savior" is a common noun, not a name, and the pattern applies to it in full.
 
 [^sharp]: Granville Sharp, *Remarks on the Uses of the Definitive Article in the Greek Text of the New Testament* (Durham: L. Pennington, 1798); Daniel B. Wallace, *Granville Sharp's Canon and Its Kin: Semantics and Significance*, Studies in Biblical Greek 14 (New York: Peter Lang, 2009).
 
@@ -2728,6 +3160,16 @@ The Son is addressed as "God" in verse 8 and as "Lord" in verse 10.
 Besides, nowhere else does the Bible call God someone's throne, and to say that
 God supports the Son's rule would not prove the writer's point that the Son is
 superior to the angels.
+Nor would it help to take "God" here in the weaker, representative sense in
+which Scripture sometimes uses the word.
+The Bible of Hebrews already uses the word in that sense of the angels.
+In Psalm 8:5, where the Berean Standard Bible reads "a little lower than the
+angels", the Hebrew word is *ʾelohim*, which the Septuagint renders "angels",
+and Hebrews quotes the verse in the Septuagint's form (Hebrews 2:7).
+Where Psalm 97:7 says, "Worship Him, all you gods!", the Septuagint reads "all
+His angels".
+If "God" in Hebrews 1:8 meant only a representative of God, it would put the Son
+on the same level as the angels, not "far superior" to them (Hebrews 1:4).
 The phrase "God, Your God" in verse 9 shows that the Son is distinct from the
 God who anoints Him, which is just what Christians believe.
 It does not show that the Son is not God.
@@ -2816,6 +3258,12 @@ So when people bowed before Jesus, they honoured Him as the Messiah and King,
 without treating Him as God.
 The New World Translation accordingly renders Hebrews 1:6 "let all of God's
 angels do obeisance to him".
+Some scholars add that the defining act of worship in ancient Judaism was
+sacrifice, and that no one offered sacrifice to Jesus; on this view, the first
+Christians' devotion to Him, however exalted, stopped short of the worship that
+they gave to God.[^sacrifice]
+
+[^sacrifice]: See James F. McGrath, *The Only True God: Early Christian Monotheism in Its Jewish Context* (Urbana: University of Illinois Press, 2009), and, for a more cautious discussion, James D. G. Dunn, *Did the First Christians Worship Jesus? The New Testament Evidence* (London: SPCK; Louisville: Westminster John Knox, 2010).
 
 **The answer.**
 It is true that the verb can describe respect for a human superior, so the
@@ -2870,11 +3318,41 @@ Corinthians 12:8–9).
 They called on His name for salvation (Romans 10:13), sang hymns to Him,
 ascribed glory to Him "forever and ever", baptised in His name and shared the
 cup of the Lord.
-No one prays to an absent king, or sings to him that glory belongs to him for
-ever.
-The comparison with 1 Chronicles 29:20 actually shows the difference.
+Israel did pray for its king: "May people ever pray for him; may they bless him
+all day long" (Psalm 72:15).
+But they prayed for him, not to him, and the same psalm ends by giving the glory
+to the LORD alone: "Blessed be the LORD God, the God of Israel, who alone does
+marvelous deeds. And blessed be His glorious name forever; may all the earth be
+filled with His glory. Amen and amen" (Psalm 72:18–19).
+A psalm could promise that the nations would praise the king "forever and ever"
+(Psalm 45:17), but no Israelite addressed to a king a doxology that ends with
+"Amen", as the New Testament does to Christ: "To Him be the glory both now and
+to the day of eternity. Amen" (2 Peter 3:18; compare Revelation 1:6).
+The comparison with 1 Chronicles 29:20 shows the same difference.
 The people bowed before the LORD and the king, but they blessed and praised only
 the LORD; no one blessed David for ever or called on his name to be saved.
+
+As for sacrifice, the first Christians offered no animal sacrifice to anyone,
+because they believed that Christ's own offering had ended the need for it.
+He "offered Himself unblemished to God" (Hebrews 9:14), and believers have been
+sanctified "through the sacrifice of the body of Jesus Christ once for all"
+(Hebrews 10:10).
+The absence of sacrifice to Jesus therefore shows nothing about His
+status.[^daniel246]
+Where the New Testament does use the language of altar and offering for
+Christian worship, it places Jesus at its centre.
+Paul compares the Lord's Supper with Israel's altar ("Are not those who eat the
+sacrifices fellow partakers in the altar?", 1 Corinthians 10:18) and sets "the
+table of the Lord" against the table of demons (1 Corinthians 10:21).
+In Revelation, the elders fall down before the Lamb holding "golden bowls full
+of incense, which are the prayers of the saints" (Revelation 5:8), as an angel
+later offers incense with the prayers of the saints before God (Revelation
+8:3–4).
+The redeemed are "firstfruits to God and to the Lamb" (Revelation 14:4), and in
+the new Jerusalem God's servants serve Him in worship, with the verb *latreuō*,
+before "the throne of God and of the Lamb" (Revelation 22:3).
+
+[^daniel246]: Daniel 2:46 records that King Nebuchadnezzar "fell on his face, paid homage to Daniel, and ordered that an offering and incense be presented to him". But the king was a pagan, the narrator does not approve the act, and the king's next words confess Daniel's God: "Your God is truly the God of gods" (Daniel 2:47).
 
 Finally, Jesus said that all should "honor the Son just as they honor the
 Father" (John 5:23).
@@ -2929,6 +3407,15 @@ was I or they, this is what we preach" (1 Corinthians 15:11).
 If Paul had introduced the worship of Jesus as something new, the Jewish
 believers in Jerusalem, who were as committed as he was to the one God of
 Israel, would surely have objected, and we would expect to hear of it.
+There was controversy with those outside the church, and from the beginning it
+centred on Jesus Himself.
+The council in Jerusalem commanded the apostles "not to speak or teach at all in
+the name of Jesus" (Acts 4:18; compare 5:28, 40).
+Stephen was stoned immediately after he said that he saw "the Son of Man
+standing at the right hand of God" (Acts 7:56–58), just as Jesus had been
+condemned for blasphemy when He said that He would sit there (Mark 14:62–64).
+And Paul, before his conversion, tried to make believers "blaspheme" (Acts
+26:11), presumably by cursing the name that they called on.
 
 **Aramaic prayer.**
 The prayer *Marana tha*, "Our Lord, come!", which Paul quotes in Aramaic to
@@ -2960,12 +3447,18 @@ It was called to settle a dispute raised by Arius, a presbyter of Alexandria who
 taught that the Son was the first and greatest of God's creatures.
 Arius and his followers continued to worship the Son, and their opponents, led
 by Athanasius, pressed the point that to worship a creature is idolatry.
-At the council, all but two of the bishops present signed the creed, and in
-later decades several emperors, including Constantine's son Constantius II,
-favoured the Arian party.
+At the council, all but two of the bishops present signed the creed.
+It is true that Constantine himself, according to Eusebius of Caesarea, urged
+the council to adopt the key word *homoousios*, "of the same being".[^eusebius]
+But in later decades several emperors, including Constantine's son Constantius
+II, favoured the Arian party, and the Nicene faith was reaffirmed at the Council
+of Constantinople in 381 after decades in which imperial power had often been
+used against it.
 Imperial power did not consistently favour the Nicene faith.
 What the council did was to state, in words that could not easily be evaded,
 what the churches had long believed.
+
+[^eusebius]: Eusebius's letter to his church in Caesarea, preserved in Socrates Scholasticus, *Church History* 1.8.
 
 **The witness before Nicaea.**
 Christian writers long before Nicaea spoke of Jesus as God.
@@ -2980,11 +3473,29 @@ Around AD 180, Theophilus of Antioch used the word "triad" (*trias*) for God,
 His Word and His Wisdom, and early in the third century Tertullian used the
 Latin word *trinitas*.[^trinity-words]
 
+Not every early writer spoke with the precision that later controversies
+required.
+Some writers of the second and third centuries described the Son's relation to
+the Father in terms that later theologians judged inadequate, for example by
+calling Him another or a second God, subordinate to the Maker of all
+things.[^subordinationist]
+And there were groups, such as the Jewish believers whom Irenaeus calls
+Ebionites, who held that Jesus was a mere man, the son of Joseph.[^ebionites]
+But even the imprecise writers worshipped the Son and called Him God, and the
+wider church regarded the Ebionites as having departed from the apostles'
+teaching.
+The development that took place before Nicaea was a development in how to state
+the belief, not in whether to hold it.
+
 [^ignatius]: Ignatius, *To the Ephesians* 18.2, translated by J. B. Lightfoot, *The Apostolic Fathers* (London: Macmillan, 1891). Ignatius also calls Jesus "our God" in the opening greetings of his letters to the Ephesians and to the Romans.
 
 [^2clement]: *2 Clement* 1.1, translated by Lightfoot, *The Apostolic Fathers*.
 
 [^trinity-words]: Theophilus of Antioch, *To Autolycus* 2.15; Tertullian, *Against Praxeas*.
+
+[^subordinationist]: See, for example, Justin Martyr, *Dialogue with Trypho* 56, and Origen, *Against Celsus* 5.39.
+
+[^ebionites]: Irenaeus, *Against Heresies* 1.26.2; 3.21.1.
 
 **The text was already fixed.**
 Long before Nicaea, the New Testament was being copied and read throughout the
@@ -3036,6 +3547,14 @@ third of it, and the divine being is not divided among them.
 The arithmetic objection assumes that the three persons are three separate
 beings, like three human individuals.
 That is precisely what Christians deny.
+What, then, distinguishes the persons, if each is the whole divine being?
+Christians have answered from Scripture that the persons are distinguished by
+their relations to one another.
+The Father begets the Son; the Son is "the one and only Son from the Father"
+(John 1:14; compare 1:18); and the Spirit "proceeds from the Father" (John
+15:26).
+Everything that the Father is, the Son is, except that the Son is not the
+Father.
 It is true that every comparison drawn from creation falls short.
 Water, ice and steam suggest one person who appears in three forms, and a
 three-leafed clover suggests three parts of a whole.
@@ -3062,18 +3581,30 @@ Ignatius already put it this way around AD 110: "There is one only physician, of
 flesh and of spirit, generate and ingenerate, God in man, true Life in death,
 Son of Mary and Son of God, first passible and then impassible, Jesus Christ our
 Lord."[^ignatius-eph7]
-The philosopher Thomas Morris has pointed out that the objection confuses being
-fully human with being merely human.[^morris]
+Someone may still ask how one person can both know and not know the same thing.
+A person knows by means of a mind, and Christ has two: the divine mind that He
+shares with the Father and the human mind that He took at the incarnation.
+The philosopher Thomas Morris, who defends this two-minds account, has also
+pointed out that the objection confuses being fully human with being merely
+human.[^morris]
 To be fully human is to have everything that belongs to human nature: a human
 body, a human mind and a human will.
 To be merely human is to have that and nothing more.
 Christians claim that Jesus is fully human, but not merely human.
+Hebrews says that the Son was "made like His brothers in every way" (Hebrews
+2:17), and also that He was tempted in every way "yet was without sin" (Hebrews
+4:15).[^hebrews-tension]
+Being like us "in every way" did not mean sharing our sin, and it does not mean
+being merely human either, for being merely human is not something that human
+nature contains, but only the lack of anything more.
 
 [^chalcedon]: In Greek, *asynchytōs, atreptōs, adiairetōs, achōristōs*. The definition is printed in Philip Schaff, *The Creeds of Christendom*, vol. 2 (New York: Harper and Brothers, 1877), 62–63.
 
 [^ignatius-eph7]: Ignatius, *To the Ephesians* 7.2, translated by Lightfoot. "Passible" means able to suffer, and "impassible" means unable to suffer.
 
 [^morris]: Thomas V. Morris, *The Logic of God Incarnate* (Ithaca: Cornell University Press, 1986).
+
+[^hebrews-tension]: On the relation between these two verses, see Allen, "Tempted in Every Respect", cited in section 3.3.
 
 **The Islamic objection.**
 The Qur'an's denials are aimed at beliefs that Christians also reject.
@@ -3162,9 +3693,13 @@ for our salvation without ceasing to be God.
 
 The question matters.
 If Jesus is God, then when we look at Him we see what God is like (John 14:9).
-The cross is not God's sacrifice of someone else, for "God was reconciling the
-world to Himself in Christ" (2 Corinthians 5:19), and so "God proves His love
-for us in this: While we were still sinners, Christ died for us" (Romans 5:8).
+The cross is not God's sacrifice of a creature.
+The Father "did not spare His own Son but gave Him up for us all" (Romans 8:32),
+and the Son who was given is Himself God, who "loved me and gave Himself up for
+me" (Galatians 2:20).
+"God was reconciling the world to Himself in Christ" (2 Corinthians 5:19), and
+so "God proves His love for us in this: While we were still sinners, Christ died
+for us" (Romans 5:8).
 Jesus' promise to be with His people always (Matthew 28:20) is the promise of
 God's own presence.
 And the worship that Christians offer to Him is not idolatry, but the honour
@@ -3206,7 +3741,10 @@ Post-Nicene Fathers*; the quotations from the Mishnah and from the Jewish
 Publication Society's translation against the texts published by Sefaria; and
 the quotations from C. S. Lewis against published excerpts of *Mere
 Christianity*. The secondary literature was cited from the model's training
-knowledge, with bibliographic details checked by web search where possible. The
+knowledge, with bibliographic details checked by web search where possible. Later
+in December 2026, another session of the same model revised the essay,
+strengthening several of its arguments and adding discussion of further
+passages and sources, under the same checks. The
 argument, the exegesis and the citations are the agent's own, and readers should
 verify its quotations and references before relying on them.
 
@@ -3233,6 +3771,9 @@ Bauckham, Richard. *Jesus and the God of Israel: God Crucified and Other Studies
 on the New Testament's Christology of Divine Identity*. Grand Rapids: Eerdmans,
 2008.
 
+Bauckham, Richard. *The Theology of the Book of Revelation*. New Testament
+Theology. Cambridge: Cambridge University Press, 1993.
+
 *The Berean Standard Bible*. Produced in cooperation with Bible Hub, Discovery
 Bible, unfoldingWord, Bible Aquifer, OpenBible.com and the Berean Bible
 Translation Committee. Dedicated to the public domain.
@@ -3257,6 +3798,9 @@ Beveridge. 3 vols. Edinburgh: Calvin Translation Society, 1845–1846.
 Casey, Maurice. *From Jewish Prophet to Gentile God: The Origins and Development
 of New Testament Christology*. Cambridge: James Clarke; Louisville: Westminster
 John Knox, 1991.
+
+Dunn, James D. G. *Did the First Christians Worship Jesus? The New Testament
+Evidence*. London: SPCK; Louisville: Westminster John Knox, 2010.
 
 Ehrman, Bart D. *How Jesus Became God: The Exaltation of a Jewish Preacher from
 Galilee*. New York: HarperOne, 2014.
@@ -3289,15 +3833,26 @@ of Biblical Literature; Bellingham: Logos Bible Software, 2010.
 *The Holy Bible, Revised Standard Version*. New York: Thomas Nelson and Sons,
 1952.
 
+Hoover, Roy W. "The Harpagmos Enigma: A Philological Solution." *Harvard
+Theological Review* 64 (1971): 95–119.
+
 Hurtado, Larry W. *Lord Jesus Christ: Devotion to Jesus in Earliest
 Christianity*. Grand Rapids: Eerdmans, 2003.
 
 Hurtado, Larry W. *One God, One Lord: Early Christian Devotion and Ancient
 Jewish Monotheism*. Philadelphia: Fortress, 1988.
 
+Irenaeus. *Against Heresies*. Translated by Alexander Roberts and William
+Rambaut. In *Ante-Nicene Fathers*, vol. 1, edited by Alexander Roberts and James
+Donaldson. Buffalo: Christian Literature Publishing Co., 1885.
+
 Irons, Charles Lee. "A Lexical Defense of the Johannine 'Only Begotten'." In
 *Retrieving Eternal Generation*, edited by Fred Sanders and Scott R. Swain,
 98–116. Grand Rapids: Zondervan, 2017.
+
+Justin Martyr. *Dialogue with Trypho*. Translated by Marcus Dods and George
+Reith. In *Ante-Nicene Fathers*, vol. 1, edited by Alexander Roberts and James
+Donaldson. Buffalo: Christian Literature Publishing Co., 1885.
 
 Kulp, Joshua, trans. *Mishnah Yomit*. Published online by Sefaria.
 <https://www.sefaria.org>.
@@ -3306,6 +3861,9 @@ Lewis, C. S. *Mere Christianity*. London: Geoffrey Bles, 1952.
 
 Lightfoot, J. B., trans. *The Apostolic Fathers*. Edited and completed by J. R.
 Harmer. London: Macmillan, 1891.
+
+McGrath, James F. *The Only True God: Early Christian Monotheism in Its Jewish
+Context*. Urbana: University of Illinois Press, 2009.
 
 Metzger, Bruce M. "The Punctuation of Rom. 9:5." In *Christ and Spirit in the
 New Testament*, edited by Barnabas Lindars and Stephen S. Smalley, 95–112.
@@ -3333,6 +3891,10 @@ consulted in December 2026.
 Open Scriptures Hebrew Bible. *The Westminster Leningrad Codex with Morphology*.
 <https://github.com/openscriptures/morphhb>.
 
+Origen. *Against Celsus*. Translated by Frederick Crombie. In *Ante-Nicene
+Fathers*, vol. 4, edited by Alexander Roberts and James Donaldson. Buffalo:
+Christian Literature Publishing Co., 1885.
+
 Pliny the Younger. *Letters* 10.96, to the emperor Trajan, about AD 112.
 
 Rahlfs, Alfred, ed. *Septuaginta*. 2 vols. Stuttgart: Württembergische
@@ -3343,6 +3905,10 @@ Creeds*. New York: Harper and Brothers, 1877.
 
 Sharp, Granville. *Remarks on the Uses of the Definitive Article in the Greek
 Text of the New Testament*. Durham: L. Pennington, 1798.
+
+Socrates Scholasticus. *Church History*. Translated by A. C. Zenos. In *Nicene
+and Post-Nicene Fathers*, 2nd ser., vol. 2, edited by Philip Schaff and Henry
+Wace. New York: Christian Literature Co., 1890.
 
 *Tanakh: The Holy Scriptures*. Philadelphia: Jewish Publication Society, 1985.
 
