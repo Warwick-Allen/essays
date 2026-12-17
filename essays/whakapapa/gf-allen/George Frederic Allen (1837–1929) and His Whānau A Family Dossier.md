@@ -326,44 +326,44 @@ grandchildren and several great-grandchildren.
 ```mermaid
 flowchart TD
     %% Generation 1: the parents of George and of Carrie
-    GA["George Allen<br/>architect, London<br/>d. 1848"]
-    MD["Maria Day<br/>1806–1862"]
-    GLH["Rev. George Loudon Hanson<br/>vicar of Great Burstead, Essex"]
-    FJS["Frances Jane Surridge"]
-    GA --- MA(["m."])
-    MD --- MA
-    GLH --- MH(["m."])
-    FJS --- MH
+    GeoA["George Allen<br/>architect, London<br/>d. 1848"]
+    MarD["Maria Day<br/>1806–1862"]
+    GeLH["Rev. George Loudon Hanson<br/>vicar of Great Burstead, Essex"]
+    FrJS["Frances Jane Surridge"]
+    GeoA --- mGeoAMarD(["m."])
+    MarD --- mGeoAMarD
+    GeLH --- mGeLHFrJS(["m."])
+    FrJS --- mGeLHFrJS
 
     %% Generation 2: George and his two wives
-    MA --> GFA["George Frederic Allen<br/>1837–1929<br/>architect and surveyor"]
-    MH --> CFH["Caroline Frances Hanson<br/>‘Carrie’<br/>1840–1903"]
-    SAE["Sarah Alice Edmeades<br/>‘Nellie’<br/>c. 1844–1931<br/>widow of Nickless and Thomas"]
-    GFA --- M1(["m. 1863"])
-    CFH --- M1
-    GFA -.- M2(["m. 1907"])
-    SAE -.- M2
+    mGeoAMarD --> GeFA["George Frederic Allen<br/>1837–1929<br/>architect and surveyor"]
+    mGeLHFrJS --> CaFH["Caroline Frances Hanson<br/>‘Carrie’<br/>1840–1903"]
+    SaAE["Sarah Alice Edmeades<br/>‘Nellie’<br/>c. 1844–1931<br/>widow of Nickless and Thomas"]
+    GeFA --- mGeFACaFH(["m. 1863"])
+    CaFH --- mGeFACaFH
+    GeFA -.- mGeFASaAE(["m. 1907"])
+    SaAE -.- mGeFASaAE
 
     %% Generation 3: the seven children of George and Carrie, in birth order
-    M1 --> C1["Frederick Hanson ‘Fred’<br/>1864–1946<br/>m. 1894 Ethel Elizabeth Barns"]
-    M1 --> C2["Charles Ernest Hanson ‘Charlie’<br/>1866–1953<br/>m. 1901 Julia Caldwell"]
-    M1 --> C3["Barnard John Hanson<br/>1868–1868"]
-    M1 --> C4["Arnold Hanson<br/>1869–1875"]
-    M1 --> C5["Francis Dillon Hanson ‘Frank’<br/>c. 1872–1941<br/>m. 1913 Louisa Mary Dykes"]
-    M1 --> C6["Maude Olive Hanson<br/>1875–1968<br/>m. 1899 Oliver Taylor"]
-    M1 --> C7["Ralph Hanson<br/>1879–1958<br/>m. 1904 Mary Jones, div. 1917<br/>m. 1920 Ida Constance Holland"]
+    mGeFACaFH --> FrHA["Frederick Hanson ‘Fred’<br/>1864–1946<br/>m. 1894 Ethel Elizabeth Barns"]
+    mGeFACaFH --> CEHA["Charles Ernest Hanson ‘Charlie’<br/>1866–1953<br/>m. 1901 Julia Caldwell"]
+    mGeFACaFH --> BJHA["Barnard John Hanson<br/>1868–1868"]
+    mGeFACaFH --> ArHA["Arnold Hanson<br/>1869–1875"]
+    mGeFACaFH --> C5["Francis Dillon Hanson ‘Frank’<br/>c. 1872–1941<br/>m. 1913 Louisa Mary Dykes"]
+    mGeFACaFH --> C6["Maude Olive Hanson<br/>1875–1968<br/>m. 1899 Oliver Taylor"]
+    mGeFACaFH --> C7["Ralph Hanson<br/>1879–1958<br/>m. 1904 Mary Jones, div. 1917<br/>m. 1920 Ida Constance Holland"]
 
-    classDef allen fill:#e8f0fa,stroke:#2f5d8a,color:#10263d
-    classDef hanson fill:#f6ecdf,stroke:#8a5a2f,color:#3d2610
-    classDef spouse fill:#eef3ea,stroke:#4f7a3a,color:#1c2e13
-    classDef infant fill:#f4f4f4,stroke:#8a8a8a,color:#444,stroke-dasharray: 4 3
+    classDef allen    fill:#e8f0fa,stroke:#2f5d8a,color:#10263d
+    classDef hanson   fill:#f6ecdf,stroke:#8a5a2f,color:#3d2610
+    classDef spouse   fill:#eef3ea,stroke:#4f7a3a,color:#1c2e13
+    classDef infant   fill:#f4f4f4,stroke:#8a8a8a,color:#444,stroke-dasharray: 4 3
     classDef marriage fill:#ffffff,stroke:#666,color:#333
-    class GA,GFA,C1,C2,C5,C6,C7 allen
-    style GFA stroke-width:3px
-    class GLH,CFH hanson
-    class MD,FJS,SAE spouse
-    class C3,C4 infant
-    class MA,MH,M1,M2 marriage
+    class GeoA,GeFA,FrHA,CEHA,C5,C6,C7            allen
+    style GeFA                                    stroke-width:3px
+    class GeLH,CaFH                               hanson
+    class MarD,FrJS,SaAE                          spouse
+    class BJHA,ArHA                               infant
+    class mGeoAMarD,mGeLHFrJS,mGeFACaFH,mGeFASaAE marriage
 ```
 
 The tree reads from the grandparents at the top, to George and his two wives in
