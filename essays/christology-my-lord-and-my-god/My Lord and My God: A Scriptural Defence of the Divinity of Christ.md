@@ -1664,7 +1664,7 @@ When the women met the risen Jesus, "They came to Him, grasped His feet, and
 worshiped Him" (Matthew 28:9), and when the eleven disciples saw Him in Galilee,
 "they worshiped Him" (Matthew 28:17).
 A man whom Jesus had healed of blindness said, "'Lord, I believe,' ... And he
-worshiped Jesus" (John 9:38).[^luke2452]
+worshiped Jesus" (John 9:38).[^john938]
 The Greek verb used in these passages, *proskyneō*, can also describe the
 respect that people showed to a king or to a master by bowing before him (for
 example, Matthew 18:26).
@@ -1674,7 +1674,7 @@ But Matthew, who uses this verb most often of Jesus, is also the evangelist who
 records Jesus' own ruling that worship belongs to God alone (Matthew 4:9–10).
 Unlike Peter and the angel, Jesus never refused it.
 
-[^luke2452]: Luke 24:52 also says that the disciples worshipped Jesus after His ascension. The words "they worshiped Him" are missing from a few ancient manuscripts, however, and the SBL edition prints them in brackets, so this essay does not rely on that verse.
+[^john938]: The words of John 9:38 and the first words of 9:39 ("Then Jesus declared") are missing from a few early witnesses, notably the papyrus P75 (about AD 200), Codex Sinaiticus as its first scribe wrote it (fourth century) and Codex Washingtonianus (about AD 400). Some scholars think that they entered the text from the baptismal liturgy of the early church; see Calvin L. Porter, "John ix. 38, 39a: A Liturgical Addition to the Text", *New Testament Studies* 13 (1967): 387–94, and Metzger, *Textual Commentary*, on John 9:38–39. The SBL edition prints them without brackets, and almost all other manuscripts contain them, so the essay quotes the verse; but the argument does not depend on it, because the passages from Matthew are enough. Luke 24:52 also says that the disciples worshipped Jesus after His ascension. The words "they worshiped Him" are missing from a few ancient manuscripts, however, and the SBL edition prints them in brackets, so this essay does not rely on that verse either.
 
 #### Worship in heaven
 
@@ -3904,6 +3904,9 @@ Fathers*, vol. 4, edited by Alexander Roberts and James Donaldson. Buffalo:
 Christian Literature Publishing Co., 1885.
 
 Pliny the Younger. *Letters* 10.96, to the emperor Trajan, about AD 112.
+
+Porter, Calvin L. "John ix. 38, 39a: A Liturgical Addition to the Text."
+*New Testament Studies* 13 (1967): 387–94.
 
 Rahlfs, Alfred, ed. *Septuaginta*. 2 vols. Stuttgart: Württembergische
 Bibelanstalt, 1935.
