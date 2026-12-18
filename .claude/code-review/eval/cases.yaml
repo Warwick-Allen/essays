@@ -1,0 +1,126 @@
+cases:
+  - name: pr-3
+    base: fb0089beed80cbdbd9052ba580b9eeeede4551d4
+    head: 79929c6f4f3f3cba5e4028d10ed48e92c2fd41c6
+    expected_findings:
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 984
+        severity: important
+        summary: "The stated range for Paul's letters, about AD 48 to AD 62, contradicts the essay itself: it treats the letters to Timothy and Titus as Paul's, which are traditionally dated after AD 62, and it calls 1 Thessalonians, written about AD 50, probably his earliest surviving letter."
+        failure_scenario: "A reader sets \"AD 48 and AD 62\" beside the later claim that 1 Thessalonians, written about AD 50, is Paul's earliest surviving letter, and concludes that the essay's dates contradict each other."
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 291
+        severity: important
+        summary: "The argument that the only one greater than the temple is God rests on the BSB's \"One greater than the temple\"; the Greek of Matthew 12:6 is neuter (\"something greater\"), and the essay does not defend its reading."
+        failure_scenario: "An objector points out that Matthew 12:6 says \"something greater\" in Greek, and the inference that only God is greater than the temple loses its basis."
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 1483
+        severity: important
+        summary: "The claim that the New World Translation renders theos as \"God\" in each listed verse is false for John 1:18, where it reads \"the only-begotten god\", a rendering that the essay itself quotes."
+        failure_scenario: "A Jehovah's Witness opens the New World Translation at John 1:18, finds \"the only-begotten god\", and dismisses the argument."
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 1496
+        severity: important
+        summary: "The claim that John knows only the one true God and the false gods of the nations is contradicted by John 10:34-35, which calls human judges \"gods\" and which the essay discusses in section 3.4."
+        failure_scenario: "An objector cites John 10:34-35, already discussed in the essay, as a third use of theos in John's own Gospel."
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 1760
+        severity: important
+        summary: "The claim that \"Son\" in the Bible does not mean biological offspring, but one who shares the Father's nature, overstates the case and conflicts with section 2.3, where angels, Israel and peacemakers are called sons of God without sharing His nature."
+        failure_scenario: "A reader points to Exodus 4:22, which the essay cites, where Israel is God's son, and asks whether Israel therefore shares the Father's nature."
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 202
+        severity: important
+        summary: "The reply that the child \"will be called\" by these names restates what the sentence-name reading of Isaiah 9:6 already accepts, so it does not answer the objection."
+        failure_scenario: A Jewish reader agrees that the child is called by the name and notes that the reply has not touched the claim that the name describes God.
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 1310
+        severity: important
+        summary: "The claim that no Jew or Christian believes that wisdom was created is false: Sirach 1:4 and 24:9 and the Septuagint of Proverbs 8:22 say plainly that wisdom was created."
+        failure_scenario: "An objector quotes Sirach 24:9, \"He created me\", as a Jewish text that speaks of created wisdom."
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 818
+        severity: important
+        summary: "\"The angels do not sit with God\" is contradicted by Daniel 7:9-10, which the essay cites, where thrones are set in place and the court sits."
+        failure_scenario: "A reader reads Daniel 7:9, beside the verse the essay quotes, and finds the heavenly court seated on thrones."
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 858
+        severity: important
+        summary: "\"They are never worshipped\" is contradicted by Revelation 3:9, where opponents bow down at believers' feet; section 3.9 cites that verse but never answers it."
+        failure_scenario: "An objector cites Revelation 3:9 as proskynesis offered to believers, and the essay gives no reply."
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 656
+        severity: important
+        summary: "In Luke 2:10-11 a single angel announces the Saviour, not \"the angels\"; the heavenly host appears only in verse 13."
+        failure_scenario: "A reader turns to Luke 2:10 and reads \"But the angel said to them\"."
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 462
+        severity: important
+        summary: "The first letter of John does not end with 5:20, because verse 21 follows it."
+        failure_scenario: "A reader finds \"Little children, keep yourselves from idols\" after 1 John 5:20."
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 432
+        severity: important
+        summary: "John's Gospel does not end at 20:28, here and at line 1038; it runs to the end of chapter 21."
+        failure_scenario: A reader notes that John 20:28 is followed by the statement of purpose and a whole further chapter.
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 1594
+        severity: important
+        summary: "The Johannine Comma did not first enter printed Greek New Testaments with Erasmus's third edition of 1522; the Complutensian Polyglot had already printed it in Greek."
+        failure_scenario: "A reader who knows the Complutensian Polyglot corrects the printing history and starts to doubt the essay's other textual claims."
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 1671
+        severity: important
+        summary: "The cross-reference sends readers to section 2.3 for Mark 1:2-3, which is discussed in section 2.5."
+        failure_scenario: A reader follows the cross-reference to section 2.3 and finds nothing on Mark 1:2-3.
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 902
+        severity: important
+        summary: "The footnote on Deuteronomy 32:43 implies that the Septuagint and 4QDeutq give the line as Hebrews 1:6 quotes it, but they read \"sons of God\" and \"gods\"; Hebrews matches neither word for word."
+        failure_scenario: "A reader compares Rahlfs's Deuteronomy 32:43 with Hebrews 1:6 and finds \"sons of God\" where the footnote implies \"angels of God\"."
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 1570
+        severity: important
+        summary: "Psalm 102 does not itself call the Son the Creator; it addresses the LORD, and it is the writer of Hebrews who applies it to the Son."
+        failure_scenario: An objector reads Psalm 102 and finds no mention of a son.
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 53
+        severity: important
+        summary: "The giving of all judgement to the Son is cited as John 5:23, here and at line 953, but it is in John 5:22; only the purpose clause is in 5:23."
+        failure_scenario: A reader looks up John 5:23 and finds no statement that the Father gives judgement to the Son.
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 981
+        severity: important
+        summary: "Jude is counted as a witness in Part One, here and at line 125, but Part One's only evidence from Jude is Jude 5, on which the essay says nothing depends, and Jude 25, a doxology offered through Christ."
+        failure_scenario: "A reader looks for Part One's evidence from Jude and finds only a verse that the essay disclaims."
+    source: "issues 12-25 and 27-30; fixed in PRs 44, 50, 51, 53, 54, 57, 59, 62, 63, 65, 66, 67, 68, 69, 70, 72, 73, 74"
+  - name: sha-8d2cb22
+    base: ba5c53fa530f43f41e300e9c9ca0e752610f1c54
+    head: 8d2cb22275c0a7789c0e5993572b9fe09a4aa9d9
+    expected_findings:
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 1560
+        severity: important
+        summary: "The reflow wraps the rows of Tables 2 and 3 across several source lines; a Markdown table row must stay on one line, so kramdown renders both tables as paragraphs of raw pipe-delimited text."
+        failure_scenario: "The published page shows Table 2 as a paragraph beginning \"| Jesus claimed by His words and deeds\", with the pipes visible."
+    source: "issue 10, fixed in PR 71"
+  - name: sha-db0df8e
+    base: 8d2cb22275c0a7789c0e5993572b9fe09a4aa9d9
+    head: db0df8ea0d1a892de2d4b74287d78439f07c1f99
+    expected_findings:
+      - file: "Christology/My Lord and My God: A Scriptural Defence of the Divinity of Christ.md"
+        line: 78
+        severity: important
+        summary: "The commit removes the brief's sentences about plain English and clever rhetoric, but the authorship note at line 3117 still says that the commission quoted in section 1.1 prefers plain English to clever rhetoric."
+        failure_scenario: A reader compares the authorship note with the brief in section 1.1 and finds no mention of plain English or rhetoric.
+    source: "issue 11, fixed in PR 46"
+  - name: pr-2
+    base: 9b247187e6409413ffc24e905db91b4b77fa3762
+    head: dc978999652fa33a0e2c83e86eabfe6f68f28335
+    expected_findings: []
+    source: control for pr-3
+  - name: sha-f129840
+    base: dc978999652fa33a0e2c83e86eabfe6f68f28335
+    head: f129840468a6e9ac51de6c250c50cb7f8eca5417
+    expected_findings: []
+    source: control for sha-db0df8e
