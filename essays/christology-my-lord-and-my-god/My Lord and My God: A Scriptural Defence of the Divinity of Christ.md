@@ -71,11 +71,10 @@ but Me" (Isaiah 43:11), and on whether, when we look at Jesus, we really see God
 
 This essay was commissioned with the following brief:
 
-> Please create a new essay that is a defence of the divinity of Christ.
+> Create an essay defending the divinity of Christ.
 > The defence should be solidly grounded in Scripture.
 > The essay should contain two main sections: first a positive case for
-> Christ's divinity, then rebuttals to the strongest cases against His
-> divinity.
+> Christ's divinity, then rebuttals to the strongest objections.
 
 ### 1.2 What the claim means, and what it does not mean
 
