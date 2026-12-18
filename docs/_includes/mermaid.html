@@ -5,10 +5,16 @@
     const { default: mermaid } = await import('https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs');
     // SVG text labels, because the site's blanket div and p rules would restyle HTML ones.
     mermaid.initialize({ startOnLoad: false, theme: 'dark', htmlLabels: false, flowchart: { htmlLabels: false } });
+    // Newer Mermaid releases reject runs of spaces between a statement's tokens (such as
+    // the aligned columns of `classDef` and `class` lines) that GitHub's and VS Code's older
+    // renderers accept, so collapse them, and trailing blanks, outside quoted labels.
+    const normalise = (source) => source.split('\n').map((line) =>
+      line.split(/("[^"]*")/).map((part, i) => (i % 2 ? part : part.replace(/[ \t]+/g, ' ')))
+        .join('').trimEnd()).join('\n');
     const nodes = Array.from(blocks, (code) => {
       const figure = document.createElement('div');
       figure.className = 'mermaid';
-      figure.textContent = code.textContent;
+      figure.textContent = normalise(code.textContent);
       code.parentElement.replaceWith(figure);
       return figure;
     });

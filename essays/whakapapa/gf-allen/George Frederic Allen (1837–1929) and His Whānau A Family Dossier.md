@@ -912,89 +912,41 @@ other known branches.
 
 ```mermaid
 flowchart TD
+    %% Generation 2: GF
+    GeFA["George Frederic Allen<br/>1837–1929<br/>m. 1863 Caroline Frances Hanson"]
+
     %% Generation 3: Fred
-    FrHA["Frederick Hanson ‘Fred’ Allen<br/>1864–1946<br/>m. 1894 Ethel Elizabeth Barns"]
+    GeFA --> FrHA["Frederick Hanson ‘Fred’ Allen<br/>1864–1946<br/>m. 1894 Ethel Elizabeth Barns"]
 
-    %% Generation 4
-    FrHA --> RNBA["Rupert Neville Barns Allen<br/>1905–1987<br/>m. Elizabeth Cecil Hutton"]
+    %% Generation 4: Rupert
+    FrHA --> RNBA["Rupert Neville Barns Allen<br/>1905–1987<br/>m. 1944 Elizabeth Cecil Hutton"]
 
-    %% Generation 5
-    RNBA --> AnHA["Andrew Hutton Allen<br/>b. November 1945"]
+    %% Generation 5: Andrew
+    RNBA --> AnHA["Andrew Hutton Allen<br/>1945–<br>m. 1972 Mary Anne Coughlan"]
 
-    %% Generation 6
-    AnHA --> WPMA["Warwick Peter Malcolm Allen<br/>1976–<br/>m. Wendy Grace Dawson"]
+    %% Generation 6: James & Warwick
+    AnHA --> JaKA["James Kenneth Allen<br/>1974–<br/>m. Kerry Hunt"]
+    AnHA --> WPMA["Warwick Peter Malcolm Allen<br/>1976–<br/>m. 2004 Wendy Grace Dawson"]
 
-    %% Generation 7
-    WPMA --> AEGA["Azaria Emetia Grace Allen"]
-    WPMA --> EAFA["Eden Amelia Faith Allen"]
-    WPMA --> SSHA["Samara Sophie Hope Allen"]
+    %% Generation 7: James' children
+    JaKA --> BeJA["Benjamin James<br/>Allen"]
+    JaKA --> ThMA["Thomas McKenzie<br/>Allen"]
+    JaKA --> SaHA["Samuel Hunt<br/>Allen"]
+
+    %% Generation 7: Warwick's children
+    WPMA --> AEGA["Azaria Emetia Grace<br/>Allen"]
+    WPMA --> EAFA["Eden Amelia Faith<br/>Allen"]
+    WPMA --> SSHA["Samara Sophie Hope<br/>Allen"]
 
     classDef allen    fill:#e8f0fa,stroke:#2f5d8a,color:#10263d
     classDef spouse   fill:#eef3ea,stroke:#4f7a3a,color:#1c2e13
-    class FrHA,RNBA,AnHA,WPMA,AEGA,EAFA,SSHA      allen
+    class GeFA,FrHA,RNBA,AnHA                     allen
+    class WPMA,AEGA,EAFA,SSHA                     allen
+    class JaKA,BeJA,ThMA,SaHA                     allen
     style WPMA                                    stroke-width:3px
 ```
 
 The diagram shows the direct male line from Fred to the present generation.  Blue boxes are Allens.
-
-<table>
-  <tbody>
-    <tr>
-      <th> Person </th>
-      <th> Born </th>
-      <th> Died </th>
-      <th> What we know </th>
-    </tr>
-    <tr>
-      <td> Rupert Neville Barns Allen </td>
-      <td> 1905 </td>
-      <td> 1987 </td>
-      <td>
-        Son of Frederick Hanson Allen and Ethel Elizabeth Barns.  Married Elizabeth Cecil Hutton (1909–1987).  Father of Andrew Hutton Allen.
-      </td>
-    </tr>
-    <tr>
-      <td> Andrew Hutton Allen </td>
-      <td> November 1945 </td>
-      <td>  </td>
-      <td>
-        Son of Rupert Neville Barns Allen and Elizabeth Cecil Hutton.  Father of Warwick Peter Malcolm Allen.
-      </td>
-    </tr>
-    <tr>
-      <td> Warwick Peter Malcolm Allen </td>
-      <td> 1976 </td>
-      <td>  </td>
-      <td>
-        Son of Andrew Hutton Allen and Mary Anne Coughlan.  Married Wendy Grace Dawson.  Father of Azaria Emetia Grace, Eden Amelia Faith and Samara Sophie Hope Allen.  Author of this dossier.
-      </td>
-    </tr>
-    <tr>
-      <td> Azaria Emetia Grace Allen </td>
-      <td>  </td>
-      <td>  </td>
-      <td>
-        Daughter of Warwick Peter Malcolm Allen and Wendy Grace Dawson.
-      </td>
-    </tr>
-    <tr>
-      <td> Eden Amelia Faith Allen </td>
-      <td>  </td>
-      <td>  </td>
-      <td>
-        Daughter of Warwick Peter Malcolm Allen and Wendy Grace Dawson.
-      </td>
-    </tr>
-    <tr>
-      <td> Samara Sophie Hope Allen </td>
-      <td>  </td>
-      <td>  </td>
-      <td>
-        Daughter of Warwick Peter Malcolm Allen and Wendy Grace Dawson.
-      </td>
-    </tr>
-  </tbody>
-</table>
 
 ### Other grandchildren of George and Carrie
 
