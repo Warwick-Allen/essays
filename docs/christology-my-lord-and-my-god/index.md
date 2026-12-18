@@ -1088,7 +1088,7 @@ Many other passages follow the same pattern.
 
 Table 1 gathers the clearest examples.
 
-**Table 1. Passages about the LORD that the New Testament applies to Jesus**
+#### Table 1. Passages about the LORD that the New Testament applies to Jesus
 
 | What the Old Testament says of the LORD               | Where the New Testament applies it to Jesus |
 |-----------------------------------------------------------------------|-----------------------------|
@@ -1842,8 +1842,7 @@ of the one God whom they had always worshipped.
 
 Table 2 brings together the evidence of Part One.
 
-**Table 2. The evidence that the New Testament places Jesus on God's side of the
-line**
+#### Table 2. The evidence that the New Testament places Jesus on God's side of the line
 
 | What the New Testament says about Jesus | Some key passages |
 |---|---|
@@ -1921,7 +1920,8 @@ what the passage itself says.
 
 ### 3.1 The objection from the oneness of God
 
-**The objection.**
+##### The objection
+
 The Bible says again and again that there is only one God, and it often
 identifies that one God as the Father.
 Jesus Himself, praying to the Father, called Him "the only true God" (John
@@ -1940,7 +1940,8 @@ make it too.[^unitarian]
 
 [^unitarian]: See, for example, Anthony F. Buzzard and Charles F. Hunting, *The Doctrine of the Trinity: Christianity's Self-Inflicted Wound* (Lanham: International Scholars Publications, 1998), and Watch Tower Bible and Tract Society, *Should You Believe in the Trinity?* (Brooklyn: Watchtower Bible and Tract Society of New York, 1989).
 
-**The answer.**
+##### The answer
+
 Christians agree that there is only one God.
 The doctrine of the Trinity does not add other gods to the one God; it says who
 the one God is.
@@ -2024,7 +2025,8 @@ Christian doctrine requires.
 
 ### 3.2 The objection from the Son's subordination to the Father
 
-**The objection.**
+##### The objection
+
 The New Testament often presents the Son as subordinate to the Father.
 Jesus said, "the Father is greater than I" (John 14:28).
 Paul wrote that "the head of Christ is God" (1 Corinthians 11:3), and that at
@@ -2048,14 +2050,16 @@ one true God has no God above Him.
 How can someone who obeys God, who is subject to God and who has a God be equal
 with God?
 
-**The answer.**
+##### The answer
+
 These texts are real, and they must be taken seriously.
 But they teach two things that Christians have always believed: that the Son is
 distinct from the Father and is related to Him as a son to a father, and that
 the Son became man.
 They do not teach that the Son is a creature.
 
-**Order is not inequality.**
+###### Order is not inequality
+
 There is a real order in the relationship between the Father and the Son.
 The Father sends, and the Son is sent (John 6:38).
 The Son receives everything from the Father, including the life that the Father
@@ -2078,7 +2082,8 @@ father and his son are.
 The divine nature is not divided between them; each is wholly God (see section
 3.11).
 
-**What the Son receives.**
+###### What the Son receives
+
 The New Testament often says that the Father has given the Son glory, authority
 or a name, and it is sometimes argued that one who must be given things cannot
 be God.
@@ -2102,7 +2107,8 @@ These are the rewards of the obedience that the Son rendered in the flesh, and
 they set the incarnate Son over all things.
 They do not show that He was not God before He became man.
 
-**The texts themselves teach equality.**
+###### The texts themselves teach equality
+
 Many of these sayings, read to the end, teach the Son's equality with the
 Father.
 Jesus said, "the Son can do nothing by Himself, unless He sees the Father doing
@@ -2123,7 +2129,8 @@ What was mistaken in the charge was the word "making".
 The Son does not make Himself equal with God by grasping at equality.
 He is equal with God as the Son who does whatever the Father does (John 5:19).
 
-**"The Father is greater than I."**
+###### "The Father is greater than I"
+
 When Jesus said this, He was about to go to the Father, and He told His
 disciples that they should rejoice for His sake (John 14:28).
 He was about to leave behind the humble condition in which He had lived among
@@ -2142,7 +2149,8 @@ greater than he is.
 The remark makes sense only on the lips of someone whose equality with God might
 otherwise be assumed.
 
-**The handing over of the kingdom.**
+###### The handing over of the kingdom
+
 In 1 Corinthians 15:24–28, Paul looks forward to the end, when Christ "hands
 over the kingdom to God the Father after He has destroyed all dominion,
 authority, and power", and when "the Son Himself will be made subject to Him who
@@ -2160,7 +2168,8 @@ Scripture says that "His kingdom will never end" (Luke 1:33; compare 2 Peter
 In the new creation, the throne is still "the throne of God and of the Lamb"
 (Revelation 22:3).
 
-**"My God" and "the God of our Lord Jesus Christ."**
+###### "My God" and "the God of our Lord Jesus Christ"
+
 This is the sharpest form of the objection, and it deserves a careful answer.
 It cannot be met by saying that Jesus spoke of "My God" only during His earthly
 life, for He still does so in Revelation, and the apostles' blessings speak of
@@ -2287,7 +2296,8 @@ Lord Jesus Christ".
 
 ### 3.3 The objection from Jesus' human limitations
 
-**The objection.**
+##### The objection
+
 God knows all things, but Jesus said that He did not know the day or the hour of
 His return (Mark 13:32).
 God does not change or grow, but Jesus "grew in wisdom and stature" (Luke 2:52).
@@ -2300,7 +2310,8 @@ And Scripture says plainly, "God is not a man" (Numbers 23:19; compare 1 Samuel
 15:29; Hosea 11:9).
 How can someone with all these limitations be God?
 
-**The answer.**
+##### The answer
+
 Every one of these texts shows that Jesus was truly human, and Christians
 believe that wholeheartedly (section 1.2).
 These texts would count against the Christian claim only if that claim were that
@@ -2311,7 +2322,8 @@ it calls the denial of it "the spirit of the antichrist" (1 John 4:2–3).
 The Bible does not ask us to choose between His divinity and His humanity.
 It often places them side by side.
 
-**His knowledge.**
+###### His knowledge
+
 Look carefully at the order of Mark 13:32: "No one knows about that day or hour,
 not even the angels in heaven, nor the Son, but only the Father."
 The sentence climbs from human beings to angels, to the Son, to the Father.
@@ -2336,7 +2348,8 @@ told the woman about her five husbands, so that she said to her neighbours,
 
 [^augustine-day]: Augustine, *The Trinity* 1.12.23.
 
-**His growth and obedience.**
+###### His growth and obedience
+
 A real human mind grows, and so "Jesus grew in wisdom and stature" (Luke 2:52).
 The eternal Son did not grow in His divine nature; He grew in the human nature
 that He had taken.
@@ -2348,7 +2361,8 @@ called God and Creator (Hebrews 1:8, 10), should have to learn obedience through
 suffering.
 The surprise makes sense only if being "the Son" means more than being a man.
 
-**His temptation.**
+###### His temptation
+
 "God cannot be tempted by evil" (James 1:13), and the divine nature cannot be
 tempted.
 But the Son became man, and in His human nature "He Himself suffered when He was
@@ -2363,7 +2377,8 @@ tempted.[^tempted]
 
 [^tempted]: The question of how Christ could be "tempted in every way that we are" and yet remain "without sin" (Hebrews 4:15) is examined at length in Warwick Allen, "Tempted in Every Respect: Christ, the Spirit, and the Proclivity to Sin", elsewhere in this collection (<https://warwick-allen.github.io/essays/tempted-in-every-respect-christ-the-spirit-and-the-proclivity-to-sin/>).
 
-**His death.**
+###### His death
+
 The divine nature cannot die.
 Yet the one person who is God died in the human nature that He had taken.
 Scripture speaks in exactly this way.
@@ -2385,7 +2400,8 @@ it.
 
 [^calvin]: John Calvin, *Institutes of the Christian Religion* 2.14.1–2, where Calvin discusses 1 Corinthians 2:8.
 
-**"God is not a man."**
+###### "God is not a man"
+
 These verses must be read in context.
 Numbers 23:19 says, "God is not a man, that He should lie, or a son of man, that
 He should change His mind."
@@ -2399,7 +2415,8 @@ They do not say that God could never take a human nature to Himself.
 And when the Son became man, He did not become a liar or change His mind: He
 remained "the same yesterday and today and forever" (Hebrews 13:8).
 
-**The cry of abandonment.**
+###### The cry of abandonment
+
 On the cross, Jesus cried, "My God, My God, why have You forsaken Me?" (Mark
 15:34).
 Some take this as proof that He was not God, since God cannot cry out to God.
@@ -2413,7 +2430,8 @@ knew no sin to be sin on our behalf" (2 Corinthians 5:21).
 It is a cry of the Son to the Father, and it fits perfectly with the Christian
 belief that the Son is distinct from the Father and became truly human.
 
-**The invisible God.**
+###### The invisible God
+
 Finally, it is sometimes said that God cannot be seen (1 Timothy 6:16; John
 1:18), while Jesus was seen by many.
 But John 1:18 itself answers the objection: "No one has ever seen God, but the
@@ -2428,7 +2446,8 @@ say, "Anyone who has seen Me has seen the Father" (John 14:9).
 
 ### 3.4 The claim that Jesus never said that He was God
 
-**The objection.**
+##### The objection
+
 Jesus never said, "I am God".
 When a man called Him "Good Teacher", He replied, "Why do you call Me good?",
 and added, "No one is good except God alone" (Mark 10:18), as if to distance
@@ -2441,8 +2460,10 @@ He called Himself "a man who has told you the truth that I heard from God" (John
 Many scholars add that the sayings of Jesus in John's Gospel reflect the later
 beliefs of the evangelist rather than Jesus' own words.
 
-**The answer.**
-**"Why do you call Me good?"**
+##### The answer
+
+###### "Why do you call Me good?"
+
 Jesus did not say, "I am not good", and He did not say, "I am not God".
 He asked the man to think about what he was saying.
 Elsewhere Jesus challenged His opponents, "Which of you can prove Me guilty of
@@ -2458,7 +2479,8 @@ man must follow if he is to reach God.
 At most, the question "Why do you call Me good?" leaves the man to draw his own
 conclusion; it does not deny anything.
 
-**"You are gods."**
+###### "You are gods"
+
 In John 10, Jesus said, "I and the Father are one" (John 10:30).
 The Greek word for "one" (*hen*) is neuter, so Jesus does not say that He and
 the Father are one person, which Christians also deny.
@@ -2489,12 +2511,14 @@ judges were.
 Nor could He have meant that, for Psalm 82 condemns those judges for their
 injustice and tells them, "like mortals you will die" (Psalm 82:7).
 
-**"A man who has told you the truth."**
+###### "A man who has told you the truth"
+
 Christians agree that Jesus is a man, and John 8:40 says so.
 In the same conversation, Jesus said, "before Abraham was born, I am!", and His
 hearers took up stones to throw at Him (John 8:58–59).
 
-**Why did Jesus not say "I am God"?**
+###### Why did Jesus not say "I am God"?
+
 In first-century Judaism, the word "God" referred to the God whom Jesus called
 "Father".
 If Jesus had simply announced, "I am God", His hearers would have understood Him
@@ -2509,7 +2533,8 @@ be honoured just as the Father is honoured (John 5:19–23).
 His disciples understood the full meaning of His words only after His
 resurrection (John 2:22; 12:16; compare 14:26).
 
-**The witness of the first three Gospels.**
+###### The witness of the first three Gospels
+
 The claim that these sayings are the invention of John's Gospel overlooks the
 evidence of Mark, Matthew and Luke, which section 2.3 examined.
 In Mark, usually thought to be the earliest Gospel, Jesus forgives sins (Mark
@@ -2528,7 +2553,8 @@ the disciple who testifies to these things and who has written them down" (John
 
 ### 3.5 The claim that the Son was created
 
-**The objection.**
+##### The objection
+
 Jehovah's Witnesses teach that the Son is God's first creation, the one through
 whom God made everything else.
 They point to five kinds of evidence.
@@ -2545,8 +2571,10 @@ And God says to the Son, "today I have become Your Father" (Psalm 2:7; Hebrews
 1:5).
 The Witnesses also identify the Son with Michael the archangel.
 
-**The answer.**
-**"Firstborn."**
+##### The answer
+
+###### "Firstborn"
+
 In the Bible, "firstborn" often means the one who holds the rights of the heir
 and the highest rank, whether or not he was born first.
 God says of David, the youngest of Jesse's sons, "I will indeed appoint him as
@@ -2574,7 +2602,8 @@ The New World Translation of the Jehovah's Witnesses renders Colossians 1:16–1
 as "all other things", but the word "other" has nothing corresponding to it in
 the Greek, and it changes Paul's meaning.
 
-**"The beginning of God's creation."**
+###### "The beginning of God's creation"
+
 The Greek word in Revelation 3:14 is *archē*.
 It can mean "beginning" in the sense of the first item in a series, but it can
 also mean "origin", "source" or "ruler", and the Berean Standard Bible
@@ -2595,7 +2624,8 @@ the beginning of God's new creation.
 On that reading too, the verse does not make Him the first thing that God
 created.
 
-**Wisdom in Proverbs 8.**
+###### Wisdom in Proverbs 8
+
 Proverbs 8 is poetry.
 In it, wisdom is pictured as a woman who calls out in the streets (Proverbs
 8:1), and a chapter later she builds a house and lays a table (Proverbs 9:1–6).
@@ -2627,7 +2657,8 @@ not that He was created, but that all things were created through Him
 
 [^sirach]: Sirach, also called Ecclesiasticus, is not part of the Protestant canon, but it shows how Jews of the period spoke about wisdom. Ben Sira wrote in Hebrew in about 180 BC, and his grandson translated the book into Greek after 132 BC (see the book's Prologue). The passages cited here do not survive in Hebrew, and the translations are the essay's own, from the Greek: *protera pantōn ektistai sophia* (1:4) and *pasa sophia para kyriou kai met' autou estin eis ton aiōna* (1:1). In Sirach 24:9 Wisdom says both "He created me" (*ektisen me*) and "to eternity I shall never cease" (*heōs aiōnos ou mē eklipō*).
 
-**"Only-begotten."**
+###### "Only-begotten"
+
 The Greek word *monogenēs* describes someone who is the only one of his kind.
 It is used of an only child (Luke 7:12; 8:42; 9:38) and of Isaac as Abraham's
 "one and only son" (Hebrews 11:17), although Abraham also had Ishmael.
@@ -2661,7 +2692,8 @@ Himself God", or, in the Witnesses' own translation, "the only-begotten god".
 
 [^lewis-begets]: C. S. Lewis, *Mere Christianity* (London: Geoffrey Bles, 1952), book 4, chapter 1.
 
-**"Today I have become Your Father."**
+###### "Today I have become Your Father"
+
 Psalm 2 describes the installation of Israel's king: "I have installed My King
 on Zion, upon My holy mountain" (Psalm 2:6).
 The words "You are My Son; today I have become Your Father" (Psalm 2:7) belong
@@ -2670,7 +2702,8 @@ The New Testament applies them to Jesus' resurrection (Acts 13:33) and to His
 appointment as high priest (Hebrews 5:5), that is, to His enthronement as the
 Messiah, not to the beginning of His existence.
 
-**Michael the archangel.**
+###### Michael the archangel
+
 The first chapter of Hebrews is devoted to showing that the Son is superior to
 every angel.
 "For to which of the angels did God ever say: 'You are My Son; today I have
@@ -2699,7 +2732,8 @@ side of the line.
 
 ### 3.6 The claim that Jesus was a man whom God exalted
 
-**The objection.**
+##### The objection
+
 Biblical unitarians hold that Jesus was a man who did not exist before His
 conception, and that God raised Him from the dead and exalted Him to His right
 hand.
@@ -2727,11 +2761,13 @@ choices of a man, not of a divine being.
 
 [^ehrman]: Bart D. Ehrman, *How Jesus Became God: The Exaltation of a Jewish Preacher from Galilee* (New York: HarperOne, 2014), argues that the earliest Christians believed that Jesus was exalted to divine status at His resurrection. For a reply, see Michael F. Bird, Craig A. Evans, Simon J. Gathercole, Charles E. Hill and Chris Tilling, *How God Became Jesus: The Real Origins of Belief in Jesus' Divine Nature* (Grand Rapids: Zondervan, 2014).
 
-**The answer.**
+##### The answer
+
 The New Testament does teach that God exalted Jesus after His suffering.
 But it teaches that the one who was exalted is the one who had first come down.
 
-**The order of Philippians 2.**
+###### The order of Philippians 2
+
 The passage that speaks most clearly of Jesus' exaltation also speaks most
 clearly of His existence before His birth.
 Its order is plain.
@@ -2768,7 +2804,8 @@ itself.
 
 [^wright-phil]: See N. T. Wright, *The Climax of the Covenant*, chapter 4.
 
-**"Declared with power to be the Son of God."**
+###### "Declared with power to be the Son of God"
+
 In Romans 1:3–4, Paul speaks of God's Son, "who was a descendant of David
 according to the flesh, and who through the Spirit of holiness was declared with
 power to be the Son of God by His resurrection from the dead".
@@ -2788,7 +2825,8 @@ The Son existed before He was sent and before He was born.
 The resurrection did not make Him the Son; it installed Him as the Son "with
 power".
 
-**"Both Lord and Christ."**
+###### "Both Lord and Christ"
+
 When Peter said that "God has made this Jesus... both Lord and Christ" (Acts
 2:36), he was speaking of the public installation of Jesus as the messianic King
 at God's right hand.
@@ -2799,7 +2837,8 @@ on the name of the Lord will be saved" (Acts 2:21, 38), and he said that Jesus
 In the rest of Acts, Jesus is "the Author of life" (Acts 3:15) and "Lord of all"
 (Acts 10:36), and He is prayed to (Acts 7:59–60).
 
-**"The Man He has appointed."**
+###### "The Man He has appointed"
+
 Christians agree that the judge of the world is a man.
 Jesus Himself said that the Father has given the Son "authority to execute
 judgment, because He is the Son of Man" (John 5:27).
@@ -2807,7 +2846,8 @@ But the judge must also "expose the motives of men's hearts" (1 Corinthians
 4:5), and only God knows the human heart (1 Kings 8:39).
 The judge is a man, but He is not merely a man.
 
-**"My Lord" in Psalm 110.**
+###### "My Lord" in Psalm 110
+
 It is true that the traditional Hebrew text distinguishes *ʾadoni*, "my lord",
 from *ʾAdonai*, "the Lord", by its vowels.[^adoni]
 But the New Testament's argument from Psalm 110 does not rest on that word.
@@ -2819,7 +2859,8 @@ be David's son?" (Mark 12:37).
 
 [^adoni]: The vowel signs of the Hebrew Bible were added by Jewish scholars known as the Masoretes, who worked between about the seventh and tenth centuries AD. The consonants of the two words are the same. The Septuagint uses the same word, *kyrios*, for the LORD and for David's Lord: *eipen ho kyrios tō kyriō mou*, "the Lord said to my Lord" (Psalm 109:1 in its numbering).
 
-**Existence before His birth.**
+###### Existence before His birth
+
 The New Testament does say that Jesus was "known before the foundation of the
 world" (1 Peter 1:20), and God's eternal plan certainly included Him.
 But many passages say far more than that He existed in God's plan.
@@ -2862,7 +2903,8 @@ foundation of the world" (John 17:24).
 
 ### 3.7 The claim that Jesus was only God's agent
 
-**The objection.**
+##### The objection
+
 A more careful form of the unitarian argument appeals to the Jewish idea of
 agency.
 In Jewish thought, an agent represents the one who sends him and may be treated
@@ -2878,7 +2920,8 @@ name because He is God's supreme agent, without being God Himself.
 
 [^berakhot]: Mishnah, Berakhot 5:5: *sheluḥo shel adam kemoto*, "a person's agent is like himself".
 
-**The answer.**
+##### The answer
+
 Agency is a real biblical idea, and it explains part of the way in which Jesus
 speaks of the Father "who sent Me".
 But it cannot explain the evidence of Part One.
@@ -2954,7 +2997,8 @@ terms.
 
 #### "The Word was a god" (John 1:1)
 
-**The objection.**
+##### The objection
+
 In the Greek of John 1:1, the second clause says that the Word was with *ton
 theon*, "the God", with the definite article.
 The third clause says that the Word was *theos*, without the article.
@@ -2963,7 +3007,8 @@ third clause "the Word was a god", and some other translations render it "the
 Word was divine".
 On this view, John distinguishes "the God" from a lesser divine being, the Word.
 
-**The answer.**
+##### The answer
+
 In Greek, the absence of the article does not make a noun indefinite.
 John uses *theos* without the article several times in the same chapter to refer
 to the one true God: John "was sent from God" (John 1:6), believers become
@@ -3018,7 +3063,8 @@ which was noted above, makes this problem worse, not better.
 
 #### "My Lord and my God!" (John 20:28)
 
-**The objection.**
+##### The objection
+
 Thomas's words were an exclamation of astonishment, such as "My God!", directed
 to God the Father rather than to Jesus.
 Others accept that Thomas addressed Jesus, but argue that he called Him "God"
@@ -3028,7 +3074,8 @@ They point out that earlier in the same chapter Jesus had called the Father "My
 God" (John 20:17), and that John states the purpose of his Gospel as belief that
 Jesus is "the Christ, the Son of God" (John 20:31), not that He is God.
 
-**The answer.**
+##### The answer
+
 John says that Thomas said these words "to Him" (Greek *eipen autō*), that is,
 to Jesus.
 A devout Jew would hardly use God's name as an exclamation, since that would
@@ -3056,7 +3103,8 @@ On Jesus' words "My God" in John 20:17, see section 3.2.
 
 #### Romans 9:5 and the question of punctuation
 
-**The objection.**
+##### The objection
+
 The oldest manuscripts have little or no punctuation, so modern editors must
 decide where Paul's sentences end.
 If a full stop is placed after "Christ", the last part of the verse becomes a
@@ -3065,7 +3113,8 @@ ever."
 Some translations, such as the Revised Standard Version of 1952, punctuate the
 verse in this way.
 
-**The answer.**
+##### The answer
+
 Four considerations favour the reading "Christ, who is God over all, forever
 worthy of praise".
 First, the words "who is" (*ho ōn*) most naturally refer back to the noun just
@@ -3100,12 +3149,14 @@ a statement about Christ.[^rom95]
 
 #### "Our God and Savior" (Titus 2:13; 2 Peter 1:1)
 
-**The objection.**
+##### The objection
+
 These verses speak of two persons, the great God and the Saviour Jesus Christ,
 as the New World Translation makes clear in Titus 2:13: "the great God and of
 our Savior, Jesus Christ".
 
-**The answer.**
+##### The answer
+
 In Greek, when two singular nouns that describe a person (but are not proper
 names) are joined by "and", and only the first has the definite article, the two
 nouns normally refer to the same person.
@@ -3141,7 +3192,8 @@ does in Paul's letters.
 
 #### "God is your throne" (Hebrews 1:8)
 
-**The objection.**
+##### The objection
+
 The Greek of Hebrews 1:8, *ho thronos sou ho theos*, can be translated either
 "Your throne, O God" or "God is your throne".
 The New World Translation chooses the second, explaining that God is the source
@@ -3150,7 +3202,8 @@ It argues that the next verse, "God, Your God, has anointed You", shows that the
 one addressed is a worshipper of God, not God Himself, and that Psalm 45 was
 originally addressed to a human king.
 
-**The answer.**
+##### The answer
+
 Greek regularly uses the noun with the article, as here, in direct address.
 The tax collector in Jesus' parable prays, "God [*ho theos*], have mercy on me"
 (Luke 18:13), and the writer of Hebrews himself quotes the words, "I have come
@@ -3188,7 +3241,8 @@ of heaven and earth (Hebrews 1:10–12).
 
 #### "Before Abraham came into existence, I have been" (John 8:58)
 
-**The objection.**
+##### The objection
+
 The New World Translation renders Jesus' words "before Abraham came into
 existence, I have been".
 Its study note argues that the Greek present tense here describes an action that
@@ -3197,7 +3251,8 @@ His "prehuman existence as a mighty spirit creature in heaven".
 On this reading, Jesus was claiming only to have existed before Abraham, not to
 be eternal.
 
-**The answer.**
+##### The answer
+
 Even the translation "I have been" makes Jesus claim to have existed before
 Abraham, which biblical unitarians must deny.
 But the wording of the verse suggests more than that.
@@ -3253,7 +3308,8 @@ Textual criticism is not the enemy of the doctrine.
 
 ### 3.9 The claim that the worship of Jesus was only homage
 
-**The objection.**
+##### The objection
+
 The Greek verb *proskyneō*, usually translated "worship", means literally to bow
 down, and it can describe the respect shown to a king or a superior.
 A servant fell down before his master (Matthew 18:26).
@@ -3272,7 +3328,8 @@ they gave to God.[^sacrifice]
 
 [^sacrifice]: See James F. McGrath, *The Only True God: Early Christian Monotheism in Its Jewish Context* (Urbana: University of Illinois Press, 2009), and, for a more cautious discussion, James D. G. Dunn, *Did the First Christians Worship Jesus? The New Testament Evidence* (London: SPCK; Louisville: Westminster John Knox, 2010).
 
-**The answer.**
+##### The answer
+
 It is true that the verb can describe respect for a human superior, so the
 context must decide its meaning in each case.
 But the context of the worship given to Jesus points clearly to the worship of
@@ -3372,7 +3429,8 @@ Revelation 5 would be exactly the glory that God refuses to share.
 
 ### 3.10 The claim that the belief developed late
 
-**The objection.**
+##### The objection
+
 According to many historians, the earliest followers of Jesus regarded Him as a
 prophet and the Messiah.
 Only gradually, they argue, did His followers come to regard Him as divine,
@@ -3386,8 +3444,10 @@ of expressing what Jesus meant to His followers, but not literally true.
 
 [^late]: See, for example, Maurice Casey, *From Jewish Prophet to Gentile God: The Origins and Development of New Testament Christology* (Cambridge: James Clarke; Louisville: Westminster John Knox, 1991); Ehrman, *How Jesus Became God*; and, for the language of myth, John Hick, editor, *The Myth of God Incarnate* (London: SCM, 1977).
 
-**The answer.**
-**The evidence of Paul.**
+##### The answer
+
+###### The evidence of Paul
+
 The earliest Christian writings that survive are Paul's letters, written between
 about AD 48 and the mid-60s, within about fifteen to thirty-five years of the
 crucifixion.
@@ -3405,7 +3465,8 @@ Lord Jesus with all His saints" (Zechariah 14:5; 1 Thessalonians 3:13).
 Many scholars think that Philippians 2:6–11 was a hymn that was already in use
 before Paul quoted it.
 
-**The absence of controversy.**
+###### The absence of controversy
+
 Paul argued fiercely with other Jewish believers about circumcision and the law,
 but there is no trace of any dispute about the worship of Jesus.
 He says that the leaders of the church in Jerusalem "added nothing" to his
@@ -3425,19 +3486,22 @@ condemned for blasphemy when He said that He would sit there (Mark 14:62–64).
 And Paul, before his conversion, tried to make believers "blaspheme" (Acts
 26:11), presumably by cursing the name that they called on.
 
-**Aramaic prayer.**
+###### Aramaic prayer
+
 The prayer *Marana tha*, "Our Lord, come!", which Paul quotes in Aramaic to
 Greek-speaking readers (1 Corinthians 16:22), shows that prayer to Jesus began
 among the Aramaic-speaking believers of Judea (section 2.9).
 That is the opposite of a late, Gentile development.
 
-**The earliest Gospel.**
+###### The earliest Gospel
+
 Mark, usually thought to be the earliest of the Gospels, written around AD 65 to
 70, presents Jesus as the one who forgives sins, rules the sea and will come on
 the clouds to share God's throne (section 2.3), and it opens by identifying His
 coming with the coming of the LORD (Mark 1:2–3; section 2.5).
 
-**A Jewish, not a Greek, origin.**
+###### A Jewish, not a Greek, origin
+
 The worship of Jesus did not grow out of pagan ideas.
 It arose among Jews who abhorred idolatry, and pagans found the message of a
 crucified Lord "foolishness" (1 Corinthians 1:23).
@@ -3449,7 +3513,8 @@ intermediary, which is close to what Arius taught, fitted the philosophy of the
 time far better than the belief that the Creator Himself had become man and died
 on a cross.
 
-**The Council of Nicaea.**
+###### The Council of Nicaea
+
 The Council of Nicaea did not invent the divinity of Christ.
 It was called to settle a dispute raised by Arius, a presbyter of Alexandria who
 taught that the Son was the first and greatest of God's creatures.
@@ -3468,7 +3533,8 @@ what the churches had long believed.
 
 [^eusebius]: Eusebius's letter to his church in Caesarea, preserved in Socrates Scholasticus, *Church History* 1.8.
 
-**The witness before Nicaea.**
+###### The witness before Nicaea
+
 Christian writers long before Nicaea spoke of Jesus as God.
 Around AD 110, Ignatius, bishop of Antioch, wrote, "For our God, Jesus the
 Christ, was conceived in the womb by Mary".[^ignatius]
@@ -3505,7 +3571,8 @@ the belief, not in whether to hold it.
 
 [^ebionites]: Irenaeus, *Against Heresies* 1.26.2; 3.21.1.
 
-**The text was already fixed.**
+###### The text was already fixed
+
 Long before Nicaea, the New Testament was being copied and read throughout the
 church.
 Papyrus manuscripts from about AD 200 preserve most of Paul's letters, together
@@ -3515,7 +3582,8 @@ among them the verses in John 1 and Hebrews 1 that call Jesus "God" (John 1:1,
 18; Hebrews 1:8).
 No council could have rewritten them.
 
-**Testimony rather than myth.**
+###### Testimony rather than myth
+
 Finally, the New Testament writers distinguished their message from myth.
 "For we did not follow cleverly devised fables when we made known to you the
 power and coming of our Lord Jesus Christ, but we were eyewitnesses of His
@@ -3529,7 +3597,8 @@ It belongs to the story as the first witnesses told it.
 
 ### 3.11 The claim that the doctrine is incoherent
 
-**The objection.**
+##### The objection
+
 Some objections are philosophical rather than textual.
 If the Father is God, the Son is God and the Holy Spirit is God, there must be
 three Gods; and if there is only one God, the Son cannot be God.
@@ -3542,8 +3611,10 @@ compare 72:3), declares that God neither begets nor is begotten (112:3), forbids
 saying "Three" (4:171), and pictures Jesus denying that He told people to take
 Him and His mother as gods besides God (5:116).
 
-**The answer.**
-**One God in three persons.**
+##### The answer
+
+###### One God in three persons
+
 A contradiction would arise only if Christians said that God is one and three in
 the same respect.
 They do not.
@@ -3571,7 +3642,8 @@ equal?" (Isaiah 40:25).
 The doctrine of the Trinity describes a mystery that our minds cannot fully
 grasp, but a mystery is not a contradiction.
 
-**One person in two natures.**
+###### One person in two natures
+
 In the same way, Christians do not say that Christ is God and man in the same
 respect.
 He is one person with two natures, one divine and one human.
@@ -3614,7 +3686,8 @@ nature contains, but only the lack of anything more.
 
 [^hebrews-tension]: On the relation between these two verses, see Allen, "Tempted in Every Respect", cited in section 3.3.
 
-**The Islamic objection.**
+###### The Islamic objection
+
 The Qur'an's denials are aimed at beliefs that Christians also reject.
 Christians do not believe that God took a wife and fathered a son by her, that
 Mary is divine, or that there are three gods.
@@ -3632,7 +3705,7 @@ what this essay has tried to do.
 
 Table 3 summarises the objections and the answers given to them.
 
-**Table 3. The strongest objections and the answers to them**
+#### Table 3. The strongest objections and the answers to them
 
 | Objection | Answer |
 |---|---|
