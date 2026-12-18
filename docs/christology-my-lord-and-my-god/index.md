@@ -1716,8 +1716,11 @@ Yet the first Christians prayed to Jesus.
 As Stephen was being stoned, he prayed, "Lord Jesus, receive my spirit", and
 then, "Lord, do not hold this sin against them" (Acts 7:59–60).
 His prayers echo the prayers that Jesus Himself had addressed to the Father on
-the cross: "Father, forgive them, for they do not know what they are doing" and
-"Father, into Your hands I commit My Spirit" (Luke 23:34, 46).
+the cross.
+Jesus had said, "Father, into Your hands I commit My Spirit" (Luke 23:46), and
+Stephen committed his own spirit to Jesus in almost the same words.
+His plea for his killers likewise recalls the prayer "Father, forgive them, for
+they do not know what they are doing" (Luke 23:34).[^luke2334]
 Stephen prayed to Jesus as Jesus had prayed to the Father.
 It might be said that Stephen was simply speaking to someone he could see, for
 he had just seen "the Son of Man standing at the right hand of God" (Acts 7:56).
@@ -1756,6 +1759,8 @@ manual of instruction.[^didache]
 Indeed, Christians could be described simply as those who "call on" the name of
 Jesus (Acts 9:14, 21; 1 Corinthians 1:2), a description that, as section 2.5
 showed, comes from the Old Testament's language for the worship of the LORD.
+
+[^luke2334]: The words "Father, forgive them, for they do not know what they are doing" are missing from several early and varied witnesses, including the papyrus P75 (about AD 200), Codex Vaticanus (fourth century), Codex Bezae as its first scribe wrote it and Codex Washingtonianus (both about AD 400), and the Sinaitic Syriac. The SBL edition prints them without brackets, but the Nestle–Aland edition encloses them in double brackets. Many scholars judge that the saying was probably not part of Luke's original text, although they regard it as authentic tradition of Jesus' words; see Metzger, *Textual Commentary*, on Luke 23:34. The argument does not depend on this verse. Stephen's first prayer echoes Luke 23:46, whose text is secure, and his second asks Jesus to do what only God can do, whether or not Luke recorded the saying.
 
 [^didache]: *Didache* 10.6, in the prayers to be said after the Lord's Supper. The Didache is usually dated to the late first or early second century.
 
