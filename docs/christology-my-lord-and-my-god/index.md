@@ -972,11 +972,13 @@ LORD of Hosts is the One you shall regard as holy" (Isaiah 8:12–13).
 Peter quotes the first part of this and then completes it in a new way: "'Do not
 fear what they fear; do not be shaken.' But in your hearts sanctify Christ as
 Lord" (1 Peter 3:14–15).
-Where Isaiah has "the LORD of Hosts", Peter has "Christ".
+Where Isaiah has "the LORD of Hosts", Peter has "Christ".[^1pet315]
 Earlier in the same letter, Peter takes the psalmist's invitation, "Taste and
 see that the LORD is good" (Psalm 34:8), and applies it to Christ: "now that you
 have tasted that the Lord is good. As you come to Him, the living stone..." (1
 Peter 2:3–4).
+
+[^1pet315]: Most later manuscripts read "God" (*theon*) instead of "Christ" (*Christon*), and the King James Version, which follows them, has "sanctify the Lord God in your hearts". The earliest witnesses read "Christ", among them the papyrus P72 (third or fourth century), Codex Sinaiticus and Codex Vaticanus (fourth century), Codex Alexandrinus (fifth century) and the early Latin, Syriac and Coptic translations, and the main critical editions print it. The change to "God" is easily explained, because "the Lord God" was the more familiar expression; see Metzger, *Textual Commentary*, on 1 Peter 3:15. Peter's wording also follows the Septuagint of Isaiah 8:13, *kyrion auton hagiasate* ("sanctify the Lord Himself"), with "Christ" in place of "Himself".
 
 #### The glory that Isaiah saw
 
