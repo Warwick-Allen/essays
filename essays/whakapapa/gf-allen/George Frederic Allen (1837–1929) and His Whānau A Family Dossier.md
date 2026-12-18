@@ -326,44 +326,44 @@ grandchildren and several great-grandchildren.
 ```mermaid
 flowchart TD
     %% Generation 1: the parents of George and of Carrie
-    GA["George Allen<br/>architect, London<br/>d. 1848"]
-    MD["Maria Day<br/>1806–1862"]
-    GLH["Rev. George Loudon Hanson<br/>vicar of Great Burstead, Essex"]
-    FJS["Frances Jane Surridge"]
-    GA --- MA(["m."])
-    MD --- MA
-    GLH --- MH(["m."])
-    FJS --- MH
+    GeoA["George Allen<br/>architect, London<br/>d. 1848"]
+    MarD["Maria Day<br/>1806–1862"]
+    GeLH["Rev. George Loudon Hanson<br/>vicar of Great Burstead, Essex"]
+    FrJS["Frances Jane Surridge"]
+    GeoA --- mGeoAMarD(["m."])
+    MarD --- mGeoAMarD
+    GeLH --- mGeLHFrJS(["m."])
+    FrJS --- mGeLHFrJS
 
     %% Generation 2: George and his two wives
-    MA --> GFA["George Frederic Allen<br/>1837–1929<br/>architect and surveyor"]
-    MH --> CFH["Caroline Frances Hanson<br/>‘Carrie’<br/>1840–1903"]
-    SAE["Sarah Alice Edmeades<br/>‘Nellie’<br/>c. 1844–1931<br/>widow of Nickless and Thomas"]
-    GFA --- M1(["m. 1863"])
-    CFH --- M1
-    GFA -.- M2(["m. 1907"])
-    SAE -.- M2
+    mGeoAMarD --> GeFA["George Frederic Allen<br/>1837–1929<br/>architect and surveyor"]
+    mGeLHFrJS --> CaFH["Caroline Frances Hanson<br/>‘Carrie’<br/>1840–1903"]
+    SaAE["Sarah Alice Edmeades<br/>‘Nellie’<br/>c. 1844–1931<br/>widow of Nickless and Thomas"]
+    GeFA --- mGeFACaFH(["m. 1863"])
+    CaFH --- mGeFACaFH
+    GeFA -.- mGeFASaAE(["m. 1907"])
+    SaAE -.- mGeFASaAE
 
     %% Generation 3: the seven children of George and Carrie, in birth order
-    M1 --> C1["Frederick Hanson ‘Fred’<br/>1864–1946<br/>m. 1894 Ethel Elizabeth Barns"]
-    M1 --> C2["Charles Ernest Hanson ‘Charlie’<br/>1866–1953<br/>m. 1901 Julia Caldwell"]
-    M1 --> C3["Barnard John Hanson<br/>1868–1868"]
-    M1 --> C4["Arnold Hanson<br/>1869–1875"]
-    M1 --> C5["Francis Dillon Hanson ‘Frank’<br/>c. 1872–1941<br/>m. 1913 Louisa Mary Dykes"]
-    M1 --> C6["Maude Olive Hanson<br/>1875–1968<br/>m. 1899 Oliver Taylor"]
-    M1 --> C7["Ralph Hanson<br/>1879–1958<br/>m. 1904 Mary Jones, div. 1917<br/>m. 1920 Ida Constance Holland"]
+    mGeFACaFH --> FrHA["Frederick Hanson ‘Fred’<br/>1864–1946<br/>m. 1894 Ethel Elizabeth Barns"]
+    mGeFACaFH --> CEHA["Charles Ernest Hanson ‘Charlie’<br/>1866–1953<br/>m. 1901 Julia Caldwell"]
+    mGeFACaFH --> BJHA["Barnard John Hanson<br/>1868–1868"]
+    mGeFACaFH --> ArHA["Arnold Hanson<br/>1869–1875"]
+    mGeFACaFH --> C5["Francis Dillon Hanson ‘Frank’<br/>c. 1872–1941<br/>m. 1913 Louisa Mary Dykes"]
+    mGeFACaFH --> C6["Maude Olive Hanson<br/>1875–1968<br/>m. 1899 Oliver Taylor"]
+    mGeFACaFH --> C7["Ralph Hanson<br/>1879–1958<br/>m. 1904 Mary Jones, div. 1917<br/>m. 1920 Ida Constance Holland"]
 
-    classDef allen fill:#e8f0fa,stroke:#2f5d8a,color:#10263d
-    classDef hanson fill:#f6ecdf,stroke:#8a5a2f,color:#3d2610
-    classDef spouse fill:#eef3ea,stroke:#4f7a3a,color:#1c2e13
-    classDef infant fill:#f4f4f4,stroke:#8a8a8a,color:#444,stroke-dasharray: 4 3
+    classDef allen    fill:#e8f0fa,stroke:#2f5d8a,color:#10263d
+    classDef hanson   fill:#f6ecdf,stroke:#8a5a2f,color:#3d2610
+    classDef spouse   fill:#eef3ea,stroke:#4f7a3a,color:#1c2e13
+    classDef infant   fill:#f4f4f4,stroke:#8a8a8a,color:#444,stroke-dasharray: 4 3
     classDef marriage fill:#ffffff,stroke:#666,color:#333
-    class GA,GFA,C1,C2,C5,C6,C7 allen
-    style GFA stroke-width:3px
-    class GLH,CFH hanson
-    class MD,FJS,SAE spouse
-    class C3,C4 infant
-    class MA,MH,M1,M2 marriage
+    class GeoA,GeFA,FrHA,CEHA,C5,C6,C7            allen
+    style GeFA                                    stroke-width:3px
+    class GeLH,CaFH                               hanson
+    class MarD,FrJS,SaAE                          spouse
+    class BJHA,ArHA                               infant
+    class mGeoAMarD,mGeLHFrJS,mGeFACaFH,mGeFASaAE marriage
 ```
 
 The tree reads from the grandparents at the top, to George and his two wives in
@@ -903,6 +903,116 @@ so please read them before relying on them:
 	were printed in April 1894, but the days of the week they give fit March
 	1893.
 
+## Appendix I: Descendants
+
+George and Carrie’s five children who reached adulthood produced a large number
+of grandchildren.  This appendix traces one direct line in more detail—the line
+that runs through their eldest son Fred to the present day—and briefly notes the
+other known branches.
+
+```mermaid
+flowchart TD
+    %% Generation 3: Fred
+    FrHA["Frederick Hanson ‘Fred’ Allen<br/>1864–1946<br/>m. 1894 Ethel Elizabeth Barns"]
+
+    %% Generation 4
+    FrHA --> RNBA["Rupert Neville Barns Allen<br/>1905–1987<br/>m. Elizabeth Cecil Hutton"]
+
+    %% Generation 5
+    RNBA --> AnHA["Andrew Hutton Allen<br/>b. November 1945"]
+
+    %% Generation 6
+    AnHA --> WPMA["Warwick Peter Malcolm Allen<br/>1976–<br/>m. Wendy Grace Dawson"]
+
+    %% Generation 7
+    WPMA --> AEGA["Azaria Emetia Grace Allen"]
+    WPMA --> EAFA["Eden Amelia Faith Allen"]
+    WPMA --> SSHA["Samara Sophie Hope Allen"]
+
+    classDef allen    fill:#e8f0fa,stroke:#2f5d8a,color:#10263d
+    classDef spouse   fill:#eef3ea,stroke:#4f7a3a,color:#1c2e13
+    class FrHA,RNBA,AnHA,WPMA,AEGA,EAFA,SSHA      allen
+    style WPMA                                    stroke-width:3px
+```
+
+The diagram shows the direct male line from Fred to the present generation.  Blue boxes are Allens.
+
+<table>
+  <tbody>
+    <tr>
+      <th> Person </th>
+      <th> Born </th>
+      <th> Died </th>
+      <th> What we know </th>
+    </tr>
+    <tr>
+      <td> Rupert Neville Barns Allen </td>
+      <td> 1905 </td>
+      <td> 1987 </td>
+      <td>
+        Son of Frederick Hanson Allen and Ethel Elizabeth Barns.  Married Elizabeth Cecil Hutton (1909–1987).  Father of Andrew Hutton Allen.
+      </td>
+    </tr>
+    <tr>
+      <td> Andrew Hutton Allen </td>
+      <td> November 1945 </td>
+      <td>  </td>
+      <td>
+        Son of Rupert Neville Barns Allen and Elizabeth Cecil Hutton.  Father of Warwick Peter Malcolm Allen.
+      </td>
+    </tr>
+    <tr>
+      <td> Warwick Peter Malcolm Allen </td>
+      <td> 1976 </td>
+      <td>  </td>
+      <td>
+        Son of Andrew Hutton Allen and Mary Anne Coughlan.  Married Wendy Grace Dawson.  Father of Azaria Emetia Grace, Eden Amelia Faith and Samara Sophie Hope Allen.  Author of this dossier.
+      </td>
+    </tr>
+    <tr>
+      <td> Azaria Emetia Grace Allen </td>
+      <td>  </td>
+      <td>  </td>
+      <td>
+        Daughter of Warwick Peter Malcolm Allen and Wendy Grace Dawson.
+      </td>
+    </tr>
+    <tr>
+      <td> Eden Amelia Faith Allen </td>
+      <td>  </td>
+      <td>  </td>
+      <td>
+        Daughter of Warwick Peter Malcolm Allen and Wendy Grace Dawson.
+      </td>
+    </tr>
+    <tr>
+      <td> Samara Sophie Hope Allen </td>
+      <td>  </td>
+      <td>  </td>
+      <td>
+        Daughter of Warwick Peter Malcolm Allen and Wendy Grace Dawson.
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+### Other grandchildren of George and Carrie
+
+The family website records the following additional grandchildren (generation 4):
+
+- **Children of Fred and Ethel**: Roy Arnold (‘Eric’), Nita (McCallum), Rupert Neville Barns (shown above), Keith, Grant, and Nancie (Frizzell).
+- **Children of Maude and Oliver Taylor**: Arnold Edward, Vernon Ellis, Evadne Moana (Ball), Edith Olive (Skinner/Oldfield), Cedric Hanson Allen, Theodore Ernest Selwyn, Rowena Gweneth (Mann/Webber), and Viola Ngarete (Walsh).  (Two further children died at birth.)
+- **Children of Ralph and Ida**: Vivian Hayward (Taylor), Neville Hanson (Hanson de Neville Allen, 1923–2013), Adrienne Jean (Burr), and Warwick Hanson Allen.
+
+Further research into these branches, and into the Coughlan, Hutton, Dawson, Allomes and Cargill lines that marry into the family, is ongoing.
+
+Sources:  
+[Geni pedigree charts, December 2026];  
+[Hanson-Allen Family website – First Generation, New Zealand];  
+[the family’s MyHeritage site].
+
+
+<!-- Link definitions -->
 
 [Wikipedia: George Allen (architect)]:
 https://en.wikipedia.org/wiki/George_Allen_(architect)
