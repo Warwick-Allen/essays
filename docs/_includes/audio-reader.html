@@ -20,6 +20,11 @@ another device, can listen to the rest.  Pausing cancels the speech and later
 replays the interrupted sentence, because speechSynthesis.pause() is
 unreliable on Android and with Chrome's network voices.
 
+The block being read is marked, and the page follows it until the listener
+scrolls away.  With the bar's "Follow" button pressed, the page instead
+scrolls whenever the sentence being read is out of view, even within a
+paragraph longer than the window.
+
 Each chunk is reworded just before it is spoken, so the saved position and
 "Read from here" still count the text as written.  Bible references are read
 in full, with the book names in _data/bible_books.tsv, and the words in
@@ -60,6 +65,9 @@ _data/pronunciations.yml are respelled as that table directs.
       <path d="M8 3.5v9L15 8z"></path>
     </svg>
   </button>
+  <button type="button" class="audio-reader-toggle" id="audio-reader-follow"
+          aria-pressed="false"
+          title="Scroll to keep the sentence being read in view">Follow</button>
   <span class="audio-reader-status" id="audio-reader-status"></span>
   <button type="button" class="audio-reader-restart" id="audio-reader-restart"
           hidden>Start over</button>
@@ -76,6 +84,7 @@ _data/pronunciations.yml are respelled as that table directs.
   var STORAGE_ENABLED = 'essayAudioEnabled';
   var STORAGE_RATE = 'essayAudioRate';
   var STORAGE_VOICE = 'essayAudioVoice';
+  var STORAGE_FOLLOW = 'essayAudioFollow';
   var STORAGE_POSITION = 'essayAudioPos:' + location.pathname;
   var RATES = [0.75, 0.9, 1, 1.1, 1.25, 1.5, 1.75, 2];
   // Pressing Back within this long of a paragraph's start goes to the
@@ -92,6 +101,7 @@ _data/pronunciations.yml are respelled as that table directs.
   var playEl = document.getElementById('audio-reader-play');
   var forwardEl = document.getElementById('audio-reader-forward');
   var hereEl = document.getElementById('audio-reader-here');
+  var followEl = document.getElementById('audio-reader-follow');
   var statusEl = document.getElementById('audio-reader-status');
   var restartEl = document.getElementById('audio-reader-restart');
   var closeEl = document.getElementById('audio-reader-close');
@@ -507,26 +517,89 @@ _data/pronunciations.yml are respelled as that table directs.
   var startedAt = 0;
   var utterance = null; // Held so that Chrome does not drop its events.
   var marked = null;
+  var autoScroll = false; // Whether "Follow" is pressed.
 
   function inView(el) {
     var r = el.getBoundingClientRect();
     return r.bottom > 0 && r.top < window.innerHeight - bar.offsetHeight;
   }
 
-  // Mark the block being read.  The page follows the reading only while the
+  function scrollBehaviour() {
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+    return reduce.matches ? 'auto' : 'smooth';
+  }
+
+  // Where chunk k starts in block i's text; the chunks are trimmed pieces of
+  // that text, in order.
+  function chunkStart(i, k) {
+    var chunks = chunksOf(blocks[i]);
+    var from = 0;
+    for (var j = 0; j < k; j++) {
+      from = blocks[i].text.indexOf(chunks[j], from) + chunks[j].length;
+    }
+    return blocks[i].text.indexOf(chunks[k], from);
+  }
+
+  // The range of the page that holds the chunk being read, found by counting
+  // through the block's text nodes as cleanText does.  A table row's spoken
+  // text is not its written text, so the whole row stands for its chunks.
+  function chunkRange() {
+    var block = blocks[cur.block];
+    var range = document.createRange();
+    range.selectNode(block.el);
+    if (block.read !== cleanText) return range;
+    var start = chunkStart(cur.block, cur.chunk);
+    var end = start + chunksOf(block)[cur.chunk].length - 1;
+    if (start < 0) return range;
+    var walker = document.createTreeWalker(block.el,
+      NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, function (n) {
+        if (n.nodeType === Node.TEXT_NODE) return NodeFilter.FILTER_ACCEPT;
+        return n.matches(STRIP) ? NodeFilter.FILTER_REJECT
+                                : NodeFilter.FILTER_SKIP;
+      });
+    var at = 0;
+    var spaced = true; // Leading space is trimmed.
+    for (var node = walker.nextNode(); node; node = walker.nextNode()) {
+      for (var i = 0; i < node.data.length; i++) {
+        var space = /\s/.test(node.data[i]);
+        if (space && spaced) continue;
+        spaced = space;
+        if (at === start) range.setStart(node, i);
+        if (at === end) {
+          range.setEnd(node, i + 1);
+          return range;
+        }
+        at++;
+      }
+    }
+    range.selectNode(block.el);
+    return range;
+  }
+
+  // Scroll, if need be, so that the sentence being read shows above the bar.
+  // It is put near the top, so that the page moves only now and then.
+  function showSentence() {
+    var r = chunkRange().getBoundingClientRect();
+    var height = window.innerHeight;
+    if (r.top >= height * 0.05 &&
+        r.bottom <= bar.getBoundingClientRect().top) return;
+    window.scrollBy({ top: r.top - height * 0.2,
+                      behavior: scrollBehaviour() });
+  }
+
+  // Mark the block being read.  Unless "Follow" is pressed, the page follows the reading only while the
   // previously marked block was in view, so a listener who scrolls away to
   // look at something else is left there.
   function mark(follow) {
     var el = blocks[cur.block].el;
+    if (follow && autoScroll) showSentence();
     if (marked === el) return;
-    var following = follow && (!marked || inView(marked));
+    var following = follow && !autoScroll && (!marked || inView(marked));
     if (marked) marked.classList.remove('audio-reader-current');
     marked = el;
     el.classList.add('audio-reader-current');
     if (following && !inView(el)) {
-      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
-      el.scrollIntoView({ block: 'center',
-                          behavior: reduce.matches ? 'auto' : 'smooth' });
+      el.scrollIntoView({ block: 'center', behavior: scrollBehaviour() });
     }
   }
 
@@ -688,14 +761,11 @@ _data/pronunciations.yml are respelled as that table directs.
   // The chunk of block i that holds the character at offset `at` of the
   // block's text; the chunks are trimmed pieces of that text, in order.
   function chunkAtOffset(i, at) {
-    var text = blocks[i].text;
     var chunks = chunksOf(blocks[i]);
-    var from = 0;
     for (var k = 0; k < chunks.length; k++) {
-      var start = text.indexOf(chunks[k], from);
+      var start = chunkStart(i, k);
       if (start < 0) break;
-      from = start + chunks[k].length;
-      if (at < from) return k;
+      if (at < start + chunks[k].length) return k;
     }
     return chunks.length - 1;
   }
@@ -752,6 +822,17 @@ _data/pronunciations.yml are respelled as that table directs.
     update();
   });
 
+  function setFollow(on) {
+    autoScroll = on;
+    followEl.setAttribute('aria-pressed', String(on));
+    store(STORAGE_FOLLOW, on ? '1' : null);
+  }
+
+  followEl.addEventListener('click', function () {
+    setFollow(!autoScroll);
+    if (autoScroll && (playing || !atBeginning())) mark(true);
+  });
+
   // ---- Showing and hiding the player --------------------------------------
 
   function setEnabled(on, remember) {
@@ -798,6 +879,7 @@ _data/pronunciations.yml are respelled as that table directs.
       store(STORAGE_RATE, null);
       populateVoices();
       applyRate(1);
+      setFollow(false);
       setEnabled(false, true);
     });
   }
@@ -828,6 +910,7 @@ _data/pronunciations.yml are respelled as that table directs.
   }
   applyRate(parseFloat(load(STORAGE_RATE)));
   restorePosition();
+  setFollow(load(STORAGE_FOLLOW) === '1');
   prefsGroup.hidden = false;
   setEnabled(load(STORAGE_ENABLED) === '1', false);
   update();
