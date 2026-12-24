@@ -927,6 +927,7 @@ html.js .reader-controls-toggle {
 }
 
 .audio-reader-button,
+.audio-reader-toggle,
 .audio-reader-restart {
   display: inline-flex;
   align-items: center;
@@ -945,12 +946,15 @@ html.js .reader-controls-toggle {
   padding: 0;
 }
 
+.audio-reader-toggle,
 .audio-reader-restart {
+  min-height: 2.25rem;
   padding: 5px 10px;
   white-space: nowrap;
 }
 
 .audio-reader-button:hover:not(:disabled),
+.audio-reader-toggle:hover,
 .audio-reader-restart:hover {
   border-color: #8b949e;
   background-color: #30363d;
@@ -959,6 +963,12 @@ html.js .reader-controls-toggle {
 .audio-reader-button:disabled {
   cursor: default;
   opacity: 0.4;
+}
+
+.audio-reader-toggle[aria-pressed="true"] {
+  border-color: #58a6ff;
+  background-color: rgba(56, 139, 253, 0.25);
+  color: #ffffff;
 }
 
 .audio-reader-play {
@@ -1004,6 +1014,7 @@ html.js .reader-controls-toggle {
 }
 
 .audio-reader-button:focus-visible,
+.audio-reader-toggle:focus-visible,
 .audio-reader-restart:focus-visible {
   outline: 2px solid #58a6ff;
   outline-offset: 2px;
@@ -1042,6 +1053,34 @@ body.audio-reader-on {
 
   .audio-reader-status {
     flex: 1 1 auto;
+  }
+}
+
+/* A phone's bar has no room for the status beside the buttons. */
+@media screen and (max-width: 480px) {
+  .audio-reader {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.25rem;
+  }
+
+  .audio-reader-button {
+    width: 2rem;
+  }
+
+  .audio-reader-toggle,
+  .audio-reader-restart {
+    padding: 5px 6px;
+  }
+
+  .audio-reader-status {
+    order: 1;
+    flex-basis: 100%;
+    text-align: center;
+  }
+
+  body.audio-reader-on {
+    padding-bottom: 7rem;
   }
 }
 
